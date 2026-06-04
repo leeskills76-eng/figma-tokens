@@ -1,0 +1,225 @@
+{
+  "lit": {
+    "sizing": {
+      "core": {
+        "$type": "dimension",
+        "$value": "16"
+      },
+      "base": {
+        "$type": "dimension",
+        "$value": "{lit.sizing.core} * {lit.sizing.scale-ratio.100}"
+      },
+      "fixed": {
+        "0": {
+          "$type": "dimension",
+          "$value": "0"
+        },
+        "5": {
+          "$type": "dimension",
+          "$value": "1"
+        },
+        "10": {
+          "$type": "dimension",
+          "$value": "2"
+        },
+        "15": {
+          "$type": "dimension",
+          "$value": "3"
+        },
+        "25": {
+          "$type": "dimension",
+          "$value": "4"
+        },
+        "50": {
+          "$type": "dimension",
+          "$value": "8"
+        },
+        "75": {
+          "$type": "dimension",
+          "$value": "12"
+        },
+        "100": {
+          "$type": "dimension",
+          "$value": "16"
+        },
+        "150": {
+          "$type": "dimension",
+          "$value": "20"
+        },
+        "200": {
+          "$type": "dimension",
+          "$value": "24"
+        },
+        "300": {
+          "$type": "dimension",
+          "$value": "32"
+        },
+        "400": {
+          "$type": "dimension",
+          "$value": "40"
+        },
+        "500": {
+          "$type": "dimension",
+          "$value": "48"
+        },
+        "600": {
+          "$type": "dimension",
+          "$value": "56"
+        },
+        "700": {
+          "$type": "dimension",
+          "$value": "64"
+        },
+        "800": {
+          "$type": "dimension",
+          "$value": "72"
+        },
+        "900": {
+          "$type": "dimension",
+          "$value": "80"
+        },
+        "1000": {
+          "$type": "dimension",
+          "$value": "96"
+        },
+        "1100": {
+          "$type": "dimension",
+          "$value": "128"
+        },
+        "1200": {
+          "$type": "dimension",
+          "$value": "160"
+        },
+        "1300": {
+          "$type": "dimension",
+          "$value": "192"
+        },
+        "1400": {
+          "$type": "dimension",
+          "$value": "256"
+        },
+        "1500": {
+          "$type": "dimension",
+          "$value": "320"
+        },
+        "1600": {
+          "$type": "dimension",
+          "$value": "384"
+        }
+      },
+      "adaptive": {
+        "0": {
+          "$type": "dimension",
+          "$value": "0"
+        },
+        "5": {
+          "$type": "dimension",
+          "$value": "0.0625*{lit.sizing.base}"
+        },
+        "10": {
+          "$type": "dimension",
+          "$value": "0.125*{lit.sizing.base}"
+        },
+        "15": {
+          "$type": "dimension",
+          "$value": "0.1875*{lit.sizing.base}"
+        },
+        "25": {
+          "$type": "dimension",
+          "$value": "0.25*{lit.sizing.base}"
+        },
+        "50": {
+          "$type": "dimension",
+          "$value": "0.50*{lit.sizing.base}"
+        },
+        "75": {
+          "$type": "dimension",
+          "$value": "0.75*{lit.sizing.base}"
+        },
+        "100": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.base}"
+        },
+        "150": {
+          "$type": "dimension",
+          "$value": "1.25*{lit.sizing.base}",
+          "$description": "This is a temporary token only to be used by design, whilst iconography handoff process is being refined."
+        },
+        "200": {
+          "$type": "dimension",
+          "$value": "1.5*{lit.sizing.base}"
+        },
+        "300": {
+          "$type": "dimension",
+          "$value": "2*{lit.sizing.base}"
+        },
+        "400": {
+          "$type": "dimension",
+          "$value": "2.5*{lit.sizing.base}"
+        },
+        "500": {
+          "$type": "dimension",
+          "$value": "3*{lit.sizing.base}"
+        },
+        "600": {
+          "$type": "dimension",
+          "$value": "3.5*{lit.sizing.base}"
+        },
+        "700": {
+          "$type": "dimension",
+          "$value": "4*{lit.sizing.base}"
+        },
+        "800": {
+          "$type": "dimension",
+          "$value": "4.5*{lit.sizing.base}"
+        },
+        "900": {
+          "$type": "dimension",
+          "$value": "5*{lit.sizing.base}"
+        },
+        "1000": {
+          "$type": "dimension",
+          "$value": "6*{lit.sizing.base}"
+        },
+        "1100": {
+          "$type": "dimension",
+          "$value": "8*{lit.sizing.base}"
+        },
+        "1200": {
+          "$type": "dimension",
+          "$value": "10*{lit.sizing.base}"
+        },
+        "1300": {
+          "$type": "dimension",
+          "$value": "12*{lit.sizing.base}"
+        },
+        "1400": {
+          "$type": "dimension",
+          "$value": "16*{lit.sizing.base}"
+        },
+        "1500": {
+          "$type": "dimension",
+          "$value": "20*{lit.sizing.base}"
+        },
+        "1600": {
+          "$type": "dimension",
+          "$value": "24*{lit.sizing.base}"
+        }
+      },
+      "scale-ratio": {
+        "50": {
+          "$type": "number",
+          "$value": "0.875"
+        },
+        "100": {
+          "$type": "number",
+          "$value": "1"
+        },
+        "150": {
+          "$type": "number",
+          "$value": "1.125"
+        }
+      }
+    }
+  }
+}

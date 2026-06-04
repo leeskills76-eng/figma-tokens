@@ -1,0 +1,104 @@
+{
+  "comp": {
+    "form": {
+      "container": {
+        "spacing": {
+          "gap": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.lg}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xl}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.2xl}"
+            }
+          }
+        }
+      },
+      "title": {
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.lg}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xl}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.2xl}"
+          }
+        },
+        "color": {
+          "fg": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.bold}"
+          }
+        }
+      },
+      "subtitle": {
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.sm}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.lg}"
+          }
+        },
+        "color": {
+          "fg": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.moderate}"
+          }
+        }
+      },
+      "header": {
+        "spacing": {
+          "gap": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.sm}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.md}"
+            }
+          }
+        }
+      },
+      "container-inner": {
+        "spacing": {
+          "gap": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.lg}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xl}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.2xl}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "comp": {
+    "footer": {
+      "container": {
+        "color": {
+          "bg": {
+            "$type": "color",
+            "$value": "{cont.color.ui.base.layer-01}"
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{cont.color.ui.base.layer-05}"
+          }
+        },
+        "sizing": {
+          "min-height": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.sm}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.md}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.lg}"
+            }
+          }
+        },
+        "border": {
+          "width": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.ui.content-panel.base}"
+          }
+        },
+        "composition": {
+          "sm": {
+            "$type": "composition",
+            "$value": {
+              "minHeight": "{comp.footer.container.sizing.min-height.sm}",
+              "fill": "{comp.footer.container.color.bg}",
+              "borderColor": "{comp.footer.container.color.border}",
+              "borderWidthTop": "{comp.footer.container.border.width}"
+            }
+          },
+          "md": {
+            "$type": "composition",
+            "$value": {
+              "minHeight": "{comp.footer.container.sizing.min-height.md}",
+              "fill": "{comp.footer.container.color.bg}",
+              "borderColor": "{comp.footer.container.color.border}",
+              "borderWidthTop": "{comp.footer.container.border.width}"
+            }
+          },
+          "lg": {
+            "$type": "composition",
+            "$value": {
+              "minHeight": "{comp.footer.container.sizing.min-height.lg}",
+              "fill": "{comp.footer.container.color.bg}",
+              "borderColor": "{comp.footer.container.color.border}",
+              "borderWidthTop": "{comp.footer.container.border.width}"
+            }
+          }
+        }
+      },
+      "copyright": {
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.caption.sm}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.caption.lg}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.caption.lg}"
+          }
+        },
+        "color": {
+          "fg": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.subtle}"
+          }
+        }
+      }
+    }
+  }
+}

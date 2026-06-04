@@ -1,0 +1,352 @@
+{
+  "comp": {
+    "popover": {
+      "container": {
+        "color": {
+          "bg": {
+            "$type": "color",
+            "$value": "{cont.color.ui.base.layer-02}"
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{cont.color.ui.base.layer-04}"
+          }
+        },
+        "spacing": {
+          "padding": {
+            "block": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.ui.popover.padding.block.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.ui.popover.padding.block.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.ui.popover.padding.block.lg}"
+              }
+            },
+            "inline": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.ui.popover.padding.inline.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.ui.popover.padding.inline.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.ui.popover.padding.inline.lg}"
+              }
+            }
+          }
+        },
+        "border": {
+          "radius": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.border.radius.ui.popover}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.border.radius.ui.popover}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.border.radius.ui.popover}"
+            }
+          },
+          "width": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.ui.popover.base} "
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.ui.popover.base} "
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.ui.popover.base} "
+            }
+          }
+        },
+        "shadow": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.ui.popover}"
+        },
+        "composition": {
+          "sm": {
+            "$type": "composition",
+            "$value": {
+              "verticalPadding": "{comp.popover.container.spacing.padding.block.sm}",
+              "horizontalPadding": "{comp.popover.container.spacing.padding.inline.sm}",
+              "borderRadius": "{comp.popover.container.border.radius.sm}",
+              "border": "{comp.popover.container.border.width.sm}",
+              "boxShadow": "{comp.popover.container.shadow}"
+            }
+          },
+          "md": {
+            "$type": "composition",
+            "$value": {
+              "verticalPadding": "{comp.popover.container.spacing.padding.block.md}",
+              "horizontalPadding": "{comp.popover.container.spacing.padding.inline.md}",
+              "borderRadius": "{comp.popover.container.border.radius.md}",
+              "border": "{comp.popover.container.border.width.md}",
+              "boxShadow": "{comp.popover.container.shadow}"
+            }
+          },
+          "lg": {
+            "$type": "composition",
+            "$value": {
+              "verticalPadding": "{comp.popover.container.spacing.padding.block.lg}",
+              "horizontalPadding": "{comp.popover.container.spacing.padding.inline.lg}",
+              "borderRadius": "{comp.popover.container.border.radius.lg}",
+              "border": "{comp.popover.container.border.width.lg}",
+              "boxShadow": "{comp.popover.container.shadow}"
+            }
+          }
+        }
+      },
+      "caret": {
+        "container": {
+          "color": {
+            "bg": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-02}"
+            },
+            "border": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-04}"
+            }
+          },
+          "border": {
+            "width": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.border.width.ui.popover.base} "
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.border.width.ui.popover.base} "
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.border.width.ui.popover.base} "
+              }
+            }
+          },
+          "sizing": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.4xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.4xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.3xs}"
+            }
+          },
+          "offset": {
+            "bottom": {
+              "top-start": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              },
+              "top": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              },
+              "top-end": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              }
+            },
+            "left": {
+              "right-start": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              },
+              "right": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              },
+              "right-end": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              },
+              "bottom": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              }
+            },
+            "top": {
+              "bottom-start": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              },
+              "bottom": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              },
+              "bottom-end": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              }
+            },
+            "right": {
+              "left-start": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              },
+              "left": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              },
+              "left-end": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.sm}/2) + ({comp.popover.caret.container.border.width.sm} /2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.md}/2) + ({comp.popover.caret.container.border.width.md} /2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "({comp.popover.caret.container.sizing.lg}/2) + ({comp.popover.caret.container.border.width.lg} /2)"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

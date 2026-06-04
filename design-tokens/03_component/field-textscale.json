@@ -1,0 +1,56 @@
+{
+  "comp": {
+    "field": {
+      "common": {
+        "input-text": {
+          "typography": {
+            "font-weight": {
+              "bold": {
+                "$type": "fontWeights",
+                "$value": "{lit.typography.font-weight.descriptive.bold}"
+              }
+            },
+            "font-size": {
+              "md": {
+                "$type": "fontSizes",
+                "$value": "{lit.typography.font-size.75}"
+              },
+              "lg": {
+                "$type": "fontSizes",
+                "$value": "{lit.typography.font-size.100}"
+              },
+              "xl": {
+                "$type": "fontSizes",
+                "$value": "{lit.typography.font-size.200}"
+              }
+            }
+          }
+        },
+        "description": {
+          "typography": {
+            "font-weight": {
+              "bold": {
+                "$type": "fontWeights",
+                "$value": "{lit.typography.font-weight.descriptive.bold}"
+              }
+            },
+            "font-size": {
+              "md": {
+                "$type": "fontSizes",
+                "$value": "{lit.typography.font-size.50}"
+              },
+              "lg": {
+                "$type": "fontSizes",
+                "$value": "{lit.typography.font-size.75}"
+              },
+              "xl": {
+                "$type": "fontSizes",
+                "$value": "{lit.typography.font-size.100}"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

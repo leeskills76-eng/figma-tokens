@@ -1,0 +1,28 @@
+{
+  "comp": {
+    "target-area": {
+      "container": {
+        "composition": {
+          "$type": "composition",
+          "$value": {
+            "minHeight": "{comp.target-area.container.sizing.min-height}",
+            "minWidth": "{comp.target-area.container.sizing.min-width}",
+            "x": "-50%",
+            "y": "-50%",
+            "height": "100%"
+          }
+        },
+        "sizing": {
+          "min-height": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.target-area.base}"
+          },
+          "min-width": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.target-area.base}"
+          }
+        }
+      }
+    }
+  }
+}

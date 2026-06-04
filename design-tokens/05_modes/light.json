@@ -1,0 +1,3320 @@
+{
+  "cont": {
+    "color": {
+      "ui": {
+        "base": {
+          "layer-00": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.150}",
+            "$description": "Background colour for the whole interface. This is the application surface."
+          },
+          "layer-01": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{lit.color.palette.misc.white}",
+            "$description": "Background colour for containers placed upon layer-00 (e.g. panels)."
+          },
+          "layer-02": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.100}",
+            "$description": "Background colour for floating elements (contextual menus, dialogs, etc.)."
+          },
+          "layer-03": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.200}",
+            "$description": "Background colour for inactive UI elements (e.g. tabs). It can be used as border colour to highlight containers using layer-01 background."
+          },
+          "layer-04": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.250}",
+            "$description": "Border colour."
+          },
+          "layer-05": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.300}",
+            "$description": "Border colour."
+          },
+          "layer-inverse": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.1100}",
+            "$description": "Most contrasting colour for page structure and UI elements."
+          },
+          "layer-on-dark": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.100}",
+            "$description": "Persistent colour (doesn't change across light and dark themes) for page structure and UI elements that are placed upon dark backgrounds."
+          },
+          "layer-on-light": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.1100}",
+            "$description": "Persistent colour (doesn't change across light and dark themes) for page structure and UI elements that are placed upon light backgrounds."
+          },
+          "accent": {
+            "$extensions": {
+              "color-role": "accent"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.accent.600}",
+            "$description": "Accent colour with most emphasis/contrast for page structure and UI elements."
+          },
+          "accent-subtle": {
+            "$extensions": {
+              "color-role": "accent"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.accent.200}",
+            "$description": "Accent colour with subtle emphasis/contrast for page structure and UI elements."
+          },
+          "accent-minimal": {
+            "$extensions": {
+              "color-role": "accent"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.accent.100}",
+            "$description": "Accent colour with minimal emphasis/contrast for page structure and UI elements."
+          }
+        },
+        "status": {
+          "negative": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.600}",
+            "$description": "Background and border colour for Error messages & feedback notifications"
+          },
+          "negative-bold": {
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.600}"
+          },
+          "negative-moderate": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.400}",
+            "$description": "Background and border colour for Error messages & feedback notifications"
+          },
+          "negative-subtle": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.300}",
+            "$description": "Background and border colour for Error messages & feedback notifications"
+          },
+          "negative-minimal": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.200}",
+            "$description": "Background and border colour for Error messages & feedback notifications"
+          },
+          "warning": {
+            "$extensions": {
+              "color-role": "warning"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.warning.400}",
+            "$description": "Background and border colour for warning messages & feedback notifications"
+          },
+          "warning-bold": {
+            "$type": "color",
+            "$value": "{cont.color.role.light.warning.600}"
+          },
+          "warning-moderate": {
+            "$extensions": {
+              "color-role": "warning"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.warning.300}",
+            "$description": "Background colour for warning messages & feedback notifications"
+          },
+          "warning-subtle": {
+            "$extensions": {
+              "color-role": "warning"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.warning.200}",
+            "$description": "Background colour for warning messages & feedback notifications"
+          },
+          "warning-minimal": {
+            "$extensions": {
+              "color-role": "warning"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.warning.200}",
+            "$description": "Background colour for warning messages & feedback notifications"
+          },
+          "positive": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.600}",
+            "$description": "Background and border colour for Positive messages & feedback notifications"
+          },
+          "positive-bold": {
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.600}"
+          },
+          "positive-moderate": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.400}",
+            "$description": "Background colour for Positive messages & feedback notifications"
+          },
+          "positive-subtle": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.300}",
+            "$description": "Background colour for Positive messages & feedback notifications"
+          },
+          "positive-minimal": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.200}",
+            "$description": "Background colour for Positive messages & feedback notifications"
+          },
+          "info": {
+            "$extensions": {
+              "color-role": "info"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.info.600}",
+            "$description": "Background colour and border for Informative messages & feedback notifications"
+          },
+          "info-bold": {
+            "$type": "color",
+            "$value": "{cont.color.role.light.info.600}"
+          },
+          "info-moderate": {
+            "$extensions": {
+              "color-role": "info"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.info.400}",
+            "$description": "Background colour for Informative messages & feedback notifications"
+          },
+          "info-subtle": {
+            "$extensions": {
+              "color-role": "info"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.info.300}",
+            "$description": "Background colour for Informative messages & feedback notifications"
+          },
+          "info-minimal": {
+            "$extensions": {
+              "color-role": "info"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.info.200}",
+            "$description": "Background colour for Informative messages & feedback notifications"
+          },
+          "neutral": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.600}",
+            "$description": "Background and border colour for Nautral messages & feedback notifications"
+          },
+          "neutral-bold": {
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.600}"
+          },
+          "neutral-moderate": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.400}",
+            "$description": "Background colour for Nautral messages & feedback notifications"
+          },
+          "neutral-subtle": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.300}",
+            "$description": "Background colour for Nautral messages & feedback notifications"
+          },
+          "neutral-minimal": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.200}",
+            "$description": "Background colour for Nautral messages & feedback notifications"
+          },
+          "buy": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.600}",
+            "$description": "Background and border colour for Buy messages & feedback notifications"
+          },
+          "buy-bold": {
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.600}"
+          },
+          "buy-moderate": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.400}",
+            "$description": "Background colour for Buy messages & feedback notifications"
+          },
+          "buy-subtle": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.300}",
+            "$description": "Background colour for Buy messages & feedback notifications"
+          },
+          "buy-minimal": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.300}",
+            "$description": "Background colour for Buy messages & feedback notifications"
+          },
+          "sell": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.600}",
+            "$description": "Background and border colour for Sell messages & feedback notifications"
+          },
+          "sell-bold": {
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.600}"
+          },
+          "sell-moderate": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.400}",
+            "$description": "Background colour for Sell messages & feedback notifications"
+          },
+          "sell-subtle": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.300}",
+            "$description": "Background colour for Sell messages & feedback notifications"
+          },
+          "sell-minimal": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.200}",
+            "$description": "Background colour for Sell messages & feedback notifications"
+          }
+        },
+        "brand": {
+          "01": {
+            "$extensions": {
+              "color-role": "brand"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.brand.600}",
+            "$description": "Lead brand colour for background and border UI elements."
+          },
+          "02": {
+            "$extensions": {
+              "color-role": "brand"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.brand.900}",
+            "$description": "Alternative brand colour for background and border UI elements."
+          }
+        }
+      },
+      "text-icon": {
+        "base": {
+          "bold": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.1050}",
+            "$description": "Primary headers, button labels and icons (link to typography system when done)."
+          },
+          "moderate": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.900}",
+            "$description": "Body copy, input text or icon (link to typography system when done)."
+          },
+          "subtle": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.700}",
+            "$description": "Subheadlines, input label and icon, secondary copy and inactive icons (link to typography system when done)."
+          },
+          "bold-inverse": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.100}",
+            "$description": "Primary headers, button labels and icons on contrasting background colours."
+          },
+          "moderate-inverse": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.250}",
+            "$description": "Body copy, input text or icon on contrasting background colours."
+          },
+          "subtle-inverse": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.450}",
+            "$description": "Primary headers, button labels and icons on contrasting background colours."
+          },
+          "disabled": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.450}",
+            "$description": "Text and icons that are in a disabled state that are NOT placed upon a “on-disabled-base” or “on-disabled-inverse” color."
+          },
+          "on-disabled-base": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.100}",
+            "$description": "Text and icons that are in a disabled state and placed upon a “on-disabled-base” color."
+          },
+          "on-disabled-inverse": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.450}",
+            "$description": "Text and icons that are in a disabled state and placed upon a “on-disabled-inverse” color."
+          },
+          "read-only": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.900}",
+            "$description": "Text and icons that are in a read-only state that are NOT placed upon a “on-read-only-base” or “on-read-only-inverse” color."
+          },
+          "on-read-only-base": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.100}",
+            "$description": "Text and icons that are in a read-only state and placed upon a “on-read-only-base” color."
+          },
+          "on-read-only-inverse": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.400}",
+            "$description": "Text and icons that are in a read-only state and placed upon a “on-read-only-inverse” color."
+          },
+          "on-dark": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.100}",
+            "$description": "Text and icon colour used on dark background colours - this colour doesn't inverse on light and dark themes."
+          },
+          "on-light": {
+            "$extensions": {
+              "color-role": "text-icon"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.text-icon.1050}",
+            "$description": "Text and icon colour used on light background colours - this colour doesn't inverse on light and dark themes."
+          },
+          "accent": {
+            "$extensions": {
+              "color-role": "accent"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.accent.600}",
+            "$description": "Accent colour with most emphasis/contrast for text and icon elements."
+          },
+          "accent-subtle": {
+            "$extensions": {
+              "color-role": "accent"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.accent.200}",
+            "$description": "Accent colour with subtle emphasis/contrast for text and icon elements."
+          },
+          "link-enabled": {
+            "$extensions": {
+              "color-role": "accent"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.accent.600}",
+            "$description": "Colour for a link."
+          },
+          "link-visited": {
+            "$extensions": {
+              "color-role": "accent"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.accent.600}",
+            "$description": "Colour for a visited link."
+          },
+          "highlight": {
+            "$extensions": {
+              "color-role": "accent"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.accent.200}",
+            "$description": "Background color of highlighted text."
+          }
+        },
+        "status": {
+          "negative": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.600}",
+            "$description": "Text and icons for error messages, & feedback notifications (invalid) e.g. assistive text in an input."
+          },
+          "negative-bold": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.700}",
+            "$description": "Higher contrasting text and icons for error messages, & feedback notifications (invalid) e.g. assistive text in an input."
+          },
+          "warning": {
+            "$extensions": {
+              "color-role": "warning"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.warning.600}",
+            "$description": "Text and icons for warning messages, & feedback notifications."
+          },
+          "warning-bold": {
+            "$extensions": {
+              "color-role": "warning"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.warning.700}",
+            "$description": "Higher contrasting text and icons for warning messages, & feedback notifications."
+          },
+          "positive": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.600}",
+            "$description": "Text and icons for success messages, & feedback notifications (valid) e.g. assistive text in an input."
+          },
+          "positive-bold": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.700}",
+            "$description": "Higher contrasting text and icons for success messages, & feedback notifications (valid) e.g. assistive text in an input."
+          },
+          "info": {
+            "$extensions": {
+              "color-role": "info"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.info.600}",
+            "$description": "Text and icons for informative messages, & feedback notifications e.g.  Inline Message , Tooltips, & Popovers"
+          },
+          "info-bold": {
+            "$extensions": {
+              "color-role": "info"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.info.700}",
+            "$description": "Higher contrasting text and icons for informative messages, & feedback notifications e.g.  Inline Message , Tooltips, & Popovers"
+          },
+          "buy": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.600}",
+            "$description": "Text and icons to indicate 'buy' intent."
+          },
+          "buy-bold": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.700}",
+            "$description": "Higher contrasting text and icons to indicate 'buy' intent."
+          },
+          "sell": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.600}",
+            "$description": "Text and icons to indicate 'sell' intent."
+          },
+          "sell-bold": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.700}",
+            "$description": "Higher contrasting text and icons to indicate 'sell' intent."
+          },
+          "neutral": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.600}",
+            "$description": "Text and icons to indicate 'neutral' intent."
+          },
+          "neutral-bold": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.700}",
+            "$description": "Higher contrasting text and icons to indicate 'neutral' intent."
+          }
+        },
+        "brand": {
+          "01": {
+            "$extensions": {
+              "color-role": "brand"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.brand.600}",
+            "$description": "Lead brand colour for text and icons."
+          },
+          "02": {
+            "$extensions": {
+              "color-role": "brand"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.brand.900}",
+            "$description": "Alternative brand colour for text and icons."
+          }
+        }
+      },
+      "action": {
+        "primary": {
+          "bold": {
+            "$extensions": {
+              "color-role": "primary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.primary.800}",
+            "$description": "Most emphasised/contrasting colour for primary actions."
+          },
+          "bold-alt": {
+            "$extensions": {
+              "color-role": "primary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.primary.800}",
+            "$description": "Most emphasised/contrasting colour for primary actions."
+          },
+          "moderate": {
+            "$extensions": {
+              "color-role": "primary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.primary.700}",
+            "$description": "Moderate emphasis colour for primary actions."
+          },
+          "moderate-alt": {
+            "$extensions": {
+              "color-role": "primary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.primary.700}",
+            "$description": "Moderate emphasis colour for primary actions."
+          },
+          "base": {
+            "$extensions": {
+              "color-role": "primary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.primary.600}",
+            "$description": "Base colour for primary actions."
+          },
+          "base-alt": {
+            "$extensions": {
+              "color-role": "primary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.primary.600}",
+            "$description": "Base colour for primary actions."
+          },
+          "subtle": {
+            "$extensions": {
+              "color-role": "primary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.primary.200}",
+            "$description": "Subtle emphasis colour for primary actions."
+          },
+          "minimal": {
+            "$extensions": {
+              "color-role": "primary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.primary.100}",
+            "$description": "Minimal emphasis colour for primary actions."
+          }
+        },
+        "secondary": {
+          "bold": {
+            "$extensions": {
+              "color-role": "secondary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.secondary.800}",
+            "$description": "Most emphasised/contrasting colour for secondary actions."
+          },
+          "bold-alt": {
+            "$extensions": {
+              "color-role": "secondary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.secondary.800}",
+            "$description": "Most emphasised/contrasting colour for secondary actions."
+          },
+          "moderate": {
+            "$extensions": {
+              "color-role": "secondary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.secondary.700}",
+            "$description": "Moderate emphasis colour for secondary actions."
+          },
+          "moderate-alt": {
+            "$extensions": {
+              "color-role": "secondary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.secondary.700}",
+            "$description": "Moderate emphasis colour for secondary actions."
+          },
+          "base": {
+            "$extensions": {
+              "color-role": "secondary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.secondary.600}",
+            "$description": "Base colour for secondary actions."
+          },
+          "base-alt": {
+            "$extensions": {
+              "color-role": "secondary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.secondary.600}",
+            "$description": "Base colour for secondary actions."
+          },
+          "subtle": {
+            "$extensions": {
+              "color-role": "secondary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.secondary.200}",
+            "$description": "Subtle emphasis colour for secondary actions."
+          },
+          "minimal": {
+            "$extensions": {
+              "color-role": "secondary"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.secondary.100}",
+            "$description": "Minimal emphasis colour for secondary actions."
+          }
+        },
+        "negative": {
+          "bold": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.800}",
+            "$description": "Most emphasised/contrasting colour for negative actions."
+          },
+          "bold-alt": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.800}",
+            "$description": "Most emphasised/contrasting colour for negative actions."
+          },
+          "moderate": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.700}",
+            "$description": "Moderate emphasis colour for negative actions."
+          },
+          "moderate-alt": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.700}",
+            "$description": "Moderate emphasis colour for negative actions."
+          },
+          "base": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.600}",
+            "$description": "Base colour for negative actions."
+          },
+          "base-alt": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.600}",
+            "$description": "Base colour for negative actions."
+          },
+          "subtle": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.200}",
+            "$description": "Subtle emphasis colour for negative actions."
+          },
+          "minimal": {
+            "$extensions": {
+              "color-role": "negative"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.negative.100}",
+            "$description": "Minimal emphasis colour for negative actions."
+          }
+        },
+        "positive": {
+          "bold": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.800}",
+            "$description": "Most emphasised/contrasting colour for positive actions."
+          },
+          "bold-alt": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.800}",
+            "$description": "Most emphasised/contrasting colour for positive actions."
+          },
+          "moderate": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.700}",
+            "$description": "Moderate emphasis colour for positive actions."
+          },
+          "moderate-alt": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.700}",
+            "$description": "Moderate emphasis colour for positive actions."
+          },
+          "base": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.600}",
+            "$description": "Base colour for positive actions."
+          },
+          "base-alt": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.600}",
+            "$description": "Base colour for positive actions."
+          },
+          "subtle": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.200}",
+            "$description": "Subtle emphasis colour for positive actions."
+          },
+          "minimal": {
+            "$extensions": {
+              "color-role": "positive"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.positive.100}",
+            "$description": "Minimal emphasis colour for positive actions."
+          }
+        },
+        "buy": {
+          "bold": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.800}",
+            "$description": "Most emphasised/contrasting colour for buy actions."
+          },
+          "bold-alt": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.800}",
+            "$description": "Most emphasised/contrasting colour for buy actions."
+          },
+          "moderate": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.700}",
+            "$description": "Moderate emphasis colour for buy actions."
+          },
+          "moderate-alt": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.700}",
+            "$description": "Moderate emphasis colour for buy actions."
+          },
+          "base": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.600}",
+            "$description": "Base colour for buy actions."
+          },
+          "base-alt": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.600}",
+            "$description": "Base colour for buy actions."
+          },
+          "subtle": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.200}",
+            "$description": "Subtle emphasis colour for buy actions."
+          },
+          "minimal": {
+            "$extensions": {
+              "color-role": "buy"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.buy.100}",
+            "$description": "Minimal emphasis colour for buy actions."
+          }
+        },
+        "sell": {
+          "bold": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.800}",
+            "$description": "Most emphasised/contrasting colour for sell actions."
+          },
+          "bold-alt": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.800}",
+            "$description": "Most emphasised/contrasting colour for sell actions."
+          },
+          "moderate": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.700}",
+            "$description": "Moderate emphasis colour for sell actions."
+          },
+          "moderate-alt": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.700}",
+            "$description": "Moderate emphasis colour for sell actions."
+          },
+          "base": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.600}",
+            "$description": "Base colour for sell actions."
+          },
+          "base-alt": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.600}",
+            "$description": "Base colour for sell actions."
+          },
+          "subtle": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.200}",
+            "$description": "Subtle emphasis colour for sell actions."
+          },
+          "minimal": {
+            "$extensions": {
+              "color-role": "sell"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.sell.100}",
+            "$description": "Minimal emphasis colour for sell actions."
+          }
+        },
+        "inverse": {
+          "bold": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{lit.color.palette.misc.white}",
+            "$description": "Most emphasised/contrasting colour for inverse actions."
+          },
+          "moderate": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{lit.color.palette.misc.white}",
+            "$description": "Moderate emphasis colour for inverse actions."
+          },
+          "base": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{lit.color.palette.misc.white}",
+            "$description": "Base colour for inverse actions."
+          },
+          "subtle": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.900}",
+            "$description": "Subtle emphasis colour for inverse actions."
+          },
+          "minimal": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.1000}",
+            "$description": "Minimal emphasis colour for inverse actions."
+          }
+        },
+        "on-light": {
+          "bold": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.1100}"
+          },
+          "moderate": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.1100}"
+          },
+          "base": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.1100}"
+          },
+          "subtle": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.300}"
+          },
+          "minimal": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.200}"
+          }
+        },
+        "on-dark": {
+          "bold": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{lit.color.palette.misc.white}"
+          },
+          "moderate": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{lit.color.palette.misc.white}"
+          },
+          "base": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{lit.color.palette.misc.white}"
+          },
+          "subtle": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.900}"
+          },
+          "minimal": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.1000}"
+          }
+        }
+      },
+      "common": {
+        "disabled": {
+          "base": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.250}",
+            "$description": "Background or border color of an element in a disabled state."
+          },
+          "inverse": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "rgba( {cont.color.role.light.neutral.350}, {cont.opacity.common.subtle})",
+            "$description": "Background or border color of an element in a disabled state that is placed upon or next to a “disabled-base” color."
+          }
+        },
+        "transparent": {
+          "base": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{lit.color.palette.misc.transparent}"
+          }
+        },
+        "focus": {
+          "base": {
+            "$extensions": {
+              "color-role": "accent"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.accent.600}",
+            "$description": "Border or underline colour of the focus state for a selected element, e.g. text input, checkbox"
+          },
+          "inverse": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{lit.color.palette.misc.white}",
+            "$description": "Contrasting border or underline colour of the focus state for a select element e.g. text input, checkbox"
+          }
+        },
+        "read-only": {
+          "base": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.neutral.250}",
+            "$description": "Background or border color of an element in a read-only state."
+          },
+          "inverse": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "rgba({cont.color.role.light.neutral.350}, {cont.opacity.common.minimal})",
+            "$description": "Background or border color of an element in a read-only state that is placed upon or next to a “ read-only-base” color."
+          }
+        }
+      },
+      "control": {
+        "base-inverse": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "{lit.color.palette.misc.white}",
+          "$description": "Neutral colour with bold emphasis for control elements."
+        },
+        "base": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "{cont.color.role.light.neutral.1100}",
+          "$description": "Neutral colour with bold emphasis for control elements."
+        },
+        "bold": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "{cont.color.role.light.neutral.500}",
+          "$description": "Neutral colour with bold emphasis for control elements."
+        },
+        "moderate": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "{cont.color.role.light.neutral.450}",
+          "$description": "Neutral colour with moderate emphasis for control elements."
+        },
+        "subtle": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "{cont.color.role.light.neutral.200}",
+          "$description": "Neutral colour with subtle emphasis for control elements."
+        },
+        "minimal": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "{cont.color.role.light.neutral.100}",
+          "$description": "Neutral colour with minimal emphasis for control elements."
+        },
+        "accent": {
+          "$extensions": {
+            "color-role": "accent"
+          },
+          "$type": "color",
+          "$value": "{cont.color.role.light.accent.600}",
+          "$description": "Accent colour for control elements."
+        }
+      },
+      "field": {
+        "bold": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "{cont.color.role.light.neutral.500}",
+          "$description": "Bold emphasis colour for field elements."
+        },
+        "moderate": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "{cont.color.role.light.neutral.450}",
+          "$description": "Subtle emphasis colour for field elements."
+        },
+        "subtle": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "{cont.color.role.light.neutral.150}",
+          "$description": "Moderate emphasis colour for field elements."
+        },
+        "minimal": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "rgba({cont.color.role.light.neutral.150}, {cont.opacity.common.subtler})",
+          "$description": "Minimal emphasis colour for field elements."
+        },
+        "accent": {
+          "$extensions": {
+            "color-role": "accent"
+          },
+          "$type": "color",
+          "$value": "{cont.color.role.light.accent.600}",
+          "$description": "Accent colour for field elements."
+        }
+      },
+      "menu": {
+        "bold": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "rgba( {cont.color.role.light.neutral.300}, {cont.opacity.common.minimal})",
+          "$description": "Neutral colour with bold emphasis for menu elements."
+        },
+        "moderate": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "rgba( {cont.color.role.light.neutral.300}, {cont.opacity.common.subtler})",
+          "$description": "Neutral colour with moderate emphasis for menu elements."
+        },
+        "subtle": {
+          "$extensions": {
+            "color-role": "neutral"
+          },
+          "$type": "color",
+          "$value": "rgba( {cont.color.role.light.neutral.300}, {cont.opacity.common.subtle})",
+          "$description": "Neutral colour with subtle emphasis for menu elements."
+        },
+        "accent": {
+          "$extensions": {
+            "color-role": "accent"
+          },
+          "$type": "color",
+          "$value": "{cont.color.role.light.accent.600}",
+          "$description": "Accent colour with bold emphasis for menu elements."
+        }
+      },
+      "data-viz": {
+        "single": {
+          "accent": {
+            "$extensions": {
+              "color-role": "data-viz-01"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.data-viz-01.600}"
+          },
+          "accent-bold": {
+            "$extensions": {
+              "color-role": "data-viz-01"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.data-viz-01.800}"
+          },
+          "accent-subtle": {
+            "$extensions": {
+              "color-role": "data-viz-01"
+            },
+            "$type": "color",
+            "$value": "{cont.color.role.light.data-viz-01.300}"
+          },
+          "neutral": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{lit.color.palette.light.slate.600}"
+          },
+          "neutral-bold": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{lit.color.palette.light.slate.800}"
+          },
+          "neutral-subtle": {
+            "$extensions": {
+              "color-role": "neutral"
+            },
+            "$type": "color",
+            "$value": "{lit.color.palette.light.slate.300}"
+          }
+        },
+        "categorical": {
+          "base": {
+            "1": {
+              "$extensions": {
+                "color-role": "data-viz-01"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.data-viz-01.600}"
+            },
+            "2": {
+              "$extensions": {
+                "color-role": "data-viz-02"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.data-viz-03.500}"
+            },
+            "3": {
+              "$extensions": {
+                "color-role": "data-viz-08"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.data-viz-08.800}"
+            },
+            "4": {
+              "$extensions": {
+                "color-role": "data-viz-04"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.data-viz-02.500}"
+            },
+            "5": {
+              "$extensions": {
+                "color-role": "data-viz-05"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.data-viz-04.700}"
+            },
+            "6": {
+              "$extensions": {
+                "color-role": "data-viz-04"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.data-viz-02.600}"
+            },
+            "7": {
+              "$extensions": {
+                "color-role": "data-viz-03"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.data-viz-08.500}"
+            },
+            "8": {
+              "$extensions": {
+                "color-role": "data-viz-08"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.data-viz-07.800}"
+            },
+            "9": {
+              "$extensions": {
+                "color-role": "data-viz-05"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.data-viz-04.500}"
+            },
+            "10": {
+              "$extensions": {
+                "color-role": "data-viz-02"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.data-viz-03.700}"
+            }
+          },
+          "5-entry": {
+            "set-1": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-03",
+                  "display-name": "pink"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.3}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-04",
+                  "display-name": "amber"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.4}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-05",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.5}"
+              }
+            },
+            "set-2": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-10",
+                  "display-name": "dark mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.10}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-09",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.9}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-06",
+                  "display-name": "amber"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.6}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              }
+            },
+            "set-3": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-08",
+                  "display-name": "dark sky"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.8}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-09",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.9}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-03",
+                  "display-name": "pink"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.3}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              }
+            },
+            "set-4": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-03",
+                  "display-name": "dark pink"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.3}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-04",
+                  "display-name": "amber"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.4}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-05",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.5}"
+              }
+            },
+            "set-5": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-04",
+                  "display-name": "amber"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.4}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-08",
+                  "display-name": "dark sky"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.8}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-06",
+                  "display-name": "dark amber"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.6}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-09",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.9}"
+              }
+            }
+          },
+          "4-entry": {
+            "set-1": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-03",
+                  "display-name": "dark pink"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.3}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-09",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.9}"
+              }
+            },
+            "set-2": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-10",
+                  "display-name": "dark mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.10}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-05",
+                  "display-name": "dark purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.5}"
+              }
+            },
+            "set-3": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-07",
+                  "display-name": "pink"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.7}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-09",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.9}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-04",
+                  "display-name": "amber"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.4}"
+              }
+            },
+            "set-4": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-09",
+                  "display-name": "dark sky"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.9}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-08",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.8}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-07",
+                  "display-name": "pink"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.7}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-10",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.10}"
+              }
+            },
+            "set-5": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-05",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.5}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-03",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.3}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-06",
+                  "display-name": "pink"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.6}"
+              }
+            }
+          },
+          "3-entry": {
+            "set-1": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-03",
+                  "display-name": "dark pink"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.3}"
+              }
+            },
+            "set-2": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-10",
+                  "display-name": "dark mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.10}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-05",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.5}"
+              }
+            },
+            "set-3": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-08",
+                  "display-name": "dark sky"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.8}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-04",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.4}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              }
+            },
+            "set-4": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-09",
+                  "display-name": "pink"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.9}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-07",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.7}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              }
+            },
+            "set-5": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-06",
+                  "display-name": "dark amber"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.6}"
+              }
+            }
+          },
+          "2-entry": {
+            "set-1": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              }
+            },
+            "set-2": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-05",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.5}"
+              }
+            },
+            "set-3": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-05",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.5}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-04",
+                  "display-name": "amber"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.4}"
+              }
+            },
+            "set-4": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-08",
+                  "display-name": "dark sky"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.8}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-07",
+                  "display-name": "pink"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.7}"
+              }
+            },
+            "set-5": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "dark mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-08",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.8}"
+              }
+            }
+          },
+          "1-entry": {
+            "set-1": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-01",
+                  "display-name": "blue"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.1}"
+              }
+            },
+            "set-2": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-05",
+                  "display-name": "purple"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.5}"
+              }
+            },
+            "set-3": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-10",
+                  "display-name": "dark mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.10}"
+              }
+            },
+            "set-4": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-03",
+                  "display-name": "pink"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.3}"
+              }
+            },
+            "set-5": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-02",
+                  "display-name": "mint"
+                },
+                "$type": "color",
+                "$value": "{cont.color.data-viz.categorical.base.2}"
+              }
+            }
+          }
+        },
+        "sequential": {
+          "continuous": {
+            "set-1": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.300}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.400}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.500}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.600}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.700}"
+              },
+              "6": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.800}"
+              },
+              "7": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.900}"
+              },
+              "8": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.1000}"
+              },
+              "9": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.1100}"
+              },
+              "10": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{lit.color.palette.misc.black}"
+              }
+            },
+            "set-2": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.300}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.400}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.500}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.600}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.700}"
+              },
+              "6": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.800}"
+              },
+              "7": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.900}"
+              },
+              "8": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.1000}"
+              },
+              "9": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.1100}"
+              },
+              "10": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{lit.color.palette.misc.black}"
+              }
+            },
+            "set-3": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.300}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.400}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.500}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.600}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.700}"
+              },
+              "6": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.800}"
+              },
+              "7": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.900}"
+              },
+              "8": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.1000}"
+              },
+              "9": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.1100}"
+              },
+              "10": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{lit.color.palette.misc.black}"
+              }
+            },
+            "set-4": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.300}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.400}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.500}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.600}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.700}"
+              },
+              "6": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.800}"
+              },
+              "7": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.900}"
+              },
+              "8": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.1000}"
+              },
+              "9": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.1100}"
+              },
+              "10": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{lit.color.palette.misc.black}"
+              }
+            },
+            "set-5": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.300}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.400}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.500}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.600}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.700}"
+              },
+              "6": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.800}"
+              },
+              "7": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.900}"
+              },
+              "8": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.1000}"
+              },
+              "9": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.1100}"
+              },
+              "10": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{lit.color.palette.misc.black}"
+              }
+            },
+            "set-6": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.300}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.400}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.500}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.600}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.700}"
+              },
+              "6": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.800}"
+              },
+              "7": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.900}"
+              },
+              "8": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.1000}"
+              },
+              "9": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.1100}"
+              },
+              "10": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{lit.color.palette.misc.black}"
+              }
+            },
+            "set-7": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.300}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.400}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.500}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.600}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.700}"
+              },
+              "6": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.800}"
+              },
+              "7": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.900}"
+              },
+              "8": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.1000}"
+              },
+              "9": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.1100}"
+              },
+              "10": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{lit.color.palette.misc.black}"
+              }
+            },
+            "set-8": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.300}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.400}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.500}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.600}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.700}"
+              },
+              "6": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.800}"
+              },
+              "7": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.900}"
+              },
+              "8": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.1000}"
+              },
+              "9": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.1100}"
+              },
+              "10": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{lit.color.palette.misc.black}"
+              }
+            },
+            "set-9": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-09"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-10.300}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-09"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-10.400}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-09"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-10.500}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-09"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-10.600}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-09"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-10.700}"
+              },
+              "6": {
+                "$extensions": {
+                  "color-role": "data-viz-09"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-10.800}"
+              },
+              "7": {
+                "$extensions": {
+                  "color-role": "data-viz-09"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-10.900}"
+              },
+              "8": {
+                "$extensions": {
+                  "color-role": "data-viz-09"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-10.1000}"
+              },
+              "9": {
+                "$extensions": {
+                  "color-role": "data-viz-09"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-10.1100}"
+              },
+              "10": {
+                "$extensions": {
+                  "color-role": "data-viz-09"
+                },
+                "$type": "color",
+                "$value": "{lit.color.palette.misc.black}"
+              }
+            }
+          },
+          "grouped": {
+            "set-1": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.800}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.1000}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.600}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.900}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-01"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-01.700}"
+              }
+            },
+            "set-2": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.800}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.1000}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.600}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.900}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-02"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-03.700}"
+              }
+            },
+            "set-3": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.800}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.1000}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.600}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.900}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-03"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-08.700}"
+              }
+            },
+            "set-4": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.800}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.1000}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.600}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.900}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-04"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-02.700}"
+              }
+            },
+            "set-5": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.800}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.1000}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.600}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.900}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-05"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-04.700}"
+              }
+            }
+          }
+        },
+        "signal": {
+          "diverging": {
+            "set-1": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.800}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.700}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.600}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.500}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.400}"
+              },
+              "6": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.300}"
+              },
+              "7": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.300}"
+              },
+              "8": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.400}"
+              },
+              "9": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.500}"
+              },
+              "10": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.600}"
+              },
+              "11": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.700}"
+              },
+              "12": {
+                "$extensions": {
+                  "color-role": "data-viz-07"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-09.800}"
+              }
+            },
+            "set-2": {
+              "1": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.800}"
+              },
+              "2": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.700}"
+              },
+              "3": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.600}"
+              },
+              "4": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.500}"
+              },
+              "5": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.400}"
+              },
+              "6": {
+                "$extensions": {
+                  "color-role": "data-viz-08"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-07.300}"
+              },
+              "7": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.300}"
+              },
+              "8": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.400}"
+              },
+              "9": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.500}"
+              },
+              "10": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.600}"
+              },
+              "11": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.700}"
+              },
+              "12": {
+                "$extensions": {
+                  "color-role": "data-viz-06"
+                },
+                "$type": "color",
+                "$value": "{cont.color.role.light.data-viz-05.800}"
+              }
+            }
+          },
+          "status": {
+            "negative": {
+              "$extensions": {
+                "color-role": "negative"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.negative.600}"
+            },
+            "warning": {
+              "$extensions": {
+                "color-role": "warning"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.warning.400}"
+            },
+            "positive": {
+              "$extensions": {
+                "color-role": "positive"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.positive.700}"
+            },
+            "info": {
+              "$extensions": {
+                "color-role": "info"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.info.500}"
+            },
+            "neutral": {
+              "$extensions": {
+                "color-role": "neutral"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.neutral.700}"
+            },
+            "buy": {
+              "$extensions": {
+                "color-role": "buy"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.buy.500}"
+            },
+            "sell": {
+              "$extensions": {
+                "color-role": "sell"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.sell.600}"
+            },
+            "negative-subtle": {
+              "$extensions": {
+                "color-role": "negative"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.negative.400}"
+            },
+            "negative-bold": {
+              "$extensions": {
+                "color-role": "negative"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.negative.800}"
+            },
+            "warning-subtle": {
+              "$extensions": {
+                "color-role": "warning"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.warning.400}"
+            },
+            "warning-bold": {
+              "$extensions": {
+                "color-role": "warning"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.warning.800}"
+            },
+            "positive-subtle": {
+              "$extensions": {
+                "color-role": "positive"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.positive.400}"
+            },
+            "positive-bold": {
+              "$extensions": {
+                "color-role": "positive"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.positive.800}"
+            },
+            "info-subtle": {
+              "$extensions": {
+                "color-role": "info"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.info.400}"
+            },
+            "info-bold": {
+              "$extensions": {
+                "color-role": "info"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.info.800}"
+            },
+            "neutral-subtle": {
+              "$extensions": {
+                "color-role": "neutral"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.neutral.400}"
+            },
+            "neutral-bold": {
+              "$type": "color",
+              "$value": "{cont.color.role.light.neutral.800}"
+            },
+            "buy-subtle": {
+              "$extensions": {
+                "color-role": "buy"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.buy.400}"
+            },
+            "buy-bold": {
+              "$extensions": {
+                "color-role": "buy"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.buy.800}"
+            },
+            "sell-subtle": {
+              "$extensions": {
+                "color-role": "sell"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.sell.400}"
+            },
+            "sell-bold": {
+              "$extensions": {
+                "color-role": "sell"
+              },
+              "$type": "color",
+              "$value": "{cont.color.role.light.sell.800}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

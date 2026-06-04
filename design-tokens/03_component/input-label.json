@@ -1,0 +1,553 @@
+{
+  "comp": {
+    "input-label": {
+      "text": {
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            }
+          }
+        },
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.input-label.sm}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.input-label.md}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.input-label.lg}"
+          }
+        }
+      },
+      "container": {
+        "single-line": {
+          "vertical": {
+            "spacing": {
+              "gap": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.2xs}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.2xs}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.xs}"
+                }
+              },
+              "padding": {
+                "block-start": {
+                  "sm": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  },
+                  "md": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  },
+                  "lg": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  }
+                }
+              }
+            },
+            "composition": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.single-line.vertical.sizing.min-height.sm}",
+                  "paddingTop": "{comp.input-label.container.single-line.vertical.spacing.padding.block-start.sm}",
+                  "itemSpacing": "{comp.input-label.container.single-line.vertical.spacing.gap.sm}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.single-line.vertical.sizing.min-height.md}",
+                  "paddingTop": "{comp.input-label.container.single-line.vertical.spacing.padding.block-start.md}",
+                  "itemSpacing": "{comp.input-label.container.single-line.vertical.spacing.gap.md}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.single-line.vertical.sizing.min-height.lg}",
+                  "paddingTop": "{comp.input-label.container.single-line.vertical.spacing.padding.block-start.lg}",
+                  "itemSpacing": "{comp.input-label.container.single-line.vertical.spacing.gap.lg}"
+                }
+              }
+            },
+            "sizing": {
+              "min-height": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.3xs}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.3xs}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.3xs}"
+                }
+              }
+            }
+          },
+          "horizontal": {
+            "sizing": {
+              "min-height": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.component.sm}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.component.md}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.component.lg}"
+                }
+              },
+              "width": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.2xl}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.2xl}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.2xl}"
+                }
+              }
+            },
+            "composition": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.single-line.horizontal.sizing.min-height.sm}",
+                  "paddingTop": "{comp.input-label.container.single-line.horizontal.spacing.padding.block-start.sm}",
+                  "itemSpacing": "{comp.input-label.container.single-line.horizontal.spacing.gap.sm}",
+                  "width": "{comp.input-label.container.single-line.horizontal.sizing.width.sm}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.single-line.horizontal.sizing.min-height.md}",
+                  "paddingTop": "{comp.input-label.container.single-line.horizontal.spacing.padding.block-start.md}",
+                  "itemSpacing": "{comp.input-label.container.single-line.horizontal.spacing.gap.md}",
+                  "width": "{comp.input-label.container.single-line.horizontal.sizing.width.md}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.single-line.horizontal.sizing.min-height.lg}",
+                  "paddingTop": "{comp.input-label.container.single-line.horizontal.spacing.padding.block-start.lg}",
+                  "itemSpacing": "{comp.input-label.container.single-line.horizontal.spacing.gap.lg}",
+                  "width": "{comp.input-label.container.single-line.horizontal.sizing.width.lg}"
+                }
+              }
+            },
+            "spacing": {
+              "gap": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.2xs}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.2xs}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.xs}"
+                }
+              },
+              "padding": {
+                "block-start": {
+                  "sm": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  },
+                  "md": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  },
+                  "lg": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "multi-line": {
+          "vertical": {
+            "sizing": {
+              "min-height": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.3xs}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.3xs}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.3xs}"
+                }
+              }
+            },
+            "composition": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.multi-line.vertical.sizing.min-height.sm}",
+                  "paddingTop": "{comp.input-label.container.multi-line.vertical.spacing.padding.block-start.sm}",
+                  "itemSpacing": "{comp.input-label.container.multi-line.vertical.spacing.gap.sm}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.multi-line.vertical.sizing.min-height.md}",
+                  "paddingTop": "{comp.input-label.container.multi-line.vertical.spacing.padding.block-start.md}",
+                  "itemSpacing": "{comp.input-label.container.multi-line.vertical.spacing.gap.md}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.multi-line.vertical.sizing.min-height.lg}",
+                  "paddingTop": "{comp.input-label.container.multi-line.vertical.spacing.padding.block-start.lg}",
+                  "itemSpacing": "{comp.input-label.container.multi-line.vertical.spacing.gap.lg}"
+                }
+              }
+            },
+            "spacing": {
+              "gap": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.2xs}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.2xs}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.xs}"
+                }
+              },
+              "padding": {
+                "block-start": {
+                  "sm": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  },
+                  "md": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  },
+                  "lg": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  }
+                }
+              }
+            }
+          },
+          "horizontal": {
+            "sizing": {
+              "min-height": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.3xs}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.3xs}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.3xs}"
+                }
+              },
+              "width": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.2xl}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.2xl}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.2xl}"
+                }
+              }
+            },
+            "composition": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.multi-line.horizontal.sizing.min-height.sm}",
+                  "paddingTop": "{comp.input-label.container.multi-line.horizontal.spacing.padding.block-start.sm}",
+                  "itemSpacing": "{comp.input-label.container.multi-line.horizontal.spacing.gap.sm}",
+                  "width": "{comp.input-label.container.multi-line.horizontal.sizing.width.sm}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.multi-line.horizontal.sizing.min-height.md}",
+                  "paddingTop": "{comp.input-label.container.multi-line.horizontal.spacing.padding.block-start.md}",
+                  "itemSpacing": "{comp.input-label.container.multi-line.horizontal.spacing.gap.md}",
+                  "width": "{comp.input-label.container.multi-line.horizontal.sizing.width.md}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.multi-line.horizontal.sizing.min-height.lg}",
+                  "paddingTop": "{comp.input-label.container.multi-line.horizontal.spacing.padding.block-start.lg}",
+                  "itemSpacing": "{comp.input-label.container.multi-line.horizontal.spacing.gap.lg}",
+                  "width": "{comp.input-label.container.multi-line.horizontal.sizing.width.lg}"
+                }
+              }
+            },
+            "spacing": {
+              "gap": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.2xs}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.2xs}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.xs}"
+                }
+              },
+              "padding": {
+                "block-start": {
+                  "sm": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.field.padding.block.md} + {cont.border.width.field.base}"
+                  },
+                  "md": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.field.padding.block.md} + {cont.border.width.field.base}"
+                  },
+                  "lg": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.field.padding.block.lg} + {cont.border.width.field.base}"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "control": {
+          "vertical": {
+            "sizing": {
+              "min-height": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.3xs}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.3xs}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.3xs}"
+                }
+              }
+            },
+            "composition": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.control.vertical.sizing.min-height.sm}",
+                  "paddingTop": "{comp.input-label.container.control.vertical.spacing.padding.block-start.sm}",
+                  "itemSpacing": "{comp.input-label.container.control.vertical.spacing.gap.sm}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.control.vertical.sizing.min-height.md}",
+                  "paddingTop": "{comp.input-label.container.control.vertical.spacing.padding.block-start.sm}",
+                  "itemSpacing": "{comp.input-label.container.control.vertical.spacing.gap.md}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.control.vertical.sizing.min-height.lg}",
+                  "paddingTop": "{comp.input-label.container.control.vertical.spacing.padding.block-start.sm}",
+                  "itemSpacing": "{comp.input-label.container.control.vertical.spacing.gap.lg}"
+                }
+              }
+            },
+            "spacing": {
+              "gap": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.2xs}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.2xs}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.xs}"
+                }
+              },
+              "padding": {
+                "block-start": {
+                  "sm": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  },
+                  "md": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  },
+                  "lg": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  }
+                }
+              }
+            }
+          },
+          "horizontal": {
+            "sizing": {
+              "min-height": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.control.component.sm}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.control.component.md}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.control.component.lg}"
+                }
+              },
+              "width": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.2xl}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.2xl}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.common.2xl}"
+                }
+              }
+            },
+            "composition": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.control.horizontal.sizing.min-height.sm}",
+                  "paddingTop": "{comp.input-label.container.control.horizontal.spacing.padding.block-start.sm}",
+                  "itemSpacing": "{comp.input-label.container.control.horizontal.spacing.gap.sm}",
+                  "width": "{comp.input-label.container.control.horizontal.sizing.width.sm}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.control.horizontal.sizing.min-height.md}",
+                  "paddingTop": "{comp.input-label.container.control.horizontal.spacing.padding.block-start.md}",
+                  "itemSpacing": "{comp.input-label.container.control.horizontal.spacing.gap.md}",
+                  "width": "{comp.input-label.container.control.horizontal.sizing.width.md}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{comp.input-label.container.control.horizontal.sizing.min-height.lg}",
+                  "paddingTop": "{comp.input-label.container.control.horizontal.spacing.padding.block-start.lg}",
+                  "itemSpacing": "{comp.input-label.container.control.horizontal.spacing.gap.lg}",
+                  "width": "{comp.input-label.container.control.horizontal.sizing.width.lg}"
+                }
+              }
+            },
+            "spacing": {
+              "gap": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.2xs}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.2xs}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.xs}"
+                }
+              },
+              "padding": {
+                "block-start": {
+                  "sm": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  },
+                  "md": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  },
+                  "lg": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.common.padding.block.none}"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

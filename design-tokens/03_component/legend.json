@@ -1,0 +1,242 @@
+{
+  "comp": {
+    "legend": {
+      "label": {
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.bold}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            },
+            "invalid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.negative}"
+            },
+            "valid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.positive}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.bold}"
+            }
+          }
+        },
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.sm}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.md}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.lg}"
+          }
+        }
+      },
+      "icon-start": {
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.bold}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            },
+            "invalid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.negative}"
+            },
+            "valid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.positive}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.bold}"
+            }
+          }
+        },
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.sm}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.md}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.lg}"
+          }
+        }
+      },
+      "icon-end": {
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.bold}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            },
+            "invalid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.negative}"
+            },
+            "valid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.positive}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.bold}"
+            }
+          }
+        },
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.sm}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.md}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.lg}"
+          }
+        }
+      },
+      "necessity-indicator": {
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.bold}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            },
+            "invalid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.negative}"
+            },
+            "valid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.positive}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.bold}"
+            }
+          }
+        },
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.sm}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.md}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.lg}"
+          }
+        }
+      },
+      "container-inner": {
+        "spacing": {
+          "gap": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.sm}"
+            }
+          }
+        },
+        "composition": {
+          "sm": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.legend.container-inner.spacing.gap.sm}"
+            }
+          },
+          "md": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.legend.container-inner.spacing.gap.md}"
+            }
+          },
+          "lg": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.legend.container-inner.spacing.gap.md}"
+            }
+          }
+        }
+      },
+      "container": {
+        "composition": {
+          "sm": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.legend.container.spacing.gap.sm}"
+            }
+          },
+          "md": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.legend.container.spacing.gap.md}"
+            }
+          },
+          "lg": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.legend.container.spacing.gap.md}"
+            }
+          }
+        },
+        "spacing": {
+          "gap": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.sm}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

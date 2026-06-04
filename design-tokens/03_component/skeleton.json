@@ -1,0 +1,289 @@
+{
+  "comp": {
+    "skeleton": {
+      "opacity": {
+        "full": {
+          "$type": "opacity",
+          "$value": "{cont.opacity.common.full}",
+          "$description": "transparent — opacity is 0"
+        },
+        "subtler": {
+          "$type": "opacity",
+          "$value": "{cont.opacity.common.subtler}",
+          "$description": "opacity 0.24"
+        },
+        "minimal": {
+          "$type": "opacity",
+          "$value": "{cont.opacity.common.minimal}",
+          "$description": "opacity 0.48"
+        }
+      },
+      "container": {
+        "color": {
+          "bg": {
+            "base": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-05}"
+            },
+            "static": {
+              "$type": "color",
+              "$value": "rgba({comp.skeleton.container.color.bg.base}, {comp.skeleton.opacity.subtler})",
+              "$description": "Background colour for static animation — layer-05 with 0.24 opacity"
+            },
+            "fade": {
+              "$type": "color",
+              "$value": "{comp.skeleton.container.color.bg.base}",
+              "$description": "Background colour for fade animation (the animated property is opacity)"
+            },
+            "wipe": {
+              "$type": "color",
+              "$value": "rgba({comp.skeleton.container.color.bg.base}, {comp.skeleton.opacity.subtler})",
+              "$description": "Background colour for wipe animation. Gradient is applied as background-image"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "$value": "rgba({comp.skeleton.container.color.bg.base}, {comp.skeleton.opacity.minimal})",
+            "$description": "Border colour is used exclusively on grid skeleton"
+          }
+        },
+        "gradient": {
+          "wipe": {
+            "$type": "color",
+            "$value": "linear-gradient(90deg, rgba({comp.skeleton.container.color.bg.base}, {comp.skeleton.opacity.full}) 0%, rgba({comp.skeleton.container.color.bg.base}, {comp.skeleton.opacity.subtler}) 40%, rgba({comp.skeleton.container.color.bg.base}, {comp.skeleton.opacity.subtler}) 60%, rgba({comp.skeleton.container.color.bg.base}, {comp.skeleton.opacity.full}) 100%)"
+          }
+        }
+      },
+      "mask": {
+        "color": {
+          "bg": {
+            "$type": "color",
+            "$value": "{cont.color.ui.base.layer-01}"
+          }
+        },
+        "gradient": {
+          "$type": "color",
+          "$value": "linear-gradient(180deg, rgba({lit.color.palette.misc.black}, {cont.opacity.common.none}) 0%, rgba({lit.color.palette.misc.black}, {cont.opacity.common.full}) 100%)"
+        }
+      },
+      "shape": {
+        "sizing": {
+          "height": {
+            "xs": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.2xs}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.sm}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.md}"
+            },
+            "xl": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.xl}"
+            },
+            "2xl": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.2xl}"
+            }
+          },
+          "min-width": {
+            "xs": {
+              "$type": "dimension",
+              "$value": "{comp.skeleton.shape.sizing.height.xs}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{comp.skeleton.shape.sizing.height.sm}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{comp.skeleton.shape.sizing.height.md}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{comp.skeleton.shape.sizing.height.lg}"
+            },
+            "xl": {
+              "$type": "dimension",
+              "$value": "{comp.skeleton.shape.sizing.height.xl}"
+            },
+            "2xl": {
+              "$type": "dimension",
+              "$value": "{comp.skeleton.shape.sizing.height.2xl}"
+            }
+          }
+        },
+        "border": {
+          "radius": {
+            "base": {
+              "$type": "dimension",
+              "$value": "{cont.border.radius.common.sm}"
+            },
+            "full": {
+              "$type": "dimension",
+              "$value": "{cont.border.radius.common.full}"
+            }
+          }
+        }
+      },
+      "text": {
+        "container": {
+          "spacing": {
+            "row-gap": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.gap.xs}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.gap.xs}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.gap.sm}"
+              }
+            }
+          }
+        },
+        "sizing": {
+          "height": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.4xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.3xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.2xs}"
+            }
+          }
+        },
+        "border": {
+          "radius": {
+            "$type": "dimension",
+            "$value": "{cont.border.radius.common.xs}"
+          }
+        }
+      },
+      "grid": {
+        "cell": {
+          "container": {
+            "spacing": {
+              "padding": {
+                "inline": {
+                  "sm": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.field.padding.inline.sm}"
+                  },
+                  "md": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.field.padding.inline.md}"
+                  },
+                  "lg": {
+                    "$type": "dimension",
+                    "$value": "{cont.spacing.field.padding.inline.lg}"
+                  }
+                }
+              }
+            },
+            "sizing": {
+              "height": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.field.sm}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.field.md}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.sizing.field.lg}"
+                }
+              }
+            },
+            "border": {
+              "width": {
+                "inline-end": {
+                  "$type": "dimension",
+                  "$value": "{cont.border.width.common.subtle}"
+                }
+              }
+            },
+            "last-cell": {
+              "border": {
+                "width": {
+                  "inline-end": {
+                    "$type": "dimension",
+                    "$value": "{cont.border.width.common.none}"
+                  }
+                }
+              }
+            }
+          },
+          "sizing": {
+            "height": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.3xs}"
+            },
+            "width": {
+              "$type": "dimension",
+              "$value": "{cont.layout.grid.column.static.span.2}"
+            }
+          },
+          "border": {
+            "radius": {
+              "$type": "dimension",
+              "$value": "{cont.border.radius.common.xs}"
+            }
+          }
+        },
+        "row": {
+          "border": {
+            "width": {
+              "block-end": {
+                "$type": "dimension",
+                "$value": "{cont.border.width.common.subtle}"
+              }
+            }
+          },
+          "last-row": {
+            "border": {
+              "width": {
+                "block-end": {
+                  "$type": "dimension",
+                  "$value": "{cont.border.width.common.none}"
+                }
+              }
+            }
+          }
+        }
+      },
+      "transition": {
+        "fade": {
+          "duration": {
+            "$type": "duration",
+            "$value": "{lit.motion.duration.base} * 26"
+          }
+        },
+        "wipe": {
+          "duration": {
+            "$type": "duration",
+            "$value": "{lit.motion.duration.base} * 26"
+          }
+        }
+      }
+    }
+  }
+}

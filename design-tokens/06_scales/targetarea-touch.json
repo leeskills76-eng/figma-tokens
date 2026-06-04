@@ -1,0 +1,390 @@
+{
+  "cont": {
+    "sizing": {
+      "target-area": {
+        "base": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.xl}"
+        }
+      }
+    }
+  },
+  "comp": {
+    "radio-group": {
+      "container": {
+        "spacing": {
+          "row-gap": {
+            "vertical": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              }
+            },
+            "horizontal": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              }
+            }
+          },
+          "column-gap": {
+            "vertical": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              }
+            },
+            "horizontal": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.xl}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.2xl}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.2xl}"
+              }
+            }
+          },
+          "padding": {
+            "block-start": {
+              "vertical": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                }
+              },
+              "horizontal": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                }
+              }
+            },
+            "block-end": {
+              "vertical": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "(({cont.sizing.target-area.base} - {comp.radio.container.sizing.sm}) / 2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "(({cont.sizing.target-area.base} - {comp.radio.container.sizing.md}) / 2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "(({cont.sizing.target-area.base} - {comp.radio.container.sizing.lg}) / 2)"
+                }
+              },
+              "horizontal": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                }
+              }
+            }
+          }
+        },
+        "composition": {
+          "vertical": {
+            "sm": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.radio-group.container.spacing.padding.block-start.vertical.sm}",
+                "paddingBottom": "{comp.radio-group.container.spacing.padding.block-end.vertical.sm}",
+                "itemSpacing": "{comp.radio-group.container.spacing.column-gap.vertical.sm}",
+                "counterAxisSpacing": "{comp.radio-group.container.spacing.row-gap.vertical.sm}"
+              }
+            },
+            "md": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.radio-group.container.spacing.padding.block-start.vertical.md}",
+                "paddingBottom": "{comp.radio-group.container.spacing.padding.block-end.vertical.md}",
+                "itemSpacing": "{comp.radio-group.container.spacing.column-gap.vertical.md}",
+                "counterAxisSpacing": "{comp.radio-group.container.spacing.row-gap.vertical.md}"
+              }
+            },
+            "lg": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.radio-group.container.spacing.padding.block-start.vertical.lg}",
+                "paddingBottom": "{comp.radio-group.container.spacing.padding.block-end.vertical.lg}",
+                "itemSpacing": "{comp.radio-group.container.spacing.column-gap.vertical.lg}",
+                "counterAxisSpacing": "{comp.radio-group.container.spacing.row-gap.vertical.lg}"
+              }
+            }
+          },
+          "horizontal": {
+            "sm": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.radio-group.container.spacing.padding.block-start.horizontal.sm}",
+                "paddingBottom": "{comp.radio-group.container.spacing.padding.block-end.horizontal.sm}",
+                "itemSpacing": "{comp.radio-group.container.spacing.column-gap.horizontal.sm}",
+                "counterAxisSpacing": "{comp.radio-group.container.spacing.row-gap.horizontal.sm}"
+              }
+            },
+            "md": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.radio-group.container.spacing.padding.block-start.horizontal.md}",
+                "paddingBottom": "{comp.radio-group.container.spacing.padding.block-end.horizontal.md}",
+                "itemSpacing": "{comp.radio-group.container.spacing.column-gap.horizontal.md}",
+                "counterAxisSpacing": "{comp.radio-group.container.spacing.row-gap.horizontal.md}"
+              }
+            },
+            "lg": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.radio-group.container.spacing.padding.block-start.horizontal.lg}",
+                "paddingBottom": "{comp.radio-group.container.spacing.padding.block-end.horizontal.lg}",
+                "itemSpacing": "{comp.radio-group.container.spacing.column-gap.horizontal.lg}",
+                "counterAxisSpacing": "{comp.radio-group.container.spacing.row-gap.horizontal.lg}"
+              }
+            }
+          }
+        }
+      }
+    },
+    "checkbox-group": {
+      "container": {
+        "spacing": {
+          "row-gap": {
+            "vertical": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              }
+            },
+            "horizontal": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              }
+            }
+          },
+          "column-gap": {
+            "vertical": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.3xl}"
+              }
+            },
+            "horizontal": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.xl}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.2xl}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.2xl}"
+              }
+            }
+          },
+          "padding": {
+            "block-start": {
+              "vertical": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                }
+              },
+              "horizontal": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                }
+              }
+            },
+            "block-end": {
+              "vertical": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "(({cont.sizing.target-area.base} - {comp.radio.container.sizing.sm}) / 2)"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "(({cont.sizing.target-area.base} - {comp.radio.container.sizing.md}) / 2)"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "(({cont.sizing.target-area.base} - {comp.radio.container.sizing.lg}) / 2)"
+                }
+              },
+              "horizontal": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.padding.block.none}"
+                }
+              }
+            }
+          }
+        },
+        "composition": {
+          "vertical": {
+            "sm": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.checkbox-group.container.spacing.padding.block-start.vertical.sm}",
+                "paddingBottom": "{comp.checkbox-group.container.spacing.padding.block-end.vertical.sm}",
+                "itemSpacing": "{comp.checkbox-group.container.spacing.column-gap.vertical.sm}",
+                "counterAxisSpacing": "{comp.checkbox-group.container.spacing.row-gap.vertical.sm}"
+              }
+            },
+            "md": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.checkbox-group.container.spacing.padding.block-start.vertical.md}",
+                "paddingBottom": "{comp.checkbox-group.container.spacing.padding.block-end.vertical.md}",
+                "itemSpacing": "{comp.checkbox-group.container.spacing.column-gap.vertical.md}",
+                "counterAxisSpacing": "{comp.checkbox-group.container.spacing.row-gap.vertical.md}"
+              }
+            },
+            "lg": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.checkbox-group.container.spacing.padding.block-start.vertical.lg}",
+                "paddingBottom": "{comp.checkbox-group.container.spacing.padding.block-end.vertical.lg}",
+                "itemSpacing": "{comp.checkbox-group.container.spacing.column-gap.vertical.lg}",
+                "counterAxisSpacing": "{comp.checkbox-group.container.spacing.row-gap.vertical.lg}"
+              }
+            }
+          },
+          "horizontal": {
+            "sm": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.checkbox-group.container.spacing.padding.block-start.horizontal.sm}",
+                "paddingBottom": "{comp.checkbox-group.container.spacing.padding.block-end.horizontal.sm}",
+                "itemSpacing": "{comp.checkbox-group.container.spacing.column-gap.horizontal.sm}",
+                "counterAxisSpacing": "{comp.checkbox-group.container.spacing.row-gap.horizontal.sm}"
+              }
+            },
+            "md": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.checkbox-group.container.spacing.padding.block-start.horizontal.md}",
+                "paddingBottom": "{comp.checkbox-group.container.spacing.padding.block-end.horizontal.md}",
+                "itemSpacing": "{comp.checkbox-group.container.spacing.column-gap.horizontal.md}",
+                "counterAxisSpacing": "{comp.checkbox-group.container.spacing.row-gap.horizontal.md}"
+              }
+            },
+            "lg": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.checkbox-group.container.spacing.padding.block-start.horizontal.lg}",
+                "paddingBottom": "{comp.checkbox-group.container.spacing.padding.block-end.horizontal.lg}",
+                "itemSpacing": "{comp.checkbox-group.container.spacing.column-gap.horizontal.lg}",
+                "counterAxisSpacing": "{comp.checkbox-group.container.spacing.row-gap.horizontal.lg}"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

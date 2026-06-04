@@ -1,0 +1,52 @@
+{
+  "comp": {
+    "scroll": {
+      "container": {
+        "color": {
+          "overflow-right": {
+            "$type": "color",
+            "$value": "linear-gradient(270deg, rgba({cont.color.ui.base.layer-01}, {cont.opacity.common.none}) 0%, rgba({cont.color.ui.base.layer-01}, {cont.opacity.common.full}) 100%)"
+          },
+          "overflow-left": {
+            "$type": "color",
+            "$value": "linear-gradient(270deg, rgba({cont.color.ui.base.layer-01}, {cont.opacity.common.none}) 100%, rgba({cont.color.ui.base.layer-01}, {cont.opacity.common.full}) 0%)"
+          },
+          "overflow-top": {
+            "$type": "color",
+            "$value": "linear-gradient(180deg, rgba({cont.color.ui.base.layer-01}, {cont.opacity.common.none}) 0%, rgba({cont.color.ui.base.layer-01}, {cont.opacity.common.full}) 100%)"
+          },
+          "overflow-bottom": {
+            "$type": "color",
+            "$value": "linear-gradient(180deg, rgba({cont.color.ui.base.layer-01}, {cont.opacity.common.none}) 100%, rgba({cont.color.ui.base.layer-01}, {cont.opacity.common.full}) 0%)"
+          }
+        },
+        "composition": {
+          "overflow-right": {
+            "$type": "composition",
+            "$value": {
+              "fill": "{comp.scroll.container.color.overflow-right}"
+            }
+          },
+          "overflow-left": {
+            "$type": "composition",
+            "$value": {
+              "fill": "{comp.scroll.container.color.overflow-left}"
+            }
+          },
+          "overflow-top": {
+            "$type": "composition",
+            "$value": {
+              "fill": "{comp.scroll.container.color.overflow-top}"
+            }
+          },
+          "overflow-bottom": {
+            "$type": "composition",
+            "$value": {
+              "fill": "{comp.scroll.container.color.overflow-bottom}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

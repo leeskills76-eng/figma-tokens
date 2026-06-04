@@ -1,0 +1,286 @@
+{
+  "cont": {
+    "sizing": {
+      "common": {
+        "7xs": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.5}"
+        },
+        "6xs": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.10}"
+        },
+        "5xs": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.25}"
+        },
+        "4xs": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.50}"
+        },
+        "3xs": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.75}"
+        },
+        "2xs": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.100}"
+        },
+        "xs": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.150}"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.200}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.300}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.400}"
+        },
+        "xl": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.500}"
+        },
+        "2xl": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.700}"
+        },
+        "3xl": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.1000}"
+        },
+        "4xl": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.1100}"
+        },
+        "5xl": {
+          "$type": "dimension",
+          "$value": "{lit.sizing.adaptive.1400}"
+        },
+        "component": {
+          "2xs": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.common.2xs}"
+          },
+          "xs": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.common.xs}"
+          },
+          "sm": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.common.sm}"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.common.md}"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.common.xl}"
+          }
+        }
+      },
+      "action": {
+        "xs": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.xs}"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.sm}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.md}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.xl}"
+        }
+      },
+      "control": {
+        "2xs": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.4xs}"
+        },
+        "xs": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.3xs}"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.2xs}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.xs}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.sm}"
+        },
+        "xl": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.md}"
+        },
+        "2xl": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.lg}"
+        },
+        "3xl": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.xl}"
+        },
+        "component": {
+          "sm": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.common.component.2xs}"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.common.component.xs}"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.common.component.sm}"
+          },
+          "xl": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.common.component.md}"
+          },
+          "2xl": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.common.component.lg}"
+          }
+        }
+      },
+      "field": {
+        "xs": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.xs}"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.sm}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.md}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.xl}"
+        }
+      },
+      "icon": {
+        "xs": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.3xs}",
+          "$description": "This is a temporary token only to be used by design, whilst iconography handoff process is being refined."
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.2xs}",
+          "$description": "This is a temporary token only to be used by design, whilst iconography handoff process is being refined."
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.xs}",
+          "$description": "This is a temporary token only to be used by design, whilst iconography handoff process is being refined."
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.sm}",
+          "$description": "This is a temporary token only to be used by design, whilst iconography handoff process is being refined."
+        }
+      },
+      "menu": {
+        "sm": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.sm}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.md}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.xl}"
+        }
+      },
+      "nav": {
+        "sm": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.sm}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.md}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.xl}"
+        }
+      },
+      "status": {
+        "2xs": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.2xs}"
+        },
+        "xs": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.xs}"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.sm}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.md}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.2xl}"
+        }
+      },
+      "ui": {
+        "xs": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.sm}"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.md}"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.lg}"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.2xl}"
+        },
+        "xl": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.3xl}"
+        },
+        "2xl": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.4xl}"
+        }
+      },
+      "target-area": {
+        "base": {
+          "$type": "dimension",
+          "$value": "{cont.sizing.common.sm}"
+        }
+      }
+    }
+  }
+}

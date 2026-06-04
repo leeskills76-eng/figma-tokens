@@ -1,0 +1,58 @@
+{
+  "comp": {
+    "chart": {
+      "base": {
+        "title": {
+          "label": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.bold}"
+          }
+        },
+        "sub-title": {
+          "label": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.subtle}"
+          }
+        },
+        "legend": {
+          "label": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.moderate}"
+          }
+        },
+        "axis": {
+          "title": {
+            "bold": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.moderate}"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            }
+          },
+          "label": {
+            "bold": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.moderate}"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            }
+          },
+          "grid": {
+            "bold": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-05}"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-03}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

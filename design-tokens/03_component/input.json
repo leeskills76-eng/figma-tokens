@@ -1,0 +1,122 @@
+{
+  "comp": {
+    "input": {
+      "container": {
+        "spacing": {
+          "gap": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.sm}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.md}"
+            }
+          }
+        },
+        "composition": {
+          "sm": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.input.container.spacing.gap.sm}"
+            }
+          },
+          "md": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.input.container.spacing.gap.md}"
+            }
+          },
+          "lg": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.input.container.spacing.gap.lg}"
+            }
+          }
+        }
+      },
+      "container-inner": {
+        "spacing": {
+          "gap": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.sm}"
+            }
+          }
+        },
+        "composition": {
+          "sm": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.input.container-inner.spacing.gap.sm}"
+            }
+          },
+          "md": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.input.container-inner.spacing.gap.md}"
+            }
+          },
+          "lg": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.input.container-inner.spacing.gap.lg}"
+            }
+          }
+        }
+      },
+      "assistive": {
+        "container": {
+          "spacing": {
+            "gap": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.gap.xs}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.gap.sm}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.gap.sm}"
+              }
+            }
+          }
+        },
+        "composition": {
+          "sm": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.input.assistive.container.spacing.gap.sm}"
+            }
+          },
+          "md": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.input.assistive.container.spacing.gap.md}"
+            }
+          },
+          "lg": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.input.assistive.container.spacing.gap.lg}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

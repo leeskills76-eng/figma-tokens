@@ -1,0 +1,66 @@
+{
+  "lit": {
+    "opacity": {
+      "0": {
+        "$type": "opacity",
+        "$value": "0"
+      },
+      "50": {
+        "$type": "opacity",
+        "$value": "0.04"
+      },
+      "100": {
+        "$type": "opacity",
+        "$value": "0.08"
+      },
+      "200": {
+        "$type": "opacity",
+        "$value": "0.12"
+      },
+      "300": {
+        "$type": "opacity",
+        "$value": "0.16"
+      },
+      "400": {
+        "$type": "opacity",
+        "$value": "0.20"
+      },
+      "500": {
+        "$type": "opacity",
+        "$value": "0.24"
+      },
+      "600": {
+        "$type": "opacity",
+        "$value": "0.32"
+      },
+      "700": {
+        "$type": "opacity",
+        "$value": "0.40"
+      },
+      "800": {
+        "$type": "opacity",
+        "$value": "0.48"
+      },
+      "900": {
+        "$type": "opacity",
+        "$value": "0.56"
+      },
+      "1000": {
+        "$type": "opacity",
+        "$value": "0.64"
+      },
+      "1100": {
+        "$type": "opacity",
+        "$value": "0.72"
+      },
+      "1200": {
+        "$type": "opacity",
+        "$value": "0.80"
+      },
+      "1300": {
+        "$type": "opacity",
+        "$value": "1"
+      }
+    }
+  }
+}

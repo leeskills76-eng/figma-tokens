@@ -1,0 +1,372 @@
+{
+  "comp": {
+    "alert": {
+      "message-secondary": {
+        "color": {
+          "fg": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.moderate-inverse}"
+          }
+        }
+      },
+      "message-primary": {
+        "color": {
+          "fg": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.bold-inverse}"
+          }
+        }
+      },
+      "timestamp": {
+        "color": {
+          "fg": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.moderate-inverse}"
+          }
+        }
+      },
+      "container": {
+        "color": {
+          "bg": {
+            "info": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.info}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.info-subtle}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.info-subtle}"
+              }
+            },
+            "positive": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.positive}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.positive-subtle}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.positive-subtle}"
+              }
+            },
+            "warning": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.warning}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.warning-subtle}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.warning-subtle}"
+              }
+            },
+            "negative": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.negative}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.negative-subtle}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.negative-subtle}"
+              }
+            },
+            "neutral": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.neutral-subtle}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.neutral-subtle}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.neutral-subtle}"
+              }
+            },
+            "buy": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.buy-subtle}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.buy-subtle}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.buy-subtle}"
+              }
+            },
+            "sell": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.sell-subtle}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.sell-subtle}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.sell-subtle}"
+              }
+            }
+          },
+          "border": {
+            "info": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              }
+            },
+            "positive": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              }
+            },
+            "warning": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              }
+            },
+            "negative": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              }
+            },
+            "neutral": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              }
+            },
+            "buy": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              }
+            },
+            "sell": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.common.transparent.base}"
+              }
+            }
+          }
+        }
+      },
+      "indicator": {
+        "color": {
+          "border": {
+            "info": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.info}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.info}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.info}"
+              }
+            },
+            "positive": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.positive}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.positive}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.positive}"
+              }
+            },
+            "warning": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.warning}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.warning}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.warning}"
+              }
+            },
+            "negative": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.negative}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.negative}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.negative}"
+              }
+            },
+            "neutral": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.neutral}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.neutral}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.neutral}"
+              }
+            },
+            "buy": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.buy}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.buy}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.buy}"
+              }
+            },
+            "sell": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.sell}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.sell}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.status.sell}"
+              }
+            }
+          }
+        }
+      },
+      "icon": {
+        "color": {
+          "fg": {
+            "info": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.info}"
+            },
+            "positive": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.positive}"
+            },
+            "warning": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.warning}"
+            },
+            "negative": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.negative}"
+            },
+            "neutral": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.neutral}"
+            },
+            "buy": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.buy}"
+            },
+            "sell": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.sell}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

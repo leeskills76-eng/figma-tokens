@@ -1,0 +1,10 @@
+{
+  "lit": {
+    "sizing": {
+      "base": {
+        "$type": "dimension",
+        "$value": "{lit.sizing.core} * {lit.sizing.scale-ratio.50}"
+      }
+    }
+  }
+}

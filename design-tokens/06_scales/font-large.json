@@ -1,0 +1,12 @@
+{
+  "lit": {
+    "typography": {
+      "zoom-adjust": {
+        "preferred": {
+          "$type": "fontSizes",
+          "$value": "{lit.typography.zoom-adjust.150}"
+        }
+      }
+    }
+  }
+}

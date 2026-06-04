@@ -1,0 +1,278 @@
+{
+  "cont": {
+    "layout": {
+      "breakpoint": {
+        "xs": {
+          "$type": "dimension",
+          "$value": "356",
+          "$description": "Breakpoint starts from 356px, e.g. `(min-width: {cont.layout.breakpoint.xs})`"
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "768",
+          "$description": "Breakpoint starts from 768px, e.g. `(min-width: {cont.layout.breakpoint.sm})`"
+        },
+        "md": {
+          "$type": "dimension",
+          "$value": "1024",
+          "$description": "Breakpoint starts from 1024px, e.g. `(min-width: {cont.layout.breakpoint.md})`"
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "1280",
+          "$description": "Breakpoint starts from 1280px, e.g. `(min-width: {cont.layout.breakpoint.lg})`"
+        },
+        "xl": {
+          "$type": "dimension",
+          "$value": "1568",
+          "$description": "Breakpoint starts from 1568px, e.g. `(min-width: {cont.layout.breakpoint.xl})`"
+        }
+      },
+      "media-query": {
+        "viewport": {
+          "min-width": {
+            "xs": {
+              "$type": "dimension",
+              "$value": "{cont.layout.breakpoint.xs}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.layout.breakpoint.sm}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.layout.breakpoint.md}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.layout.breakpoint.lg}"
+            },
+            "xl": {
+              "$type": "dimension",
+              "$value": "{cont.layout.breakpoint.xl}"
+            }
+          },
+          "max-width": {
+            "default": {
+              "$type": "dimension",
+              "$value": "{cont.layout.breakpoint.xs}",
+              "$description": "The default max-width of the container when no media-queries are applied"
+            },
+            "xs": {
+              "$type": "dimension",
+              "$value": "{cont.layout.breakpoint.sm} - {lit.sizing.fixed.5}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.layout.breakpoint.md} - {lit.sizing.fixed.5}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.layout.breakpoint.lg} - {lit.sizing.fixed.5}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.layout.breakpoint.xl} - {lit.sizing.fixed.5}"
+            }
+          }
+        }
+      },
+      "grid": {
+        "container": {
+          "padding": {
+            "inline": {
+              "none": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.none}"
+              },
+              "xs": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.lg}"
+              },
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.xl}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.xl}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.xl}"
+              },
+              "xl": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.xl}"
+              }
+            }
+          }
+        },
+        "column": {
+          "count": {
+            "xs": {
+              "$type": "number",
+              "$value": "2"
+            },
+            "sm": {
+              "$type": "number",
+              "$value": "{cont.layout.grid.column.count.xs} * 2"
+            },
+            "md": {
+              "$type": "number",
+              "$value": "{cont.layout.grid.column.count.sm} * 2"
+            },
+            "lg": {
+              "$type": "number",
+              "$value": "{cont.layout.grid.column.count.md} * 2"
+            },
+            "xl": {
+              "$type": "number",
+              "$value": "{cont.layout.grid.column.count.lg}"
+            }
+          },
+          "gap": {
+            "collapsed": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.5}"
+            },
+            "none": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.none}"
+            },
+            "xs": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.md}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.lg}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.lg}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.lg}"
+            },
+            "xl": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.lg}"
+            }
+          },
+          "static": {
+            "count": {
+              "xs": {
+                "$type": "number",
+                "$value": "floor(roundTo({cont.layout.media-query.viewport.min-width.xs} - {cont.layout.grid.container.padding.inline.xs}, 0) / {cont.layout.grid.column.static.base})"
+              },
+              "sm": {
+                "$type": "number",
+                "$value": "floor(roundTo({cont.layout.media-query.viewport.min-width.sm} - {cont.layout.grid.container.padding.inline.sm}, 0) / {cont.layout.grid.column.static.base})"
+              },
+              "md": {
+                "$type": "number",
+                "$value": "floor(roundTo({cont.layout.media-query.viewport.min-width.md} - {cont.layout.grid.container.padding.inline.md}, 0) / {cont.layout.grid.column.static.base})"
+              },
+              "lg": {
+                "$type": "number",
+                "$value": "floor(roundTo({cont.layout.media-query.viewport.min-width.lg} - {cont.layout.grid.container.padding.inline.lg}, 0) / {cont.layout.grid.column.static.base})"
+              },
+              "xl": {
+                "$type": "number",
+                "$value": "{cont.layout.grid.column.static.count.lg}"
+              }
+            },
+            "base": {
+              "$type": "dimension",
+              "$value": "{lit.sizing.fixed.700}"
+            },
+            "span": {
+              "1": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.static.base}"
+              },
+              "2": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.static.base} * 2"
+              },
+              "3": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.static.base} * 3"
+              },
+              "4": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.static.base} * 4"
+              },
+              "5": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.static.base} * 5"
+              },
+              "6": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.static.base} * 6"
+              },
+              "7": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.static.base} * 7"
+              },
+              "8": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.static.base} * 8"
+              },
+              "9": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.static.base} * 9"
+              },
+              "10": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.static.base} * 10"
+              },
+              "11": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.static.base} * 11"
+              },
+              "12": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.static.base} * 12"
+              }
+            }
+          }
+        },
+        "row": {
+          "gap": {
+            "collapsed": {
+              "$type": "dimension",
+              "$value": "{cont.layout.grid.column.gap.collapsed}"
+            },
+            "none": {
+              "$type": "dimension",
+              "$value": "{cont.layout.grid.column.gap.none}"
+            },
+            "xs": {
+              "$type": "dimension",
+              "$value": "{cont.layout.grid.column.gap.xs}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.layout.grid.column.gap.sm}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.layout.grid.column.gap.md}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.layout.grid.column.gap.lg}"
+            },
+            "xl": {
+              "$type": "dimension",
+              "$value": "{cont.layout.grid.column.gap.xl}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

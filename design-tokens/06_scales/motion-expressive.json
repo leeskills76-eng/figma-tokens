@@ -1,0 +1,88 @@
+{
+  "lit": {
+    "motion": {
+      "timing": {
+        "linear": {
+          "$type": "cubicBezier",
+          "$value": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "$description": "Linear timing function with no exaggeration"
+        },
+        "ease": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.3,
+            0,
+            0.3,
+            1.5
+          ],
+          "$description": "A more dynamic ease function with an exaggerated smoothness and bounce"
+        },
+        "ease-in": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.5,
+            0,
+            1,
+            1.2
+          ],
+          "$description": "Stronger acceleration from zero velocity for a dramatic entry"
+        },
+        "ease-out": {
+          "$type": "cubicBezier",
+          "$value": [
+            0,
+            0,
+            0.4,
+            1.5
+          ],
+          "$description": "Slower, more dramatic deceleration for a noticeable finish"
+        },
+        "ease-in-and-out": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.6,
+            0,
+            0.4,
+            1
+          ],
+          "$description": "Sharper acceleration and deceleration for stronger contrast"
+        },
+        "ease-in-back": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.7,
+            -0.4,
+            0.8,
+            0.2
+          ],
+          "$description": "Exaggerated back-based ease-in with a dramatic initial pullback"
+        },
+        "ease-out-back": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.15,
+            0.95,
+            0.3,
+            1.75
+          ],
+          "$description": "Dramatic ease-out with a noticeable backward overshoot at the end"
+        },
+        "ease-in-and-out-back": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.8,
+            -0.6,
+            0.2,
+            1.7
+          ],
+          "$description": "Highly expressive ease-in-out with strong backward overshoot and intense transitions"
+        }
+      }
+    }
+  }
+}

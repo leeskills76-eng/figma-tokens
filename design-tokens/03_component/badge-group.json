@@ -1,0 +1,24 @@
+{
+  "comp": {
+    "badge-group": {
+      "container": {
+        "spacing": {
+          "gap": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.sm}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

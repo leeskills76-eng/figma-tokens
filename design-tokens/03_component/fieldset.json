@@ -1,0 +1,242 @@
+{
+  "comp": {
+    "fieldset": {
+      "container": {
+        "spacing": {
+          "gap": {
+            "vertical": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.lg}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.xl}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.2xl}"
+              }
+            },
+            "horizontal": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.lg}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.xl}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.control.gap.2xl}"
+              }
+            }
+          }
+        },
+        "composition": {
+          "vertical": {
+            "sm": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.fieldset.container.spacing.gap.vertical.sm}"
+              }
+            },
+            "md": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.fieldset.container.spacing.gap.vertical.md}"
+              }
+            },
+            "lg": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.fieldset.container.spacing.gap.vertical.lg}"
+              }
+            }
+          },
+          "horizontal": {
+            "sm": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.fieldset.container.spacing.gap.horizontal.sm}"
+              }
+            },
+            "md": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.fieldset.container.spacing.gap.horizontal.md}"
+              }
+            },
+            "lg": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.fieldset.container.spacing.gap.horizontal.lg}"
+              }
+            }
+          }
+        }
+      },
+      "content": {
+        "container": {
+          "spacing": {
+            "gap": {
+              "vertical": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.gap.md}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.gap.lg}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.gap.xl}"
+                }
+              },
+              "horizontal": {
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.gap.xl}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.gap.2xl}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.control.gap.2xl}"
+                }
+              }
+            }
+          },
+          "composition": {
+            "vertical": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.fieldset.content.container.spacing.gap.vertical.sm}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.fieldset.content.container.spacing.gap.vertical.md}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.fieldset.content.container.spacing.gap.vertical.lg}"
+                }
+              }
+            },
+            "horizontal": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.fieldset.content.container.spacing.gap.horizontal.sm}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.fieldset.content.container.spacing.gap.horizontal.md}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.fieldset.content.container.spacing.gap.horizontal.lg}"
+                }
+              }
+            }
+          }
+        }
+      },
+      "header": {
+        "container": {
+          "spacing": {
+            "gap": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.gap.2xs}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.gap.xs}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.gap.sm}"
+              }
+            }
+          },
+          "composition": {
+            "sm": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.fieldset.header.container.spacing.gap.sm}"
+              }
+            },
+            "md": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.fieldset.header.container.spacing.gap.md}"
+              }
+            },
+            "lg": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.fieldset.header.container.spacing.gap.lg}"
+              }
+            }
+          }
+        }
+      },
+      "description": {
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.bold}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            },
+            "invalid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.negative}"
+            },
+            "valid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.positive}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.bold}"
+            }
+          }
+        },
+        "text": {
+          "typography": {
+            "sm": {
+              "$type": "typography",
+              "$value": "{cont.typography.productive.body.sm}"
+            },
+            "md": {
+              "$type": "typography",
+              "$value": "{cont.typography.productive.body.md}"
+            },
+            "lg": {
+              "$type": "typography",
+              "$value": "{cont.typography.productive.body.lg}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

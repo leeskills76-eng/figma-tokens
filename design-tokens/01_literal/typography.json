@@ -1,0 +1,396 @@
+{
+  "lit": {
+    "typography": {
+      "root-size": {
+        "$type": "fontSizes",
+        "$value": "16",
+        "$description": "root-size is the numeric value representing the font size applied to the root document element (typically <html>). This value forms the baseline for all relative font sizing in the design system. The default value in most browsers is typically set to 16px"
+      },
+      "zoom-adjust": {
+        "25": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.zoom-adjust.50} * 0.9)"
+        },
+        "50": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.zoom-adjust.75} * 0.9)"
+        },
+        "75": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.zoom-adjust.100} * 0.9)"
+        },
+        "100": {
+          "$type": "fontSizes",
+          "$value": "{lit.typography.root-size}"
+        },
+        "150": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.zoom-adjust.100} * 1.1)"
+        },
+        "200": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.zoom-adjust.150} * 1.1)"
+        },
+        "300": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.zoom-adjust.200} * 1.1)"
+        },
+        "400": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.zoom-adjust.300} * 1.1)"
+        },
+        "500": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.zoom-adjust.400} * 1.1)"
+        },
+        "preferred": {
+          "$type": "fontSizes",
+          "$value": "{lit.typography.zoom-adjust.100}",
+          "$description": "zoom-adjust alters the base (browser default) font size based on user preference"
+        }
+      },
+      "font-scale": {
+        "25": {
+          "$type": "number",
+          "$value": "0.6875"
+        },
+        "50": {
+          "$type": "number",
+          "$value": "0.75"
+        },
+        "75": {
+          "$type": "number",
+          "$value": "0.875"
+        },
+        "100": {
+          "$type": "number",
+          "$value": "1"
+        },
+        "200": {
+          "$type": "number",
+          "$value": "1.125"
+        },
+        "300": {
+          "$type": "number",
+          "$value": "1.25"
+        },
+        "400": {
+          "$type": "number",
+          "$value": "1.5"
+        },
+        "500": {
+          "$type": "number",
+          "$value": "1.75"
+        },
+        "600": {
+          "$type": "number",
+          "$value": "2"
+        },
+        "700": {
+          "$type": "number",
+          "$value": "2.5"
+        },
+        "800": {
+          "$type": "number",
+          "$value": "3"
+        },
+        "900": {
+          "$type": "number",
+          "$value": "3.5"
+        },
+        "1000": {
+          "$type": "number",
+          "$value": "4.5"
+        },
+        "1100": {
+          "$type": "number",
+          "$value": "6"
+        },
+        "1200": {
+          "$type": "number",
+          "$value": "8"
+        }
+      },
+      "base": {
+        "$type": "fontSizes",
+        "$value": "{lit.typography.zoom-adjust.preferred}"
+      },
+      "font-size": {
+        "25": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.25} * {lit.typography.base})"
+        },
+        "50": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.50} * {lit.typography.base})"
+        },
+        "75": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.75} * {lit.typography.base})"
+        },
+        "100": {
+          "$type": "fontSizes",
+          "$value": " {lit.typography.base}"
+        },
+        "200": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.200} * {lit.typography.base})"
+        },
+        "300": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.300} * {lit.typography.base})"
+        },
+        "400": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.400} * {lit.typography.base})"
+        },
+        "500": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.500} * {lit.typography.base})"
+        },
+        "600": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.600} * {lit.typography.base})"
+        },
+        "700": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.700} * {lit.typography.base})"
+        },
+        "800": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.800} * {lit.typography.base})"
+        },
+        "900": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.900} * {lit.typography.base})"
+        },
+        "1000": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.1000} * {lit.typography.base})"
+        },
+        "1100": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.1100} * {lit.typography.base})"
+        },
+        "1200": {
+          "$type": "fontSizes",
+          "$value": "round({lit.typography.font-scale.1200} * {lit.typography.base})"
+        }
+      },
+      "line-height": {
+        "0": {
+          "$type": "lineHeights",
+          "$value": "100%"
+        },
+        "100": {
+          "$type": "lineHeights",
+          "$value": "112.5%"
+        },
+        "200": {
+          "$type": "lineHeights",
+          "$value": "125%"
+        },
+        "300": {
+          "$type": "lineHeights",
+          "$value": "137.5%"
+        },
+        "400": {
+          "$type": "lineHeights",
+          "$value": "150%"
+        }
+      },
+      "font-weight": {
+        "numeric": {
+          "100": {
+            "$type": "fontWeights",
+            "$value": "100",
+            "$description": "Common weight name: Thin (Hairline)"
+          },
+          "200": {
+            "$type": "fontWeights",
+            "$value": "200",
+            "$description": "Common weight name: Extra Light (Ultra Light)"
+          },
+          "300": {
+            "$type": "fontWeights",
+            "$value": "300",
+            "$description": "Common weight name: Light"
+          },
+          "400": {
+            "$type": "fontWeights",
+            "$value": "400",
+            "$description": "Common weight name: Normal (Regular)"
+          },
+          "500": {
+            "$type": "fontWeights",
+            "$value": "500",
+            "$description": "Common weight name: Medium"
+          },
+          "600": {
+            "$type": "fontWeights",
+            "$value": "600",
+            "$description": "Common weight name: Semi Bold (Demi Bold)"
+          },
+          "700": {
+            "$type": "fontWeights",
+            "$value": "700",
+            "$description": "Common weight name: Bold"
+          },
+          "800": {
+            "$type": "fontWeights",
+            "$value": "800",
+            "$description": "Common weight name: Extra Bold (Ultra Bold)"
+          },
+          "900": {
+            "$type": "fontWeights",
+            "$value": "900",
+            "$description": "Common weight name: Black (Heavy)"
+          },
+          "950": {
+            "$type": "fontWeights",
+            "$value": "950",
+            "$description": "Common weight name: Extra Black (Ultra Black)"
+          }
+        },
+        "descriptive": {
+          "thin": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.100}"
+          },
+          "hairline": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.100}"
+          },
+          "extra-light": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.200}"
+          },
+          "ultra-light": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.200}"
+          },
+          "light": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.300}"
+          },
+          "normal": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.400}"
+          },
+          "regular": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.400}"
+          },
+          "medium": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.500}"
+          },
+          "semi-bold": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.600}"
+          },
+          "demi-bold": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.600}"
+          },
+          "bold": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.700}"
+          },
+          "extra-bold": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.800}"
+          },
+          "ultra-bold": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.800}"
+          },
+          "black": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.900}"
+          },
+          "heavy": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.900}"
+          },
+          "extra-black": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.950}"
+          },
+          "ultra-black": {
+            "$type": "fontWeights",
+            "$value": "{lit.typography.font-weight.numeric.950}"
+          }
+        }
+      },
+      "font-family": {
+        "100": {
+          "$type": "fontFamilies",
+          "$value": "Inter"
+        },
+        "200": {
+          "$type": "fontFamilies",
+          "$value": "ION Icons"
+        }
+      },
+      "text-case": {
+        "uppercase": {
+          "$type": "textCase",
+          "$value": "uppercase"
+        },
+        "lowercase": {
+          "$type": "textCase",
+          "$value": "lowercase"
+        },
+        "capitalize": {
+          "$type": "textCase",
+          "$value": "capitalize"
+        },
+        "none": {
+          "$type": "textCase",
+          "$value": "none"
+        }
+      },
+      "letter-spacing": {
+        "0": {
+          "$type": "letterSpacing",
+          "$value": "0%"
+        },
+        "100": {
+          "$type": "letterSpacing",
+          "$value": "8%"
+        }
+      },
+      "paragraph-spacing": {
+        "0": {
+          "$type": "paragraphSpacing",
+          "$value": "1"
+        },
+        "50": {
+          "$type": "paragraphSpacing",
+          "$value": "1.25"
+        },
+        "75": {
+          "$type": "paragraphSpacing",
+          "$value": "1.375"
+        },
+        "100": {
+          "$type": "paragraphSpacing",
+          "$value": "1.5"
+        },
+        "200": {
+          "$type": "paragraphSpacing",
+          "$value": "1.75"
+        },
+        "300": {
+          "$type": "paragraphSpacing",
+          "$value": "2"
+        }
+      },
+      "fnt-feature": {
+        "$type": "fntFeature",
+        "$value": "font-feature-settings: 'tnum' on, 'lnum' on"
+      }
+    }
+  }
+}

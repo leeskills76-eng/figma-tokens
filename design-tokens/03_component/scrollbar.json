@@ -1,0 +1,138 @@
+{
+  "comp": {
+    "scrollbar": {
+      "handle": {
+        "container": {
+          "color": {
+            "bg": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.base.layer-04}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.base.layer-05}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.base.layer-05}"
+              }
+            },
+            "border": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.ui.base.layer-04}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.ui.base.layer-05}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.ui.base.layer-05}"
+              }
+            }
+          },
+          "sizing": {
+            "height": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.lg}"
+            },
+            "width": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.4xs}"
+            }
+          },
+          "border": {
+            "radius": {
+              "$type": "dimension",
+              "$value": "{cont.border.radius.common.sm}"
+            }
+          }
+        },
+        "vertical": {
+          "container": {
+            "composition": {
+              "$type": "composition",
+              "$value": {
+                "fill": "{comp.scrollbar.handle.container.color.bg.enabled}",
+                "width": "{comp.scrollbar.handle.container.sizing.width}",
+                "height": "{comp.scrollbar.handle.container.sizing.height}",
+                "borderRadius": "{comp.scrollbar.handle.container.border.radius}"
+              }
+            }
+          }
+        },
+        "horizontal": {
+          "container": {
+            "composition": {
+              "$type": "composition",
+              "$value": {
+                "fill": "{comp.scrollbar.handle.container.color.bg.enabled}",
+                "width": "{comp.scrollbar.handle.container.sizing.height}",
+                "height": "{comp.scrollbar.handle.container.sizing.width}",
+                "borderRadius": "{comp.scrollbar.handle.container.border.radius}"
+              }
+            }
+          }
+        }
+      },
+      "track": {
+        "container": {
+          "color": {
+            "bg": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            }
+          },
+          "sizing": {
+            "height": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.2xs}"
+            },
+            "width": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.2xs}"
+            }
+          }
+        },
+        "vertical": {
+          "container": {
+            "composition": {
+              "$type": "composition",
+              "$value": {
+                "fill": "{comp.scrollbar.track.container.color.bg}",
+                "width": "{comp.scrollbar.track.container.sizing.width}"
+              }
+            }
+          }
+        },
+        "horizontal": {
+          "container": {
+            "composition": {
+              "$type": "composition",
+              "$value": {
+                "fill": "{comp.scrollbar.track.container.color.bg}",
+                "height": "{comp.scrollbar.track.container.sizing.height}"
+              }
+            }
+          }
+        }
+      },
+      "container": {
+        "spacing": {
+          "padding": {
+            "inline": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.sm}"
+            },
+            "block": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.sm}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

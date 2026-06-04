@@ -1,0 +1,2764 @@
+{
+  "lit": {
+    "color": {
+      "palette": {
+        "ion": {
+          "orange": {
+            "$type": "color",
+            "$value": "#F58B46"
+          },
+          "purple": {
+            "$type": "color",
+            "$value": "#915AD7"
+          },
+          "green": {
+            "$type": "color",
+            "$value": "#96C869"
+          },
+          "mint": {
+            "$type": "color",
+            "$value": "#00AF96"
+          }
+        }
+      }
+    }
+  },
+  "cont": {
+    "color": {
+      "role": {
+        "light": {
+          "neutral": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.100}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "150": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.150}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.200}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "250": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.250}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.300}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "350": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.350}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.400}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "450": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.450}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.500}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "550": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.550}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.600}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "650": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.650}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.700}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "750": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.750}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.800}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "850": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.850}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.900}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "950": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.950}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.1000}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "1050": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.1050}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.1100}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            }
+          },
+          "text-icon": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.100}",
+              "$description": "Base color for typography and iconography."
+            },
+            "150": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.150}",
+              "$description": "Base color for typography and iconography."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.200}",
+              "$description": "Base color for typography and iconography."
+            },
+            "250": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.250}",
+              "$description": "Base color for typography and iconography."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.300}",
+              "$description": "Base color for typography and iconography."
+            },
+            "350": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.350}",
+              "$description": "Base color for typography and iconography."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.400}",
+              "$description": "Base color for typography and iconography."
+            },
+            "450": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.450}",
+              "$description": "Base color for typography and iconography."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.500}",
+              "$description": "Base color for typography and iconography."
+            },
+            "550": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.550}",
+              "$description": "Base color for typography and iconography."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.600}",
+              "$description": "Base color for typography and iconography."
+            },
+            "650": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.650}",
+              "$description": "Base color for typography and iconography."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.700}",
+              "$description": "Base color for typography and iconography."
+            },
+            "750": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.750}",
+              "$description": "Base color for typography and iconography."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.800}",
+              "$description": "Base color for typography and iconography."
+            },
+            "850": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.850}",
+              "$description": "Base color for typography and iconography."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.900}",
+              "$description": "Base color for typography and iconography."
+            },
+            "950": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.950}",
+              "$description": "Base color for typography and iconography."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.1000}",
+              "$description": "Base color for typography and iconography."
+            },
+            "1050": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.1050}",
+              "$description": "Base color for typography and iconography."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.1100}",
+              "$description": "Base color for typography and iconography."
+            }
+          },
+          "brand": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.100}",
+              "$description": "Brand colour."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.200}",
+              "$description": "Brand colour."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.300}",
+              "$description": "Brand colour."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.400}",
+              "$description": "Brand colour."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.500}",
+              "$description": "Brand colour."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.600}",
+              "$description": "Brand colour."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.700}",
+              "$description": "Brand colour."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.800}",
+              "$description": "Brand colour."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.900}",
+              "$description": "Brand colour."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.1000}",
+              "$description": "Brand colour."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.1100}",
+              "$description": "Brand colour."
+            }
+          },
+          "primary": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.100}",
+              "$description": "Base color for primary actions."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.200}",
+              "$description": "Base color for primary actions."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.300}",
+              "$description": "Base color for primary actions."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.400}",
+              "$description": "Base color for primary actions."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.500}",
+              "$description": "Base color for primary actions."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.600}",
+              "$description": "Base color for primary actions."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.700}",
+              "$description": "Base color for primary actions."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.800}",
+              "$description": "Base color for primary actions."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.900}",
+              "$description": "Base color for primary actions."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.1000}",
+              "$description": "Base color for primary actions."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.1100}",
+              "$description": "Base color for primary actions."
+            }
+          },
+          "secondary": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.100}",
+              "$description": "Base color for secondary actions."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.200}",
+              "$description": "Base color for secondary actions."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.300}",
+              "$description": "Base color for secondary actions."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.400}",
+              "$description": "Base color for secondary actions."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.500}",
+              "$description": "Base color for secondary actions."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.600}",
+              "$description": "Base color for secondary actions."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.700}",
+              "$description": "Base color for secondary actions."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.800}",
+              "$description": "Base color for secondary actions."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.900}",
+              "$description": "Base color for secondary actions."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.1000}",
+              "$description": "Base color for secondary actions."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.1100}",
+              "$description": "Base color for secondary actions."
+            }
+          },
+          "accent": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.100}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.200}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.300}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.400}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.500}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.600}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.700}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.800}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.900}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.1000}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.1100}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            }
+          },
+          "negative": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.100}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.200}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.300}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.400}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.500}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.600}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.700}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.800}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.900}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.1000}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.1100}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            }
+          },
+          "warning": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.100}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.200}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.300}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.400}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.500}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.600}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.700}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.800}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.900}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.1000}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.1100}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            }
+          },
+          "positive": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.100}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.200}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.300}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.400}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.500}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.600}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.700}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.800}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.900}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.1000}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.1100}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            }
+          },
+          "info": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.100}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.200}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.300}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.400}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.500}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.600}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.700}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.800}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.900}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.1000}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.1100}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            }
+          },
+          "buy": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.100}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.200}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.300}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.400}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.500}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.600}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.700}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.800}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.900}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.1000}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.1100}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            }
+          },
+          "sell": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.100}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.200}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.300}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.400}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.500}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.600}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.700}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.800}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.900}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.1000}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.1100}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            }
+          },
+          "data-viz-01": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.blue.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-02": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.amber.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-03": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.mint.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.mint.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.mint.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.mint.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.mint.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.mint.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.mint.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.mint.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.mint.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.mint.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.mint.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-04": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.purple.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.purple.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.purple.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.purple.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.purple.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.purple.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.purple.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.purple.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.purple.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.purple.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.purple.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-05": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.red.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-06": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.yellow.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.yellow.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.yellow.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.yellow.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.yellow.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.yellow.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.yellow.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.yellow.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.yellow.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.yellow.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.yellow.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-07": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.sky.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.sky.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.sky.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.sky.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.sky.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.sky.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.sky.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.sky.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.sky.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.sky.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.sky.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-08": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.pink.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.pink.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.pink.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.pink.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.pink.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.pink.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.pink.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.pink.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.pink.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.pink.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.pink.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-09": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.green.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-10": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.light.navy.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          }
+        },
+        "dark": {
+          "neutral": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.100}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "150": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.150}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.200}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "250": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.250}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.300}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "350": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.350}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.400}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "450": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.450}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.500}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "550": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.550}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.600}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "650": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.650}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.700}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "750": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.750}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.800}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "850": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.850}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.900}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "950": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.950}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.1000}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "1050": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.1050}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.1100}",
+              "$description": "Base color for neutral intents of components and fundamental UI elements including page backgrounds, panels, inputs and dividers."
+            }
+          },
+          "text-icon": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.100}",
+              "$description": "Base color for typography and iconography."
+            },
+            "150": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.150}",
+              "$description": "Base color for typography and iconography."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.200}",
+              "$description": "Base color for typography and iconography."
+            },
+            "250": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.250}",
+              "$description": "Base color for typography and iconography."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.300}",
+              "$description": "Base color for typography and iconography."
+            },
+            "350": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.350}",
+              "$description": "Base color for typography and iconography."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.400}",
+              "$description": "Base color for typography and iconography."
+            },
+            "450": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.450}",
+              "$description": "Base color for typography and iconography."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.500}",
+              "$description": "Base color for typography and iconography."
+            },
+            "550": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.550}",
+              "$description": "Base color for typography and iconography."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.600}",
+              "$description": "Base color for typography and iconography."
+            },
+            "650": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.650}",
+              "$description": "Base color for typography and iconography."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.700}",
+              "$description": "Base color for typography and iconography."
+            },
+            "750": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.750}",
+              "$description": "Base color for typography and iconography."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.800}",
+              "$description": "Base color for typography and iconography."
+            },
+            "850": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.850}",
+              "$description": "Base color for typography and iconography."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.900}",
+              "$description": "Base color for typography and iconography."
+            },
+            "950": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.950}",
+              "$description": "Base color for typography and iconography."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.1000}",
+              "$description": "Base color for typography and iconography."
+            },
+            "1050": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.1050}",
+              "$description": "Base color for typography and iconography."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.1100}",
+              "$description": "Base color for typography and iconography."
+            }
+          },
+          "brand": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.100}",
+              "$description": "Brand colour."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.200}",
+              "$description": "Brand colour."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.300}",
+              "$description": "Brand colour."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.400}",
+              "$description": "Brand colour."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.500}",
+              "$description": "Brand colour."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.600}",
+              "$description": "Brand colour."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.700}",
+              "$description": "Brand colour."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.800}",
+              "$description": "Brand colour."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.900}",
+              "$description": "Brand colour."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.1000}",
+              "$description": "Brand colour."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.1100}",
+              "$description": "Brand colour."
+            }
+          },
+          "primary": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.100}",
+              "$description": "Base color for primary actions."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.200}",
+              "$description": "Base color for primary actions."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.300}",
+              "$description": "Base color for primary actions."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.400}",
+              "$description": "Base color for primary actions."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.500}",
+              "$description": "Base color for primary actions."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.600}",
+              "$description": "Base color for primary actions."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.700}",
+              "$description": "Base color for primary actions."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.800}",
+              "$description": "Base color for primary actions."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.900}",
+              "$description": "Base color for primary actions."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.1000}",
+              "$description": "Base color for primary actions."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.1100}",
+              "$description": "Base color for primary actions."
+            }
+          },
+          "secondary": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.100}",
+              "$description": "Base color for secondary actions."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.200}",
+              "$description": "Base color for secondary actions."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.300}",
+              "$description": "Base color for secondary actions."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.400}",
+              "$description": "Base color for secondary actions."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.500}",
+              "$description": "Base color for secondary actions."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.600}",
+              "$description": "Base color for secondary actions."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.700}",
+              "$description": "Base color for secondary actions."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.800}",
+              "$description": "Base color for secondary actions."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.900}",
+              "$description": "Base color for secondary actions."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.1000}",
+              "$description": "Base color for secondary actions."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.1100}",
+              "$description": "Base color for secondary actions."
+            }
+          },
+          "accent": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.100}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.200}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.300}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.400}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.500}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.600}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.700}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.800}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.900}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.1000}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.1100}",
+              "$description": "Base color for selection states of components including  inputs, tab items and menu items with bold emphasis, link, and text highlight."
+            }
+          },
+          "negative": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.100}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.200}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.300}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.400}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.500}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.600}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.700}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.800}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.900}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.1000}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.1100}",
+              "$description": "Base color for communicating negative system or user status including invalid validation, and negative notifications, dialogs, tooltips, badges and data visualization."
+            }
+          },
+          "warning": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.100}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.200}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.300}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.400}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.500}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.600}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.700}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.800}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.900}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.1000}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.1100}",
+              "$description": "Base color for communicating warning system or user status including warning notifications, dialogs, tooltips, badges and data visualization."
+            }
+          },
+          "positive": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.100}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.200}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.300}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.400}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.500}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.600}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.700}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.800}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.900}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.1000}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.1100}",
+              "$description": "Base color for communicating positive system or user status including valid validation, and positive notifications, dialogs, tooltips, badges and data visualization."
+            }
+          },
+          "info": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.100}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.200}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.300}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.400}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.500}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.600}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.700}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.800}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.900}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.1000}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.1100}",
+              "$description": "Base color for communicating info status including info notifications, dialogs, tooltips and badges."
+            }
+          },
+          "buy": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.100}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.200}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.300}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.400}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.500}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.600}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.700}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.800}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.900}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.1000}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.1100}",
+              "$description": "Base color for communicating buy status or intent of components including buy actions and badges."
+            }
+          },
+          "sell": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.100}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.200}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.300}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.400}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.500}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.600}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.700}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.800}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.900}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.1000}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.1100}",
+              "$description": "Base color for communicating sell status or intent of components including sell actions and badges."
+            }
+          },
+          "data-viz-01": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.blue.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-02": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.amber.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-03": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.mint.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.mint.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.mint.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.mint.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.mint.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.mint.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.mint.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.mint.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.mint.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.mint.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.mint.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-04": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.purple.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.purple.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.purple.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.purple.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.purple.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.purple.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.purple.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.purple.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.purple.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.purple.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.purple.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-05": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.red.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-06": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.yellow.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.yellow.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.yellow.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.yellow.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.yellow.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.yellow.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.yellow.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.yellow.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.yellow.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.yellow.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.yellow.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-07": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.sky.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.sky.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.sky.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.sky.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.sky.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.sky.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.sky.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.sky.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.sky.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.sky.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.sky.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-08": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.pink.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.pink.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.pink.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.pink.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.pink.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.pink.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.pink.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.pink.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.pink.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.pink.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.pink.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-09": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.green.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          },
+          "data-viz-10": {
+            "100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "200": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.200}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "300": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.300}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "400": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.400}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "500": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.500}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "600": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.600}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "700": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.700}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "800": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.800}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "900": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.900}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1000": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.1000}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            },
+            "1100": {
+              "$type": "color",
+              "$value": "{lit.color.palette.dark.navy.1100}",
+              "$description": "Base color for visually communicating a distinct category of data within an application."
+            }
+          }
+        }
+      },
+      "brand": {
+        "vertical": {
+          "treasury": {
+            "$type": "color",
+            "$value": "{lit.color.palette.ion.purple}"
+          },
+          "commodities": {
+            "$type": "color",
+            "$value": "{lit.color.palette.ion.orange}"
+          },
+          "analytics": {
+            "$type": "color",
+            "$value": "{lit.color.palette.ion.green}"
+          },
+          "markets": {
+            "$type": "color",
+            "$value": "{lit.color.palette.ion.mint}"
+          }
+        }
+      }
+    }
+  }
+}

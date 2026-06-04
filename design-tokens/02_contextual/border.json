@@ -1,0 +1,249 @@
+{
+  "cont": {
+    "border": {
+      "radius": {
+        "common": {
+          "none": {
+            "$extensions": {
+              "display-name": "None (zero)"
+            },
+            "$type": "dimension",
+            "$value": "{lit.sizing.fixed.0}",
+            "$description": "For UI elements that don't require border-radius. It defaults to 0. This token controls cont.border.radius.control.sm"
+          },
+          "xs": {
+            "$extensions": {
+              "display-name": "Extra small"
+            },
+            "$type": "dimension",
+            "$value": "{lit.sizing.fixed.10}",
+            "$description": "Extra small radius is used in individual spin-button corners and in skeleton text components"
+          },
+          "sm": {
+            "$extensions": {
+              "display-name": "Small"
+            },
+            "$type": "dimension",
+            "$value": "{lit.sizing.fixed.25}",
+            "$description": "Small border-radius is used across date-picker, scrollbar, skeleton and splitter components. Also controls cont.border.radius.action, cont.border.radius.control.md, cont.border.radius.menu, cont.border.radius.nav, cont.border.radius.status, cont.border.radius.ui.popover, cont.border.radius.ui.modal and cont.border.radius.ui.content-panel.base contextual tokens"
+          },
+          "md": {
+            "$extensions": {
+              "display-name": "Medium"
+            },
+            "$type": "dimension",
+            "$value": "{lit.sizing.fixed.25}",
+            "$description": "Medium border-radius is used in coachmark and date-picker components"
+          },
+          "lg": {
+            "$extensions": {
+              "display-name": "Large"
+            },
+            "$type": "dimension",
+            "$value": "{lit.sizing.fixed.25}",
+            "$description": "Large border-radius is used in respective size variants for date-picker component"
+          },
+          "full": {
+            "$extensions": {
+              "display-name": "Full (rounded)"
+            },
+            "$type": "dimension",
+            "$value": "10000",
+            "$description": "For elements that require a fully rounded border-radius."
+          },
+          "widget": {
+            "$extensions": {
+              "display-name": "Dashboard widgets"
+            },
+            "$type": "dimension",
+            "$value": "{lit.sizing.fixed.0}",
+            "$description": "Controls border-radius of dashboard widgets. It accepts values from 0 to 12px. Note: In compact layout, radius is always fixed to 0px."
+          }
+        },
+        "action": {
+          "$type": "dimension",
+          "$value": "{cont.border.radius.common.sm}",
+          "$description": "For the border-radius of action elements including buttons, toggle button and FAB."
+        },
+        "control": {
+          "sm": {
+            "$type": "dimension",
+            "$value": "{cont.border.radius.common.xs}",
+            "$description": "For the border-radius of elements including the checkbox and segmented control item."
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{cont.border.radius.common.sm}",
+            "$description": "For the border-radius of elements including the checkbox and segmented control item."
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{cont.border.radius.common.full}",
+            "$description": "For the border-radius of elements including the checkbox and segmented control item."
+          }
+        },
+        "field": {
+          "$type": "dimension",
+          "$value": "{cont.border.radius.common.sm}",
+          "$description": "For the border-radius of field elements including the text field, numeric field, select and text area."
+        },
+        "menu": {
+          "$type": "dimension",
+          "$value": "{cont.border.radius.common.sm}",
+          "$description": "For the border-radius of menu elements including dropdown options and context menu items."
+        },
+        "nav": {
+          "$type": "dimension",
+          "$value": "{cont.border.radius.common.sm}",
+          "$description": "For the border-radius of navigation elements including navigation items menu and tab items."
+        },
+        "status": {
+          "$type": "dimension",
+          "$value": "{cont.border.radius.common.sm}",
+          "$description": "For the border-radius of status elements including toasts, notifications and banners."
+        },
+        "ui": {
+          "popover": {
+            "$type": "dimension",
+            "$value": "{cont.border.radius.common.sm}",
+            "$description": "For the border-radius of popover elements."
+          },
+          "modal": {
+            "$type": "dimension",
+            "$value": "{cont.border.radius.common.sm}"
+          },
+          "content-panel": {
+            "base": {
+              "$type": "dimension",
+              "$value": "{cont.border.radius.common.none}",
+              "$description": "For the border-radius of dashboard widgets."
+            }
+          }
+        }
+      },
+      "width": {
+        "common": {
+          "none": {
+            "$type": "dimension",
+            "$value": "{lit.sizing.fixed.0}",
+            "$description": "For elements that don't require a border width. Could be used to change border-width from one interactive state to another."
+          },
+          "subtle": {
+            "$type": "dimension",
+            "$value": "{lit.sizing.fixed.5}",
+            "$description": "For elements that require a border with subtle emphasis."
+          },
+          "moderate": {
+            "$type": "dimension",
+            "$value": "{lit.sizing.fixed.10}",
+            "$description": "For elements that require a border with moderate emphasis."
+          },
+          "bold": {
+            "$type": "dimension",
+            "$value": "{lit.sizing.fixed.25}",
+            "$description": "For elements that require a border with bold emphasis."
+          },
+          "bolder": {
+            "$type": "dimension",
+            "$value": "{lit.sizing.fixed.50}",
+            "$description": "For elements that require a border with bolder emphasis."
+          }
+        },
+        "action": {
+          "base": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.subtle}"
+          },
+          "bold": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.moderate}"
+          }
+        },
+        "control": {
+          "none": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.none}"
+          },
+          "base": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.subtle}"
+          }
+        },
+        "field": {
+          "base": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.subtle}"
+          },
+          "bold": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.moderate}"
+          }
+        },
+        "menu": {
+          "base": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.subtle}"
+          },
+          "bold": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.moderate}"
+          }
+        },
+        "nav": {
+          "base": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.subtle}"
+          },
+          "bold": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.moderate}"
+          }
+        },
+        "status": {
+          "base": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.subtle}"
+          },
+          "bold": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.bold}"
+          }
+        },
+        "ui": {
+          "popover": {
+            "base": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.common.subtle}"
+            }
+          },
+          "modal": {
+            "base": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.common.subtle}"
+            }
+          },
+          "content-panel": {
+            "base": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.common.subtle} "
+            },
+            "bold": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.common.moderate} "
+            },
+            "none": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.common.none} "
+            }
+          }
+        },
+        "validation": {
+          "base": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.subtle}"
+          }
+        }
+      }
+    }
+  }
+}

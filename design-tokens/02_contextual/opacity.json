@@ -1,0 +1,84 @@
+{
+  "cont": {
+    "opacity": {
+      "common": {
+        "disabled": {
+          "$type": "opacity",
+          "$value": "{lit.opacity.600}",
+          "$description": "Apply to images when in a disabled state.\n"
+        },
+        "loading": {
+          "$type": "opacity",
+          "$value": "{lit.opacity.300}",
+          "$description": "Apply to content that sits under a progress indicator (loading spinner)."
+        },
+        "full": {
+          "$type": "opacity",
+          "$value": "{lit.opacity.0}"
+        },
+        "bolder": {
+          "$type": "opacity",
+          "$value": "{lit.opacity.50}"
+        },
+        "bold": {
+          "$type": "opacity",
+          "$value": "{lit.opacity.100}"
+        },
+        "moderate": {
+          "$type": "opacity",
+          "$value": "{lit.opacity.200}"
+        },
+        "subtle": {
+          "$type": "opacity",
+          "$value": "{lit.opacity.300}"
+        },
+        "subtler": {
+          "$type": "opacity",
+          "$value": "{lit.opacity.500}"
+        },
+        "minimal": {
+          "$type": "opacity",
+          "$value": "{lit.opacity.800}"
+        },
+        "muted": {
+          "$type": "opacity",
+          "$value": "{lit.opacity.1200}"
+        },
+        "none": {
+          "$type": "opacity",
+          "$value": "{lit.opacity.1300}"
+        }
+      },
+      "ui": {
+        "overlay": {
+          "$type": "opacity",
+          "$value": "{cont.opacity.common.muted}"
+        },
+        "non-modal": {
+          "bold": {
+            "$type": "opacity",
+            "$value": "{cont.opacity.common.minimal}"
+          },
+          "subtle": {
+            "$type": "opacity",
+            "$value": "{cont.opacity.common.muted}"
+          }
+        }
+      },
+      "grid": {
+        "bold": {
+          "$type": "opacity",
+          "$value": "{cont.opacity.common.bold}"
+        },
+        "moderate": {
+          "$type": "opacity",
+          "$value": "{cont.opacity.common.subtle}"
+        },
+        "subtle": {
+          "$type": "opacity",
+          "$value": "{cont.opacity.common.subtler}"
+        }
+      }
+    }
+  }
+}

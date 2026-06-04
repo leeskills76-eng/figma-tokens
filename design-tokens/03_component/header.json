@@ -1,0 +1,94 @@
+{
+  "comp": {
+    "header": {
+      "container": {
+        "color": {
+          "bg": {
+            "$type": "color",
+            "$value": "{cont.color.ui.base.layer-02}"
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{cont.color.ui.base.layer-05}"
+          }
+        },
+        "sizing": {
+          "min-height": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.xl}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.2xl}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.3xl}"
+            }
+          }
+        },
+        "border": {
+          "width": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.common.subtle}"
+          }
+        },
+        "composition": {
+          "sm": {
+            "$type": "composition",
+            "$value": {
+              "minHeight": "{comp.grid.header.container.sizing.min-height.sm}",
+              "fill": "{comp.header.container.color.bg}",
+              "border": "{comp.header.container.border-block-end}"
+            }
+          },
+          "md": {
+            "$type": "composition",
+            "$value": {
+              "minHeight": "{comp.grid.header.container.sizing.min-height.md}",
+              "fill": "{comp.header.container.color.bg}",
+              "borderBottom": "{comp.header.container.border-block-end}"
+            }
+          },
+          "lg": {
+            "$type": "composition",
+            "$value": {
+              "minHeight": "{comp.grid.header.container.sizing.min-height.lg}",
+              "fill": "{comp.header.container.color.bg}",
+              "borderBottom": "{comp.header.container.border-block-end}"
+            }
+          }
+        },
+        "border-block-end": {
+          "$type": "border",
+          "$value": {
+            "color": "{comp.header.container.color.border}",
+            "width": "{comp.header.container.border.width}",
+            "style": "solid"
+          }
+        }
+      },
+      "logo": {
+        "container": {
+          "sizing": {
+            "max-height": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.sizing.common.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.sizing.common.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.sizing.common.md}"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

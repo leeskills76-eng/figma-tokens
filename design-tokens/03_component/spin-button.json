@@ -1,0 +1,241 @@
+{
+  "comp": {
+    "spin-button": {
+      "increment": {
+        "container": {
+          "composition": {
+            "sm": {
+              "$type": "composition",
+              "$value": {
+                "borderRadius": "{comp.spin-button.increment.container.border.radius.sm}"
+              }
+            },
+            "md": {
+              "$type": "composition",
+              "$value": {
+                "borderRadius": "{comp.spin-button.increment.container.border.radius.md}"
+              }
+            },
+            "lg": {
+              "$type": "composition",
+              "$value": {
+                "borderRadius": "{comp.spin-button.increment.container.border.radius.lg}"
+              }
+            }
+          },
+          "border": {
+            "radius": {
+              "sm": {
+                "$type": "borderRadius",
+                "$value": "{cont.border.radius.common.xs} {cont.border.radius.common.xs} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+              },
+              "md": {
+                "$type": "borderRadius",
+                "$value": "{cont.border.radius.common.xs} {cont.border.radius.common.xs} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+              },
+              "lg": {
+                "$type": "borderRadius",
+                "$value": "{cont.border.radius.common.xs} {cont.border.radius.common.xs} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+              }
+            }
+          }
+        }
+      },
+      "container": {
+        "color": {
+          "bg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-03}"
+            },
+            "hover": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-05}"
+            },
+            "pressed": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-05}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            }
+          }
+        },
+        "icon": {
+          "color": {
+            "fg": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.subtle}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.bold}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.bold}"
+              },
+              "disabled": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.disabled}"
+              }
+            }
+          }
+        }
+      },
+      "icon": {
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.2xs}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.2xs}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.xs}"
+          }
+        }
+      },
+      "decrement": {
+        "container": {
+          "composition": {
+            "sm": {
+              "$type": "composition",
+              "$value": {
+                "borderRadius": "{comp.spin-button.decrement.container.border.radius.sm}"
+              }
+            },
+            "md": {
+              "$type": "composition",
+              "$value": {
+                "borderRadius": "{comp.spin-button.decrement.container.border.radius.md}"
+              }
+            },
+            "lg": {
+              "$type": "composition",
+              "$value": {
+                "borderRadius": "{comp.spin-button.decrement.container.border.radius.lg}"
+              }
+            }
+          },
+          "border": {
+            "radius": {
+              "sm": {
+                "$type": "borderRadius",
+                "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.xs} {cont.border.radius.common.xs}"
+              },
+              "md": {
+                "$type": "borderRadius",
+                "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.xs} {cont.border.radius.common.xs}"
+              },
+              "lg": {
+                "$type": "borderRadius",
+                "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.xs} {cont.border.radius.common.xs}"
+              }
+            }
+          }
+        }
+      }
+    },
+    "spin-button-group": {
+      "container": {
+        "spacing": {
+          "padding": {
+            "block": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.block.3xs}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.block.3xs}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.block.3xs}"
+              }
+            },
+            "inline": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.3xs}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.3xs}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.3xs}"
+              }
+            }
+          },
+          "gap": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.3xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.3xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.3xs}"
+            }
+          }
+        },
+        "composition": {
+          "sm": {
+            "$type": "composition",
+            "$value": {
+              "minWidth": "{comp.spin-button-group.container.sizing.min-width.sm}",
+              "horizontalPadding": "{comp.spin-button-group.container.spacing.padding.inline.sm}",
+              "verticalPadding": "{comp.spin-button-group.container.spacing.padding.block.sm}",
+              "itemSpacing": "{comp.spin-button-group.container.spacing.gap.sm}"
+            }
+          },
+          "md": {
+            "$type": "composition",
+            "$value": {
+              "minWidth": "{comp.spin-button-group.container.sizing.min-width.md}",
+              "horizontalPadding": "{comp.spin-button-group.container.spacing.padding.inline.md}",
+              "verticalPadding": "{comp.spin-button-group.container.spacing.padding.block.md}",
+              "itemSpacing": "{comp.spin-button-group.container.spacing.gap.md}"
+            }
+          },
+          "lg": {
+            "$type": "composition",
+            "$value": {
+              "minWidth": "{comp.spin-button-group.container.sizing.min-width.lg}",
+              "horizontalPadding": "{comp.spin-button-group.container.spacing.padding.inline.lg}",
+              "verticalPadding": "{comp.spin-button-group.container.spacing.padding.block.lg}",
+              "itemSpacing": "{comp.spin-button-group.container.spacing.gap.lg}"
+            }
+          }
+        },
+        "sizing": {
+          "min-width": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.3xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.2xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.sm}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

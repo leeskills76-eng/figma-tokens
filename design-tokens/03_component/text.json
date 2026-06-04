@@ -1,0 +1,603 @@
+{
+  "comp": {
+    "text": {
+      "typography": {
+        "h1": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.2xl}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.2xl}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.2xl}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.2xl}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.2xl}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.2xl}"
+          }
+        },
+        "h2": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xl}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xl}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xl}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xl}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xl}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xl}"
+          }
+        },
+        "h3": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.lg}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.lg}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.lg}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.lg}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.lg}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.lg}"
+          }
+        },
+        "h4": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.md}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.md}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.md}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.md}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.md}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.md}"
+          }
+        },
+        "h5": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.sm}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.sm}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.sm}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.sm}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.sm}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.sm}"
+          }
+        },
+        "h6": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xs}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xs}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xs}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xs}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xs}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.xs}"
+          }
+        },
+        "S1": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.2xl}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.2xl}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.2xl}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.2xl}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.2xl}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.2xl}"
+          }
+        },
+        "S2": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.xl}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.xl}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.xl}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.xl}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.xl}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.xl}"
+          }
+        },
+        "S3": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.lg}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.lg}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.lg}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.lg}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.lg}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.lg}"
+          }
+        },
+        "S4": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.md}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.md}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.md}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.md}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.md}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.md}"
+          }
+        },
+        "S5": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.sm}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.sm}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.sm}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.sm}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.sm}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.sm}"
+          }
+        },
+        "S6": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.xs}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.xs}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.xs}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.xs}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.xs}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.subtitle.xs}"
+          }
+        },
+        "body1": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.lg}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.lg}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.lg}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.lg}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.lg}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.lg}"
+          }
+        },
+        "body2": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          }
+        },
+        "body3": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.sm}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.caption.sm}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.sm}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.sm}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.caption.sm}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.sm}"
+          }
+        },
+        "caption": {
+          "breakpoint-xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.caption.lg}"
+          },
+          "breakpoint-sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.lg}"
+          },
+          "breakpoint-md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.caption.lg}"
+          },
+          "breakpoint-lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.caption.lg}"
+          },
+          "breakpoint-xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.lg}"
+          },
+          "breakpoint-2xl": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.caption.lg}"
+          }
+        }
+      },
+      "color": {
+        "fg": {
+          "bold": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.bold}",
+            "$description": "Primary headers, button labels and icons (link to typography system when done)."
+          },
+          "moderate": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.moderate}",
+            "$description": "Body copy, input text or icon (link to typography system when done)."
+          },
+          "subtle": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.subtle}",
+            "$description": "Subheadlines, input label and icon, secondary copy and inactive icons (link to typography system when done)."
+          },
+          "bold-inverse": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.bold-inverse}",
+            "$description": "Primary headers, button labels and icons on contrasting background colours."
+          },
+          "moderate-inverse": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.moderate-inverse}",
+            "$description": "Body copy, input text or icon on contrasting background colours."
+          },
+          "subtle-inverse": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.subtle-inverse}",
+            "$description": "Primary headers, button labels and icons on contrasting background colours."
+          },
+          "disabled": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.disabled}",
+            "$description": "Text and icons that are in a disabled state that are NOT placed upon a “on-disabled-base” or “on-disabled-inverse” color."
+          },
+          "on-disabled-base": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.on-disabled-base}",
+            "$description": "Text and icons that are in a disabled state and placed upon a “on-disabled-base” color."
+          },
+          "on-disabled-inverse": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.on-disabled-inverse}",
+            "$description": "Text and icons that are in a disabled state and placed upon a “on-disabled-inverse” color."
+          },
+          "read-only": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.read-only}",
+            "$description": "Text and icons that are in a read-only state that are NOT placed upon a “on-read-only-base” or “on-read-only-inverse” color."
+          },
+          "on-read-only-base": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.on-read-only-base}",
+            "$description": "Text and icons that are in a read-only state and placed upon a “on-read-only-base” color."
+          },
+          "on-read-only-inverse": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.on-read-only-inverse}",
+            "$description": "Text and icons that are in a read-only state and placed upon a “on-read-only-inverse” color."
+          },
+          "on-dark": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.on-dark}",
+            "$description": "Text and icon colour used on dark background colours - this colour doesn't inverse on light and dark themes."
+          },
+          "on-light": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.on-light}",
+            "$description": "Text and icon colour used on light background colours - this colour doesn't inverse on light and dark themes."
+          },
+          "accent": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.accent}",
+            "$description": "Accent colour with most emphasis/contrast for text and icon elements."
+          },
+          "accent-subtle": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.accent-subtle}",
+            "$description": "Accent colour with subtle emphasis/contrast for text and icon elements."
+          },
+          "link-enabled": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.link-enabled}",
+            "$description": "Colour for a link."
+          },
+          "link-visited": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.link-visited}",
+            "$description": "Colour for a visited link."
+          },
+          "highlight": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.base.highlight}",
+            "$description": "Background color of highlighted text."
+          },
+          "negative": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.negative}",
+            "$description": "Text and icons for error messages, & feedback notifications (invalid) e.g. assistive text in an input."
+          },
+          "negative-bold": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.negative-bold}",
+            "$description": "Higher contrasting text and icons for error messages, & feedback notifications (invalid) e.g. assistive text in an input."
+          },
+          "warning": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.warning}",
+            "$description": "Text and icons for warning messages, & feedback notifications."
+          },
+          "warning-bold": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.warning-bold}",
+            "$description": "Higher contrasting text and icons for warning messages, & feedback notifications."
+          },
+          "positive": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.positive}",
+            "$description": "Text and icons for success messages, & feedback notifications (valid) e.g. assistive text in an input."
+          },
+          "positive-bold": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.positive-bold}",
+            "$description": "Higher contrasting text and icons for success messages, & feedback notifications (valid) e.g. assistive text in an input."
+          },
+          "info": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.info}",
+            "$description": "Text and icons for informative messages, & feedback notifications e.g.  Inline Message , Tooltips, & Popovers"
+          },
+          "info-bold": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.info-bold}",
+            "$description": "Higher contrasting text and icons for informative messages, & feedback notifications e.g.  Inline Message , Tooltips, & Popovers"
+          },
+          "buy": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.buy}",
+            "$description": "Text and icons to indicate 'buy' intent."
+          },
+          "buy-bold": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.buy-bold}",
+            "$description": "Higher contrasting text and icons to indicate 'buy' intent."
+          },
+          "sell": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.sell}",
+            "$description": "Text and icons to indicate 'sell' intent."
+          },
+          "sell-bold": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.sell-bold}",
+            "$description": "Higher contrasting text and icons to indicate 'sell' intent."
+          },
+          "neutral": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.neutral}",
+            "$description": "Text and icons to indicate 'neutral' intent."
+          },
+          "neutral-bold": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.status.neutral-bold}",
+            "$description": "Higher contrasting text and icons to indicate 'neutral' intent."
+          },
+          "brand-01": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.brand.01}",
+            "$description": "Lead brand colour for text and icons."
+          },
+          "brand-02": {
+            "$type": "color",
+            "$value": "{cont.color.text-icon.brand.02}",
+            "$description": "Alternative brand colour for text and icons."
+          }
+        }
+      }
+    }
+  }
+}

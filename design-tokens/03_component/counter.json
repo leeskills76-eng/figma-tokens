@@ -1,0 +1,226 @@
+{
+  "comp": {
+    "counter": {
+      "container": {
+        "spacing": {
+          "gap": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.2xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.2xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.xs}"
+            }
+          }
+        },
+        "composition": {
+          "sm": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.counter.container.spacing.gap.sm}"
+            }
+          },
+          "md": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.counter.container.spacing.gap.md}"
+            }
+          },
+          "lg": {
+            "$type": "composition",
+            "$value": {
+              "itemSpacing": "{comp.counter.container.spacing.gap.lg}"
+            }
+          }
+        }
+      },
+      "count": {
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.xs}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.sm}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          }
+        },
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            },
+            "invalid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.negative}"
+            }
+          }
+        }
+      },
+      "operator": {
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.xs}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.sm}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          }
+        },
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            },
+            "invalid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.negative}"
+            }
+          }
+        }
+      },
+      "count-max": {
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.xs}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.sm}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          }
+        },
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            },
+            "invalid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.negative}"
+            }
+          }
+        }
+      },
+      "prefix": {
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            },
+            "invalid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.negative}"
+            }
+          }
+        },
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.xs}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.sm}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          }
+        }
+      },
+      "suxfix": {
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            },
+            "invalid": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.status.negative}"
+            }
+          }
+        }
+      },
+      "suffix": {
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.xs}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.sm}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          }
+        }
+      }
+    }
+  }
+}

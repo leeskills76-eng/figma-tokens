@@ -1,0 +1,3526 @@
+{
+  "comp": {
+    "button": {
+      "container": {
+        "color": {
+          "bg": {
+            "primary": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.moderate}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.minimal}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.minimal}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.subtle}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.subtle}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.subtle}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                }
+              }
+            },
+            "secondary": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.moderate}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.minimal}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.minimal}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.subtle}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.subtle}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.subtle}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                }
+              }
+            },
+            "negative": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.moderate}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.minimal}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.minimal}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.subtle}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.subtle}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.subtle}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                }
+              }
+            },
+            "positive": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.moderate}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.minimal}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.minimal}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.subtle}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.subtle}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.subtle}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                }
+              }
+            },
+            "buy": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.moderate}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.minimal}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.minimal}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.subtle}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.subtle}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.subtle}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                }
+              }
+            },
+            "sell": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.moderate}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.minimal}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.minimal}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.subtle}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.subtle}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.subtle}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                }
+              }
+            },
+            "inverse": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.inverse.base}, {cont.opacity.common.subtle})"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.inverse.base}, {cont.opacity.common.subtle})"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.inverse.base}, {cont.opacity.common.subtle})"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.inverse.base}, {cont.opacity.common.subtle})"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.inverse.base}, {cont.opacity.common.subtle})"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.inverse.base}, {cont.opacity.common.subtle})"
+                }
+              }
+            },
+            "on-light": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.on-light.base}, {cont.opacity.common.subtle})"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.on-light.base}, {cont.opacity.common.subtle})"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.on-light.base}, {cont.opacity.common.subtle})"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.on-light.base}, {cont.opacity.common.subtle})"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.on-light.base}, {cont.opacity.common.subtle})"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.on-light.base}, {cont.opacity.common.subtle})"
+                }
+              }
+            },
+            "on-dark": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.on-dark.base}, {cont.opacity.common.subtle})"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.on-dark.base}, {cont.opacity.common.subtle})"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.on-dark.base}, {cont.opacity.common.subtle})"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.on-dark.base}, {cont.opacity.common.subtle})"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.on-dark.base}, {cont.opacity.common.subtle})"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.action.on-dark.base}, {cont.opacity.common.subtle})"
+                }
+              }
+            }
+          },
+          "border": {
+            "primary": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.moderate}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.subtle}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.subtle}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                }
+              }
+            },
+            "secondary": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.moderate}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.subtle}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.subtle}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                }
+              }
+            },
+            "negative": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.moderate}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.subtle}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.subtle}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                }
+              }
+            },
+            "positive": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.moderate}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.subtle}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.subtle}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                }
+              }
+            },
+            "buy": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.moderate}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.subtle}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.subtle}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                }
+              }
+            },
+            "sell": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.moderate}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.subtle}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.subtle}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.subtle}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.disabled.inverse}"
+                }
+              }
+            },
+            "inverse": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              }
+            },
+            "on-light": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              }
+            },
+            "on-dark": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{lit.color.palette.misc.transparent}"
+                }
+              }
+            }
+          },
+          "fg": {
+            "primary": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                }
+              }
+            }
+          }
+        },
+        "spacing": {
+          "padding": {
+            "block": {
+              "xs": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.action.padding.block.xs}"
+              },
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.action.padding.block.xs}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.action.padding.block.xs}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.action.padding.block.xs}"
+              }
+            },
+            "inline": {
+              "xs": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.action.padding.inline.xs}"
+              },
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.action.padding.inline.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.action.padding.inline.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.action.padding.inline.lg}"
+              }
+            }
+          }
+        },
+        "sizing": {
+          "min-height": {
+            "xs": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.action.xs}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.action.sm}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.action.md}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.action.lg}"
+            }
+          }
+        },
+        "border": {
+          "radius": {
+            "xs": {
+              "$type": "dimension",
+              "$value": "{cont.border.radius.action}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.border.radius.action}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.border.radius.action}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.border.radius.action}"
+            }
+          },
+          "width": {
+            "xs": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.common.subtle}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.common.subtle}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.common.subtle}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.common.subtle}"
+            }
+          }
+        },
+        "composition": {
+          "xs": {
+            "$type": "composition",
+            "$value": {
+              "minHeight": "{comp.button.container.sizing.min-height.xs}",
+              "horizontalPadding": "{comp.button.container.spacing.padding.inline.xs}",
+              "verticalPadding": "{comp.button.container.spacing.padding.block.xs}",
+              "borderRadius": "{comp.button.container.border.radius.xs}",
+              "borderWidth": "{comp.button.container.border.width.xs}"
+            }
+          },
+          "sm": {
+            "$type": "composition",
+            "$value": {
+              "minHeight": "{comp.button.container.sizing.min-height.sm}",
+              "horizontalPadding": "{comp.button.container.spacing.padding.inline.sm}",
+              "verticalPadding": "{comp.button.container.spacing.padding.block.sm}",
+              "borderRadius": "{comp.button.container.border.radius.sm}",
+              "borderWidth": "{comp.button.container.border.width.sm}"
+            }
+          },
+          "md": {
+            "$type": "composition",
+            "$value": {
+              "minHeight": "{comp.button.container.sizing.min-height.md}",
+              "horizontalPadding": "{comp.button.container.spacing.padding.inline.md}",
+              "verticalPadding": "{comp.button.container.spacing.padding.block.md}",
+              "borderRadius": "{comp.button.container.border.radius.md}",
+              "borderWidth": "{comp.button.container.border.width.md}"
+            }
+          },
+          "lg": {
+            "$type": "composition",
+            "$value": {
+              "minHeight": "{comp.button.container.sizing.min-height.lg}",
+              "horizontalPadding": "{comp.button.container.spacing.padding.inline.lg}",
+              "verticalPadding": "{comp.button.container.spacing.padding.block.lg}",
+              "borderRadius": "{comp.button.container.border.radius.lg}",
+              "borderWidth": "{comp.button.container.border.width.lg}"
+            }
+          }
+        },
+        "icon-only": {
+          "composition": {
+            "xs": {
+              "$type": "composition",
+              "$value": {
+                "minHeight": "{comp.button.container.icon-only.sizing.min-height.xs}",
+                "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.xs}",
+                "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.xs}",
+                "borderRadius": "{comp.button.container.icon-only.border.radius.xs}",
+                "borderWidth": "{comp.button.container.border.width.xs}",
+                "minWidth": "{comp.button.container.icon-only.sizing.min-width.xs}"
+              }
+            },
+            "sm": {
+              "$type": "composition",
+              "$value": {
+                "minHeight": "{comp.button.container.icon-only.sizing.min-height.sm}",
+                "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.sm}",
+                "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                "borderRadius": "{comp.button.container.icon-only.border.radius.sm}",
+                "borderWidth": "{comp.button.container.border.width.sm}",
+                "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}"
+              }
+            },
+            "md": {
+              "$type": "composition",
+              "$value": {
+                "minHeight": "{comp.button.container.icon-only.sizing.min-height.md}",
+                "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.md}",
+                "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                "borderRadius": "{comp.button.container.icon-only.border.radius.md}",
+                "borderWidth": "{comp.button.container.border.width.md}",
+                "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}"
+              }
+            },
+            "lg": {
+              "$type": "composition",
+              "$value": {
+                "minHeight": "{comp.button.container.icon-only.sizing.min-height.lg}",
+                "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.lg}",
+                "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                "borderRadius": "{comp.button.container.icon-only.border.radius.lg}",
+                "borderWidth": "{comp.button.container.border.width.lg}",
+                "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}"
+              }
+            }
+          },
+          "sizing": {
+            "min-height": {
+              "xs": {
+                "$type": "dimension",
+                "$value": "{cont.sizing.action.xs}"
+              },
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.sizing.action.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.sizing.action.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.sizing.action.lg}"
+              }
+            },
+            "min-width": {
+              "xs": {
+                "$type": "dimension",
+                "$value": "{cont.sizing.action.xs}"
+              },
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.sizing.action.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.sizing.action.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.sizing.action.lg}"
+              }
+            }
+          },
+          "border": {
+            "radius": {
+              "xs": {
+                "$type": "dimension",
+                "$value": "{cont.border.radius.action}"
+              },
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.border.radius.action}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.border.radius.action}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.border.radius.action}"
+              }
+            }
+          },
+          "spacing": {
+            "padding": {
+              "block": {
+                "xs": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.action.padding.block.xs}"
+                },
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.action.padding.block.xs}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.action.padding.block.xs}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.action.padding.block.xs}"
+                }
+              },
+              "inline": {
+                "xs": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.padding.block.none}"
+                },
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.padding.block.none}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.padding.inline.xs}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.padding.inline.sm}"
+                }
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "color": {
+          "fg": {
+            "primary": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.moderate-alt}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.bold-alt}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.bold-alt}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                }
+              }
+            },
+            "secondary": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base-alt}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.moderate-alt}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.bold-alt}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                }
+              }
+            },
+            "negative": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base-alt}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.moderate-alt}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.bold-alt}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                }
+              }
+            },
+            "positive": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base-alt}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.moderate-alt}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.bold-alt}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                }
+              }
+            },
+            "buy": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base-alt}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.moderate-alt}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.bold-alt}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                }
+              }
+            },
+            "sell": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base-alt}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.moderate-alt}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.bold-alt}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                }
+              }
+            },
+            "inverse": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold-inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold-inverse}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold-inverse}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-light}, {cont.opacity.common.minimal})"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-light}, {cont.opacity.common.minimal})"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-light}, {cont.opacity.common.minimal})"
+                }
+              }
+            },
+            "on-light": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-light}, {cont.opacity.common.minimal})"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-light}, {cont.opacity.common.minimal})"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-light}, {cont.opacity.common.minimal})"
+                }
+              }
+            },
+            "on-dark": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-dark}, {cont.opacity.common.minimal})"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-dark}, {cont.opacity.common.minimal})"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-dark}, {cont.opacity.common.minimal})"
+                }
+              }
+            }
+          }
+        },
+        "typography": {
+          "xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.action.sm}"
+          },
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.action.sm}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.action.md}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.action.lg}"
+          }
+        }
+      },
+      "icon": {
+        "color": {
+          "fg": {
+            "primary": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.base-alt}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.moderate-alt}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.bold-alt}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                }
+              }
+            },
+            "secondary": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base-alt}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.moderate-alt}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.bold-alt}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                }
+              }
+            },
+            "negative": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base-alt}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.moderate-alt}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.bold-alt}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                }
+              }
+            },
+            "positive": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base-alt}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.moderate-alt}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.bold-alt}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                }
+              }
+            },
+            "buy": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base-alt}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.moderate-alt}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.bold-alt}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                }
+              }
+            },
+            "sell": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base-alt}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.moderate-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.moderate-alt}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.bold-alt}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.bold-alt}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.disabled}"
+                }
+              }
+            },
+            "inverse": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold-inverse}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold-inverse}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold-inverse}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-light}, {cont.opacity.common.minimal})"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-light}, {cont.opacity.common.minimal})"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-light}, {cont.opacity.common.minimal})"
+                }
+              }
+            },
+            "on-light": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-light}, {cont.opacity.common.minimal})"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-light}, {cont.opacity.common.minimal})"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-light}, {cont.opacity.common.minimal})"
+                }
+              }
+            },
+            "on-dark": {
+              "enabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                }
+              },
+              "hover": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-dark}"
+                }
+              },
+              "pressed": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.on-light}"
+                }
+              },
+              "loading": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "disabled": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-dark}, {cont.opacity.common.minimal})"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-dark}, {cont.opacity.common.minimal})"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "rgba({cont.color.text-icon.base.on-dark}, {cont.opacity.common.minimal})"
+                }
+              }
+            }
+          }
+        },
+        "typography": {
+          "xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.sm}"
+          },
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.sm}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.md}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.lg}"
+          }
+        }
+      },
+      "container-inner": {
+        "spacing": {
+          "gap": {
+            "horizontal": {
+              "xs": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.action.gap.xs}"
+              },
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.action.gap.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.action.gap.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.action.gap.md}"
+              }
+            }
+          }
+        }
+      },
+      "progress-indicator": {
+        "indicator": {
+          "color": {
+            "bg": {
+              "primary": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.base}"
+                }
+              },
+              "secondary": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base}"
+                }
+              },
+              "positive": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base}"
+                }
+              },
+              "negative": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base}"
+                }
+              },
+              "buy": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base}"
+                }
+              },
+              "sell": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base}"
+                }
+              },
+              "inverse": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                }
+              },
+              "on-light": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                }
+              },
+              "on-dark": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                }
+              }
+            },
+            "border": {
+              "primary": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.primary.base}"
+                }
+              },
+              "secondary": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.secondary.base}"
+                }
+              },
+              "positive": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.positive.base}"
+                }
+              },
+              "negative": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.negative.base}"
+                }
+              },
+              "buy": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.buy.base}"
+                }
+              },
+              "sell": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.sell.base}"
+                }
+              },
+              "inverse": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.inverse.base}"
+                }
+              },
+              "on-light": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-light.base}"
+                }
+              },
+              "on-dark": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.action.on-dark.base}"
+                }
+              }
+            }
+          }
+        },
+        "typography": {
+          "xs": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.sm}"
+          },
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.sm}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.md}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.lg}"
+          }
+        },
+        "track": {
+          "color": {
+            "bg": {
+              "primary": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "secondary": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "positive": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "negative": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "buy": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "sell": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "inverse": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "on-light": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "on-dark": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              }
+            },
+            "border": {
+              "primary": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "secondary": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "positive": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "negative": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "buy": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "sell": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "inverse": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "on-light": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              },
+              "on-dark": {
+                "bold": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "moderate": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "subtle": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

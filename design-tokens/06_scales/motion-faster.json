@@ -1,0 +1,12 @@
+{
+  "lit": {
+    "motion": {
+      "duration": {
+        "base": {
+          "$type": "number",
+          "$value": "80ms"
+        }
+      }
+    }
+  }
+}

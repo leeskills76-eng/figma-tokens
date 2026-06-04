@@ -1,0 +1,24 @@
+{
+  "comp": {
+    "button-group": {
+      "container": {
+        "spacing": {
+          "gap": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.sm}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.md}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.lg}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

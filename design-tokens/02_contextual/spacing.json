@@ -1,0 +1,556 @@
+{
+  "cont": {
+    "spacing": {
+      "common": {
+        "padding": {
+          "inline": {
+            "none": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.0}"
+            },
+            "3xs": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.5}"
+            },
+            "2xs": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.10}"
+            },
+            "xs": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.25}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.50}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.75}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.100}"
+            },
+            "xl": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.200}"
+            },
+            "2xl": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.300}"
+            },
+            "3xl": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.400}"
+            },
+            "4xl": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.500}"
+            },
+            "5xl": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.600}"
+            },
+            "6xl": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.900}"
+            }
+          },
+          "block": {
+            "none": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.0}"
+            },
+            "3xs": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.5}"
+            },
+            "2xs": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.10}"
+            },
+            "xs": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.25}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.50}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.75}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.100}"
+            },
+            "xl": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.200}"
+            },
+            "2xl": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.300}"
+            },
+            "3xl": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.400}"
+            },
+            "4xl": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.500}"
+            },
+            "5xl": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.600}"
+            },
+            "6xl": {
+              "$type": "dimension",
+              "$value": "{lit.spacing.scale.900}"
+            }
+          }
+        },
+        "gap": {
+          "none": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.0}"
+          },
+          "3xs": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.5}"
+          },
+          "2xs": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.10}"
+          },
+          "xs": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.25}"
+          },
+          "sm": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.50}"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.75}"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.100}"
+          },
+          "xl": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.200}"
+          },
+          "2xl": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.300}"
+          },
+          "3xl": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.400}"
+          },
+          "4xl": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.500}"
+          },
+          "5xl": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.600}"
+          },
+          "6xl": {
+            "$type": "dimension",
+            "$value": "{lit.spacing.scale.900}"
+          }
+        }
+      },
+      "action": {
+        "padding": {
+          "inline": {
+            "xs": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.sm}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.md}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.lg}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.xl}"
+            }
+          },
+          "block": {
+            "xs": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.none}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.none}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.sm}"
+            }
+          }
+        },
+        "gap": {
+          "xs": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.none}"
+          },
+          "sm": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          }
+        }
+      },
+      "control": {
+        "padding": {
+          "inline": {
+            "none": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.none}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.2xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.sm}"
+            },
+            "xl": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.md}"
+            }
+          },
+          "block": {
+            "none": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.none}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.2xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.sm}"
+            },
+            "xl": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.md}"
+            }
+          }
+        },
+        "gap": {
+          "none": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.none}"
+          },
+          "xs": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.2xs}"
+          },
+          "sm": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.sm}"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.md}"
+          },
+          "xl": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.lg}"
+          },
+          "2xl": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xl}"
+          },
+          "3xl": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.2xl}"
+          }
+        }
+      },
+      "field": {
+        "padding": {
+          "inline": {
+            "xs": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.xs}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.sm}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.sm}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.md}"
+            }
+          },
+          "block": {
+            "xs": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.none}"
+            },
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.none}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.sm}"
+            }
+          }
+        },
+        "gap": {
+          "xs": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          },
+          "sm": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.sm}"
+          }
+        }
+      },
+      "menu": {
+        "padding": {
+          "inline": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.sm}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.md}"
+            }
+          },
+          "block": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.none}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.md}"
+            }
+          }
+        },
+        "gap": {
+          "sm": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.sm}"
+          }
+        }
+      },
+      "nav": {
+        "padding": {
+          "inline": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.md}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.lg}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.xl}"
+            }
+          },
+          "block": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.none}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.xs}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.md}"
+            }
+          }
+        },
+        "gap": {
+          "sm": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.sm}"
+          }
+        }
+      },
+      "status": {
+        "padding": {
+          "inline": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.xs}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.sm}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.inline.lg}"
+            }
+          },
+          "block": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.none}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.sm}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.md}"
+            }
+          }
+        },
+        "gap": {
+          "sm": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.sm}"
+          }
+        }
+      },
+      "ui": {
+        "popover": {
+          "padding": {
+            "inline": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.xs}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.sm}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.md}"
+              }
+            },
+            "block": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.xs}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.sm}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.md}"
+              }
+            }
+          },
+          "gap": {
+            "sm": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.none}"
+            },
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.none}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.none}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

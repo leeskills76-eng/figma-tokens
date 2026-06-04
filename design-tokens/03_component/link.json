@@ -1,0 +1,130 @@
+{
+  "comp": {
+    "link": {
+      "text-icon": {
+        "color": {
+          "fg": {
+            "embedded": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.link-enabled}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.link-enabled}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.link-enabled}"
+              },
+              "visited": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.link-visited}"
+              },
+              "visited-hover": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.link-visited}"
+              },
+              "visited-pressed": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.link-visited}"
+              }
+            },
+            "standalone": {
+              "enabled": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.link-enabled}"
+              },
+              "hover": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.link-enabled}"
+              },
+              "pressed": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.link-enabled}"
+              },
+              "visited": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.link-visited}"
+              },
+              "visited-hover": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.link-visited}"
+              },
+              "visited-hover-pressed": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.link-visited}"
+              }
+            }
+          }
+        }
+      },
+      "container": {
+        "spacing": {
+          "gap": {
+            "embedded": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.nav.gap.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.nav.gap.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.nav.gap.md}"
+              }
+            },
+            "standalone": {
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.nav.gap.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.nav.gap.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.nav.gap.lg}"
+              }
+            }
+          }
+        }
+      },
+      "text": {
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.sm}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.lg}"
+          }
+        }
+      },
+      "icon": {
+        "typography": {
+          "sm": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.xs}"
+          },
+          "md": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.xs}"
+          },
+          "lg": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.sm}"
+          }
+        }
+      }
+    }
+  }
+}

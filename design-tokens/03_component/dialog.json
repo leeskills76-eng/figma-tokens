@@ -1,0 +1,366 @@
+{
+  "comp": {
+    "dialog": {
+      "card": {
+        "color": {
+          "bg": {
+            "$type": "color",
+            "$value": "{cont.color.ui.base.layer-02}"
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{cont.color.ui.base.layer-04}"
+          }
+        },
+        "sizing": {
+          "max-width": {
+            "md": {
+              "$type": "dimension",
+              "$value": "{cont.layout.grid.column.static.span.7}"
+            },
+            "lg": {
+              "$type": "dimension",
+              "$value": "{cont.layout.grid.column.static.span.12}"
+            }
+          }
+        },
+        "border": {
+          "radius": {
+            "$type": "dimension",
+            "$value": "{cont.border.radius.ui.modal}"
+          },
+          "width": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.ui.modal.base}"
+          }
+        },
+        "shadow": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.ui.modal}"
+        },
+        "composition": {
+          "$type": "composition",
+          "$value": {
+            "borderRadius": "{comp.dialog.card.border.radius}",
+            "border": "{comp.dialog.card.border.width}"
+          }
+        },
+        "header": {
+          "spacing": {
+            "padding": {
+              "block": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.block.xs}"
+              },
+              "inline": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.xs}"
+              }
+            },
+            "gap": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.lg}"
+            }
+          },
+          "actions": {
+            "spacing": {
+              "gap": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.gap.xs}"
+              }
+            }
+          },
+          "composition": {
+            "$type": "composition",
+            "$value": {
+              "verticalPadding": "{comp.dialog.card.header.spacing.padding.block}",
+              "horizontalPadding": "{comp.dialog.card.header.spacing.padding.inline}",
+              "itemSpacing": "{comp.dialog.card.header.spacing.gap}"
+            }
+          }
+        },
+        "main": {
+          "spacing": {
+            "padding": {
+              "block-start": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.block.xl}"
+              },
+              "block-end": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.block.xl}"
+              },
+              "inline": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.block.xl}"
+              }
+            },
+            "gap": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.sm}"
+            }
+          },
+          "composition": {
+            "$type": "composition",
+            "$value": {
+              "paddingTop": "{comp.dialog.card.main.spacing.padding.block-start}",
+              "paddingBottom": "{comp.dialog.card.main.spacing.padding.block-end}",
+              "horizontalPadding": "{comp.dialog.card.main.spacing.padding.inline}",
+              "spacing": "{comp.dialog.card.main.spacing.gap}"
+            }
+          },
+          "with-header": {
+            "spacing": {
+              "padding": {
+                "block-start": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.padding.block.none}"
+                },
+                "block-end": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.padding.inline.xl}"
+                },
+                "inline": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.padding.block.xl}"
+                }
+              },
+              "gap": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.gap.sm}"
+              }
+            },
+            "composition": {
+              "$type": "composition",
+              "$value": {
+                "paddingTop": "{comp.dialog.card.main.with-header.spacing.padding.block-start}",
+                "paddingBottom": "{comp.dialog.card.main.spacing.padding.block-end}",
+                "horizontalPadding": "{comp.dialog.card.main.spacing.padding.inline}",
+                "spacing": "{comp.dialog.card.main.spacing.gap}"
+              }
+            }
+          }
+        },
+        "footer": {
+          "color": {
+            "bg": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            },
+            "border": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-04}"
+            }
+          },
+          "border": {
+            "width": {
+              "$type": "dimension",
+              "$value": "{cont.border.width.ui.modal.base}"
+            }
+          },
+          "spacing": {
+            "padding": {
+              "block": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.block.lg}"
+              },
+              "inline": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.xl}"
+              }
+            },
+            "gap": {
+              "mobile": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.gap.lg}"
+              }
+            }
+          },
+          "button-group": {
+            "container": {
+              "spacing": {
+                "gap": {
+                  "$type": "dimension",
+                  "$value": "{cont.spacing.common.gap.md}"
+                }
+              }
+            }
+          },
+          "composition": {
+            "$type": "composition",
+            "$value": {
+              "verticalPadding": "{comp.dialog.card.footer.spacing.padding.block}",
+              "horizontalPadding": "{comp.dialog.card.footer.spacing.padding.inline}",
+              "borderTop": "{comp.dialog.card.footer.border.width}"
+            }
+          },
+          "mobile": {
+            "composition": {
+              "$type": "composition",
+              "$value": {
+                "verticalPadding": "{comp.dialog.card.footer.spacing.padding.block}",
+                "horizontalPadding": "{comp.dialog.card.footer.spacing.padding.inline}",
+                "borderTop": "{comp.dialog.card.footer.border.width}",
+                "spacing": "{comp.dialog.card.footer.spacing.gap.mobile}"
+              }
+            }
+          }
+        },
+        "content": {
+          "spacing": {
+            "gap": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.gap.sm}"
+            }
+          }
+        },
+        "icon": {
+          "typography": {
+            "$type": "typography",
+            "$value": "{cont.typography.icon.lg}"
+          },
+          "color": {
+            "fg": {
+              "neutral": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.base.bold}"
+              },
+              "negative": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.status.negative}"
+              },
+              "warning": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.status.warning}"
+              },
+              "positive": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.status.positive}"
+              },
+              "info": {
+                "$type": "color",
+                "$value": "{cont.color.text-icon.status.info}"
+              }
+            }
+          }
+        },
+        "title": {
+          "typography": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.title.lg}"
+          },
+          "color": {
+            "fg": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.bold}"
+            }
+          }
+        },
+        "body": {
+          "typography": {
+            "$type": "typography",
+            "$value": "{cont.typography.productive.body.md}"
+          },
+          "mobile": {
+            "typography": {
+              "$type": "typography",
+              "$value": "{cont.typography.productive.body.lg}"
+            }
+          },
+          "color": {
+            "fg": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.moderate}"
+            }
+          }
+        },
+        "overflow-mask": {
+          "solid": {
+            "color": {
+              "bg": {
+                "$type": "color",
+                "$value": "{comp.dialog.card.color.bg}"
+              }
+            }
+          },
+          "gradient": {
+            "color": {
+              "bg": {
+                "$type": "color",
+                "$value": "linear-gradient(0deg, rgba({comp.dialog.card.color.bg}, {cont.opacity.common.none}) 0%, rgba({comp.dialog.card.color.bg}, {cont.opacity.common.full}) 100%)"
+              }
+            },
+            "sizing": {
+              "height": {
+                "$type": "dimension",
+                "$value": "{cont.sizing.common.md}"
+              }
+            }
+          }
+        }
+      },
+      "container": {
+        "scrim": {
+          "color": {
+            "bg": {
+              "$type": "color",
+              "$value": "rgba({cont.color.ui.base.layer-on-light}, {cont.opacity.ui.overlay})"
+            }
+          }
+        },
+        "desktop": {
+          "spacing": {
+            "padding": {
+              "inline": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.3xl}"
+              },
+              "block-start": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.block.6xl}"
+              },
+              "block-end": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.block.4xl}"
+              }
+            }
+          },
+          "composition": {
+            "$type": "composition",
+            "$value": {
+              "horizontalPadding": "{comp.dialog.container.desktop.spacing.padding.inline}",
+              "paddingTop": "{comp.dialog.container.desktop.spacing.padding.block-start}",
+              "paddingBottom": "{comp.dialog.container.desktop.spacing.padding.block-end}"
+            }
+          }
+        },
+        "mobile": {
+          "spacing": {
+            "padding": {
+              "inline": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.inline.md}"
+              },
+              "block-start": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.block.md}"
+              },
+              "block-end": {
+                "$type": "dimension",
+                "$value": "{cont.spacing.common.padding.block.md}"
+              }
+            }
+          },
+          "composition": {
+            "$type": "composition",
+            "$value": {
+              "horizontalPadding": "{comp.dialog.container.mobile.spacing.padding.inline}",
+              "paddingTop": "{comp.dialog.container.mobile.spacing.padding.block-start}",
+              "paddingBottom": "{comp.dialog.container.mobile.spacing.padding.block-end}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

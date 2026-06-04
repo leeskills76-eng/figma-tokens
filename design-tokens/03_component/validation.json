@@ -1,0 +1,60 @@
+{
+  "comp": {
+    "validation": {
+      "valid": {
+        "color": {
+          "bg": {
+            "$type": "color",
+            "$value": "{cont.color.ui.status.positive-moderate}"
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{cont.color.ui.status.positive}"
+          }
+        }
+      },
+      "warning": {
+        "color": {
+          "bg": {
+            "$type": "color",
+            "$value": "{cont.color.ui.status.warning-moderate}"
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{cont.color.ui.status.warning}"
+          }
+        }
+      },
+      "invalid": {
+        "color": {
+          "bg": {
+            "$type": "color",
+            "$value": "{cont.color.ui.status.negative-moderate}"
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{cont.color.ui.status.negative}"
+          }
+        }
+      },
+      "info": {
+        "color": {
+          "bg": {
+            "$type": "color",
+            "$value": "{cont.color.ui.status.info-moderate}"
+          },
+          "border": {
+            "$type": "color",
+            "$value": "{cont.color.ui.status.info}"
+          }
+        }
+      },
+      "border": {
+        "width": {
+          "$type": "dimension",
+          "$value": "{cont.border.width.validation.base}"
+        }
+      }
+    }
+  }
+}

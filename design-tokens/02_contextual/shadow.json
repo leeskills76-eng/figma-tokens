@@ -1,0 +1,274 @@
+{
+  "cont": {
+    "shadow": {
+      "common": {
+        "level-00": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "{lit.sizing.adaptive.0}",
+            "y": "{lit.sizing.adaptive.0}",
+            "blur": "{lit.sizing.adaptive.0}",
+            "spread": "{lit.sizing.adaptive.0}",
+            "color": "rgba({lit.color.palette.misc.black}, {lit.opacity.50})",
+            "type": "dropShadow"
+          },
+          "$description": "For elements that sit on elevation level-00, these have no elevation."
+        },
+        "level-01": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "{lit.sizing.adaptive.0}",
+            "y": "{lit.sizing.adaptive.5}",
+            "blur": "{lit.sizing.adaptive.10}",
+            "spread": "{lit.sizing.adaptive.0}",
+            "color": "rgba({lit.color.palette.misc.black}, {lit.opacity.300})",
+            "type": "dropShadow"
+          },
+          "$description": "For elements that sit on elevation level-01 and the hover state of elements that have a default/enabled state sitting on elevation level-00."
+        },
+        "level-02": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "{lit.sizing.adaptive.0}",
+            "y": "{lit.sizing.adaptive.10}",
+            "blur": "{lit.sizing.adaptive.25}",
+            "spread": "{lit.sizing.adaptive.0}",
+            "color": "rgba({lit.color.palette.misc.black}, {lit.opacity.300})",
+            "type": "dropShadow"
+          },
+          "$description": "For elements that sit on elevation level-02 and the hover state of elements that have a default/enabled state sitting on elevation level-01."
+        },
+        "level-03": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "{lit.sizing.adaptive.0}",
+            "y": "{lit.sizing.adaptive.25}",
+            "blur": "{lit.sizing.adaptive.50}",
+            "spread": "{lit.sizing.adaptive.0}",
+            "color": "rgba({lit.color.palette.misc.black}, {lit.opacity.300})",
+            "type": "dropShadow"
+          },
+          "$description": "For elements that sit on elevation level-03 and the hover state of an element that has a a default/enabled state sitting on elevation level-02."
+        },
+        "level-04": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "{lit.sizing.adaptive.0}",
+            "y": "{lit.sizing.adaptive.50}",
+            "blur": "{lit.sizing.adaptive.75}",
+            "spread": "{lit.sizing.adaptive.0}",
+            "color": "rgba({lit.color.palette.misc.black}, {lit.opacity.300})",
+            "type": "dropShadow"
+          },
+          "$description": "For the hover state of elements that have a default/enabled state sitting on elevation level-03."
+        },
+        "level-05": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "{lit.sizing.adaptive.0}",
+            "y": "{lit.sizing.adaptive.75}",
+            "blur": "{lit.sizing.adaptive.100}",
+            "spread": "{lit.sizing.adaptive.0}",
+            "color": "rgba({lit.color.palette.misc.black}, {lit.opacity.300})",
+            "type": "dropShadow"
+          },
+          "$description": "For the drag state of all dragable elements."
+        },
+        "overflow-top": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "{lit.sizing.fixed.0}",
+            "y": "{lit.sizing.fixed.25}",
+            "blur": "{lit.sizing.fixed.0}",
+            "spread": "{lit.sizing.fixed.0}",
+            "color": "rgba({lit.color.palette.misc.black}, {lit.opacity.50})",
+            "type": "dropShadow"
+          }
+        },
+        "overflow-right": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "-{lit.sizing.fixed.25}",
+            "y": "{lit.sizing.fixed.0}",
+            "blur": "{lit.sizing.fixed.0}",
+            "spread": "{lit.sizing.fixed.0}",
+            "color": "rgba({lit.color.palette.misc.black}, {lit.opacity.50})",
+            "type": "dropShadow"
+          }
+        },
+        "overflow-bottom": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "{lit.sizing.fixed.0}",
+            "y": "-{lit.sizing.fixed.25}",
+            "blur": "{lit.sizing.fixed.0}",
+            "spread": "{lit.sizing.fixed.0}",
+            "color": "rgba({lit.color.palette.misc.black}, {lit.opacity.50})",
+            "type": "dropShadow"
+          }
+        },
+        "overflow-left": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "{lit.sizing.fixed.25}",
+            "y": "{lit.sizing.fixed.0}",
+            "blur": "{lit.sizing.fixed.0}",
+            "spread": "{lit.sizing.fixed.0}",
+            "color": "rgba({lit.color.palette.misc.black}, {lit.opacity.50})",
+            "type": "dropShadow"
+          }
+        }
+      },
+      "focus": {
+        "outset": {
+          "base": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{lit.sizing.fixed.0}",
+                "y": "{lit.sizing.fixed.0}",
+                "blur": "{lit.sizing.fixed.0}",
+                "spread": "{lit.sizing.fixed.5}",
+                "color": "{cont.color.ui.base.layer-01}",
+                "type": "dropShadow"
+              },
+              {
+                "x": "{lit.sizing.fixed.0}",
+                "y": "{lit.sizing.fixed.0}",
+                "blur": "{lit.sizing.fixed.0}",
+                "spread": "{lit.sizing.fixed.10}",
+                "color": "{cont.color.common.focus.base}",
+                "type": "dropShadow"
+              }
+            ]
+          },
+          "inverse": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{lit.sizing.fixed.0}",
+                "y": "{lit.sizing.fixed.0}",
+                "blur": "{lit.sizing.fixed.0}",
+                "spread": "{lit.sizing.fixed.5}",
+                "color": "{cont.color.ui.base.layer-inverse}",
+                "type": "dropShadow"
+              },
+              {
+                "x": "{lit.sizing.fixed.0}",
+                "y": "{lit.sizing.fixed.0}",
+                "blur": "{lit.sizing.fixed.0}",
+                "spread": "{lit.sizing.fixed.10}",
+                "color": "{cont.color.common.focus.inverse}",
+                "type": "dropShadow"
+              }
+            ]
+          }
+        },
+        "inset": {
+          "base": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{lit.sizing.fixed.0}",
+                "y": "{lit.sizing.fixed.0}",
+                "blur": "{lit.sizing.fixed.0}",
+                "spread": "{lit.sizing.fixed.10}",
+                "color": "{cont.color.common.focus.base}",
+                "type": "innerShadow"
+              },
+              {
+                "x": "{lit.sizing.fixed.0}",
+                "y": "{lit.sizing.fixed.0}",
+                "blur": "{lit.sizing.fixed.0}",
+                "spread": "{lit.sizing.fixed.15}",
+                "color": "{cont.color.ui.base.layer-01}",
+                "type": "innerShadow"
+              }
+            ]
+          },
+          "inverse": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{lit.sizing.fixed.0}",
+                "y": "{lit.sizing.fixed.0}",
+                "blur": "{lit.sizing.fixed.0}",
+                "spread": "{lit.sizing.fixed.10}",
+                "color": "{cont.color.ui.base.layer-inverse}",
+                "type": "innerShadow"
+              },
+              {
+                "x": "{lit.sizing.fixed.0}",
+                "y": "{lit.sizing.fixed.0}",
+                "blur": "{lit.sizing.fixed.0}",
+                "spread": "{lit.sizing.fixed.15}",
+                "color": "{cont.color.common.focus.inverse}",
+                "type": "innerShadow"
+              }
+            ]
+          }
+        }
+      },
+      "action": {
+        "base": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.common.level-00}"
+        }
+      },
+      "control": {
+        "base": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.common.level-00}"
+        }
+      },
+      "field": {
+        "base": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.common.level-00}"
+        }
+      },
+      "menu": {
+        "base": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.common.level-00}"
+        }
+      },
+      "nav": {
+        "base": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.common.level-00}"
+        }
+      },
+      "status": {
+        "base": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.common.level-03}"
+        },
+        "bold": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.common.level-03}"
+        }
+      },
+      "ui": {
+        "popover": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.common.level-04}"
+        },
+        "modal": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.common.level-04}"
+        },
+        "non-modal": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.common.level-05}"
+        }
+      },
+      "content-panel": {
+        "base": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.common.level-00} "
+        }
+      }
+    }
+  }
+}

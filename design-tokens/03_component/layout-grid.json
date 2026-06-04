@@ -1,0 +1,346 @@
+{
+  "comp": {
+    "layout": {
+      "breakpoint": {
+        "screen": {
+          "xs": {
+            "$type": "dimension",
+            "$value": "{cont.layout.breakpoint.xs}"
+          },
+          "sm": {
+            "$type": "dimension",
+            "$value": "{cont.layout.breakpoint.sm}"
+          },
+          "md": {
+            "$type": "dimension",
+            "$value": "{cont.layout.breakpoint.md}"
+          },
+          "lg": {
+            "$type": "dimension",
+            "$value": "{cont.layout.breakpoint.lg}"
+          },
+          "xl": {
+            "$type": "dimension",
+            "$value": "{cont.layout.breakpoint.xl}"
+          }
+        }
+      },
+      "media-query": {
+        "viewport": {
+          "sizing": {
+            "min-width": {
+              "xs": {
+                "$type": "dimension",
+                "$value": "{cont.layout.media-query.viewport.min-width.xs}"
+              },
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.layout.media-query.viewport.min-width.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.layout.media-query.viewport.min-width.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.layout.media-query.viewport.min-width.lg}"
+              },
+              "xl": {
+                "$type": "dimension",
+                "$value": "{cont.layout.media-query.viewport.min-width.xl}"
+              }
+            },
+            "max-width": {
+              "default": {
+                "$type": "dimension",
+                "$value": "{cont.layout.media-query.viewport.max-width.default}"
+              },
+              "xs": {
+                "$type": "dimension",
+                "$value": "{cont.layout.media-query.viewport.max-width.xs}"
+              },
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.layout.media-query.viewport.max-width.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.layout.media-query.viewport.max-width.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.layout.media-query.viewport.max-width.lg}"
+              }
+            }
+          }
+        }
+      },
+      "grid": {
+        "container": {
+          "column": {
+            "count": {
+              "xs": {
+                "$type": "number",
+                "$value": "{cont.layout.grid.column.count.xs}"
+              },
+              "sm": {
+                "$type": "number",
+                "$value": "{cont.layout.grid.column.count.sm}"
+              },
+              "md": {
+                "$type": "number",
+                "$value": "{cont.layout.grid.column.count.md}"
+              },
+              "lg": {
+                "$type": "number",
+                "$value": "{cont.layout.grid.column.count.lg}"
+              },
+              "xl": {
+                "$type": "number",
+                "$value": "{cont.layout.grid.column.count.xl}"
+              }
+            }
+          },
+          "spacing": {
+            "column-gap": {
+              "collapsed": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.gap.collapsed}"
+              },
+              "none": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.gap.none}"
+              },
+              "xs": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.gap.xs}"
+              },
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.gap.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.gap.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.gap.lg}"
+              },
+              "xl": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.column.gap.xl}"
+              }
+            },
+            "row-gap": {
+              "collapsed": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.row.gap.collapsed}"
+              },
+              "none": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.row.gap.none}"
+              },
+              "xs": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.row.gap.xs}"
+              },
+              "sm": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.row.gap.sm}"
+              },
+              "md": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.row.gap.md}"
+              },
+              "lg": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.row.gap.lg}"
+              },
+              "xl": {
+                "$type": "dimension",
+                "$value": "{cont.layout.grid.row.gap.xl}"
+              }
+            },
+            "padding": {
+              "inline": {
+                "none": {
+                  "$type": "dimension",
+                  "$value": "{cont.layout.grid.container.padding.inline.none}"
+                },
+                "xs": {
+                  "$type": "dimension",
+                  "$value": "{cont.layout.grid.container.padding.inline.xs}"
+                },
+                "sm": {
+                  "$type": "dimension",
+                  "$value": "{cont.layout.grid.container.padding.inline.sm}"
+                },
+                "md": {
+                  "$type": "dimension",
+                  "$value": "{cont.layout.grid.container.padding.inline.md}"
+                },
+                "lg": {
+                  "$type": "dimension",
+                  "$value": "{cont.layout.grid.container.padding.inline.lg}"
+                },
+                "xl": {
+                  "$type": "dimension",
+                  "$value": "{cont.layout.grid.container.padding.inline.xl}"
+                }
+              }
+            }
+          },
+          "composition": {
+            "xs": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.xs}",
+                "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.xs}",
+                "horizontalPadding": "{comp.layout.grid.container.spacing.padding.inline.xs}"
+              }
+            },
+            "sm": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.sm}",
+                "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.sm}",
+                "horizontalPadding": "{comp.layout.grid.container.spacing.padding.inline.sm}"
+              }
+            },
+            "md": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.md}",
+                "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.md}",
+                "horizontalPadding": "{comp.layout.grid.container.spacing.padding.inline.md}"
+              }
+            },
+            "lg": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.lg}",
+                "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.lg}",
+                "horizontalPadding": "{comp.layout.grid.container.spacing.padding.inline.lg}"
+              }
+            },
+            "xl": {
+              "$type": "composition",
+              "$value": {
+                "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.xl}",
+                "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.xl}",
+                "horizontalPadding": "{comp.layout.grid.container.spacing.padding.inline.xl}"
+              }
+            },
+            "collapsed-gutters": {
+              "xs": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.collapsed}",
+                  "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.collapsed}"
+                }
+              },
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.collapsed}",
+                  "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.collapsed}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.collapsed}",
+                  "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.collapsed}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.collapsed}",
+                  "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.collapsed}"
+                }
+              },
+              "xl": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.collapsed}",
+                  "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.collapsed}"
+                }
+              }
+            },
+            "no-gutters": {
+              "xs": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.none}",
+                  "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.none}"
+                }
+              },
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.none}",
+                  "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.none}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.none}",
+                  "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.none}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.none}",
+                  "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.none}"
+                }
+              },
+              "xl": {
+                "$type": "composition",
+                "$value": {
+                  "itemSpacing": "{comp.layout.grid.container.spacing.column-gap.none}",
+                  "counterAxisSpacing": "{comp.layout.grid.container.spacing.row-gap.none}"
+                }
+              }
+            },
+            "no-padding": {
+              "xs": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.layout.grid.container.spacing.padding.inline.none}"
+                }
+              },
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.layout.grid.container.spacing.padding.inline.none}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.layout.grid.container.spacing.padding.inline.none}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.layout.grid.container.spacing.padding.inline.none}"
+                }
+              },
+              "xl": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.layout.grid.container.spacing.padding.inline.none}"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

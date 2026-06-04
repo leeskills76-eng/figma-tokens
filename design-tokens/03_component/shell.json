@@ -1,0 +1,12 @@
+{
+  "comp": {
+    "shell": {
+      "color": {
+        "bg": {
+          "$type": "color",
+          "$value": "{cont.color.ui.base.layer-00}"
+        }
+      }
+    }
+  }
+}

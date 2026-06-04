@@ -1,0 +1,84 @@
+{
+  "comp": {
+    "divider": {
+      "line": {
+        "color": {
+          "bg": {
+            "bold": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-05}"
+            },
+            "moderate": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-04}"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-03}"
+            }
+          }
+        }
+      },
+      "text": {
+        "color": {
+          "fg": {
+            "bold": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.moderate}"
+            },
+            "moderate": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.moderate}"
+            },
+            "subtle": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            }
+          }
+        },
+        "typography": {
+          "$type": "typography",
+          "$value": "{cont.typography.productive.body.md}"
+        }
+      },
+      "container": {
+        "spacing": {
+          "gap": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.common.gap.xs}"
+          }
+        },
+        "sizing": {
+          "height": {
+            "bold": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.6xs}"
+            },
+            "moderate": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.7xs}"
+            },
+            "subtle": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.7xs}"
+            }
+          },
+          "width": {
+            "bold": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.6xs}"
+            },
+            "moderate": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.7xs}"
+            },
+            "subtle": {
+              "$type": "dimension",
+              "$value": "{cont.sizing.common.7xs}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

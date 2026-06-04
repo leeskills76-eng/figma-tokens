@@ -1,0 +1,178 @@
+{
+  "lit": {
+    "motion": {
+      "timing": {
+        "linear": {
+          "$type": "cubicBezier",
+          "$value": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "$description": "Linear timing function"
+        },
+        "ease": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.25,
+            0.1,
+            0.25,
+            1
+          ],
+          "$description": "Default easing function"
+        },
+        "ease-in": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.42,
+            0,
+            1,
+            1
+          ],
+          "$description": "Accelerating from zero velocity"
+        },
+        "ease-out": {
+          "$type": "cubicBezier",
+          "$value": [
+            0,
+            0,
+            0.58,
+            1
+          ],
+          "$description": "Decelerating to zero velocity"
+        },
+        "ease-in-and-out": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.42,
+            0,
+            0.58,
+            1
+          ],
+          "$description": "Acceleration until halfway, then deceleration"
+        },
+        "ease-in-back": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.3,
+            -0.05,
+            0.7,
+            -0.5
+          ],
+          "$description": "Back-based ease-in function"
+        },
+        "ease-out-back": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.45,
+            1.45,
+            0.8,
+            1
+          ],
+          "$description": "Back-based ease-out function"
+        },
+        "ease-in-and-out-back": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.7,
+            -0.4,
+            0.4,
+            1.4
+          ],
+          "$description": "Back-based ease-in-out function"
+        }
+      },
+      "duration": {
+        "100": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base}"
+        },
+        "200": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 2"
+        },
+        "300": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 3"
+        },
+        "400": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 4"
+        },
+        "500": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 5"
+        },
+        "600": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 6"
+        },
+        "700": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 7"
+        },
+        "800": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 8"
+        },
+        "900": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 9"
+        },
+        "1000": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 10"
+        },
+        "1100": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 11"
+        },
+        "1200": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 12"
+        },
+        "1300": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 13"
+        },
+        "1400": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 14"
+        },
+        "1500": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 15"
+        },
+        "1600": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 16"
+        },
+        "1700": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 17"
+        },
+        "1800": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 18"
+        },
+        "1900": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 19"
+        },
+        "2000": {
+          "$type": "duration",
+          "$value": "{lit.motion.duration.base} * 20"
+        },
+        "base": {
+          "$type": "duration",
+          "$value": "100ms"
+        },
+        "none": {
+          "$type": "duration",
+          "$value": "0"
+        }
+      }
+    }
+  }
+}

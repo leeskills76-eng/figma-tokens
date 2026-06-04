@@ -1,0 +1,1325 @@
+{
+  "comp": {
+    "field-addon": {
+      "container": {
+        "border": {
+          "radius": {
+            "vertical": {
+              "first-child": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.field} {cont.border.radius.field} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.field} {cont.border.radius.field} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.field} {cont.border.radius.field} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                }
+              },
+              "not-first-child": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                }
+              },
+              "last-child": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.field} {cont.border.radius.field}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.field} {cont.border.radius.field}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.field} {cont.border.radius.field}"
+                }
+              }
+            },
+            "horizontal": {
+              "first-child": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.field} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.field}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.field} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.field}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.field} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.field}"
+                }
+              },
+              "not-first-child": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                }
+              },
+              "last-child": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.field} {cont.border.radius.field} {cont.border.radius.common.none}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.field} {cont.border.radius.field} {cont.border.radius.common.none}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.field} {cont.border.radius.field} {cont.border.radius.common.none}"
+                }
+              },
+              "first-child-top": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.field} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.field} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.field} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                }
+              },
+              "not-first-child-top": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                }
+              },
+              "not-last-child-top": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                }
+              },
+              "last-child-top": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.field} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.field} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.field} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                }
+              },
+              "first-child-bottom": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.field}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.field}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.field}"
+                }
+              },
+              "not-first-child-bottom": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                }
+              },
+              "not-last-child-bottom": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.common.none}"
+                }
+              },
+              "last-child-bottom": {
+                "sm": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.field} {cont.border.radius.common.none}"
+                },
+                "md": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.field} {cont.border.radius.common.none}"
+                },
+                "lg": {
+                  "$type": "borderRadius",
+                  "$value": "{cont.border.radius.common.none} {cont.border.radius.common.none} {cont.border.radius.field} {cont.border.radius.common.none}"
+                }
+              }
+            }
+          }
+        },
+        "color": {
+          "bg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.common.read-only.inverse}"
+            }
+          },
+          "border": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.field.moderate}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.common.disabled.base}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            }
+          }
+        }
+      },
+      "icon-button": {
+        "container": {
+          "composition": {
+            "vertical": {
+              "first-child": {
+                "sm": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.sm}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                    "borderWidth": "{comp.button.container.border.width.sm}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.vertical.first-child.sm}"
+                  }
+                },
+                "md": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.md}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                    "borderWidth": "{comp.button.container.border.width.md}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.vertical.first-child.md}"
+                  }
+                },
+                "lg": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.lg}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                    "borderWidth": "{comp.button.container.border.width.lg}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.vertical.first-child.lg}"
+                  }
+                }
+              },
+              "not-first-child": {
+                "sm": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.sm}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                    "borderWidth": "{comp.button.container.border.width.sm}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.vertical.not-first-child.sm}"
+                  }
+                },
+                "md": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.md}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                    "borderWidth": "{comp.button.container.border.width.md}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.vertical.not-first-child.md}"
+                  }
+                },
+                "lg": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.lg}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                    "borderWidth": "{comp.button.container.border.width.lg}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.vertical.not-first-child.lg}"
+                  }
+                }
+              },
+              "last-child": {
+                "sm": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.sm}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                    "borderWidth": "{comp.button.container.border.width.sm}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.vertical.last-child.sm}"
+                  }
+                },
+                "md": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.md}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                    "borderWidth": "{comp.button.container.border.width.md}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.vertical.last-child.md}"
+                  }
+                },
+                "lg": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.lg}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                    "borderWidth": "{comp.button.container.border.width.lg}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.vertical.last-child.lg}"
+                  }
+                }
+              }
+            },
+            "horizontal": {
+              "first-child": {
+                "sm": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.sm}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                    "borderWidth": "{comp.button.container.border.width.sm}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child.sm}"
+                  }
+                },
+                "md": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.md}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                    "borderWidth": "{comp.button.container.border.width.md}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child.md}"
+                  }
+                },
+                "lg": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.lg}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                    "borderWidth": "{comp.button.container.border.width.lg}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child.lg}"
+                  }
+                }
+              },
+              "not-first-child": {
+                "sm": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.sm}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                    "borderWidth": "{comp.button.container.border.width.sm}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.sm}"
+                  }
+                },
+                "md": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.md}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                    "borderWidth": "{comp.button.container.border.width.md}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.md}"
+                  }
+                },
+                "lg": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.lg}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                    "borderWidth": "{comp.button.container.border.width.lg}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.lg}"
+                  }
+                }
+              },
+              "not-last-child": {
+                "sm": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.sm}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                    "borderWidth": "{comp.button.container.border.width.sm}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.sm}"
+                  }
+                },
+                "md": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.md}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                    "borderWidth": "{comp.button.container.border.width.md}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.md}"
+                  }
+                },
+                "lg": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.lg}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                    "borderWidth": "{comp.button.container.border.width.lg}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.lg}"
+                  }
+                }
+              },
+              "last-child": {
+                "sm": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.sm}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                    "borderWidth": "{comp.button.container.border.width.sm}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child.sm}"
+                  }
+                },
+                "md": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.md}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                    "borderWidth": "{comp.button.container.border.width.md}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child.md}"
+                  }
+                },
+                "lg": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.lg}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                    "borderWidth": "{comp.button.container.border.width.lg}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child.lg}"
+                  }
+                }
+              },
+              "first-child-top": {
+                "sm": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.sm}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                    "borderWidth": "{comp.button.container.border.width.sm}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child-top.sm}"
+                  }
+                },
+                "md": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.md}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                    "borderWidth": "{comp.button.container.border.width.md}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child-top.md}"
+                  }
+                },
+                "lg": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.lg}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                    "borderWidth": "{comp.button.container.border.width.lg}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child-top.lg}"
+                  }
+                }
+              },
+              "last-child-top": {
+                "sm": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.sm}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                    "borderWidth": "{comp.button.container.border.width.sm}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child-top.sm}"
+                  }
+                },
+                "md": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.md}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                    "borderWidth": "{comp.button.container.border.width.md}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child-top.md}"
+                  }
+                },
+                "lg": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.lg}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                    "borderWidth": "{comp.button.container.border.width.lg}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child-top.lg}"
+                  }
+                }
+              },
+              "first-child-bottom": {
+                "sm": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.sm}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                    "borderWidth": "{comp.button.container.border.width.sm}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child-bottom.sm}"
+                  }
+                },
+                "md": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.md}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                    "borderWidth": "{comp.button.container.border.width.md}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child-bottom.md}"
+                  }
+                },
+                "lg": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.lg}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                    "borderWidth": "{comp.button.container.border.width.lg}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child-bottom.lg}"
+                  }
+                }
+              },
+              "last-child-bottom": {
+                "sm": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.sm}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                    "borderWidth": "{comp.button.container.border.width.sm}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child-bottom.sm}"
+                  }
+                },
+                "md": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.md}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                    "borderWidth": "{comp.button.container.border.width.md}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child-bottom.md}"
+                  }
+                },
+                "lg": {
+                  "$type": "composition",
+                  "$value": {
+                    "minHeight": "{comp.button.container.icon-only.sizing.min-height.lg}",
+                    "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                    "borderWidth": "{comp.button.container.border.width.lg}",
+                    "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                    "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child-bottom.lg}"
+                  }
+                }
+              }
+            }
+          },
+          "color": {
+            "border": {
+              "secondary": {
+                "enabled": {
+                  "moderate": {
+                    "$type": "color",
+                    "$value": "{cont.color.field.moderate}"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "button": {
+        "container": {
+          "composition": {
+            "first-child": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.spacing.padding.inline.sm}",
+                  "verticalPadding": "{comp.button.container.spacing.padding.block.sm}",
+                  "borderWidth": "{comp.button.container.border.width.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child.sm}",
+                  "borderWidthRight": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.spacing.padding.inline.md}",
+                  "verticalPadding": "{comp.button.container.spacing.padding.block.md}",
+                  "borderWidth": "{comp.button.container.border.width.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child.md}",
+                  "borderWidthRight": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.spacing.padding.inline.lg}",
+                  "verticalPadding": "{comp.button.container.spacing.padding.block.lg}",
+                  "borderWidth": "{comp.button.container.border.width.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child.lg}",
+                  "borderWidthRight": "0"
+                }
+              }
+            },
+            "not-first-child": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.spacing.padding.inline.sm}",
+                  "verticalPadding": "{comp.button.container.spacing.padding.block.sm}",
+                  "borderWidth": "{comp.button.container.border.width.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.sm}",
+                  "borderWidthRight": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.spacing.padding.inline.md}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                  "borderWidth": "{comp.button.container.border.width.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.md}",
+                  "borderWidthRight": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.spacing.padding.inline.lg}",
+                  "verticalPadding": "{comp.button.container.spacing.padding.block.lg}",
+                  "borderWidth": "{comp.button.container.border.width.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.lg}",
+                  "borderWidthRight": "0"
+                }
+              }
+            },
+            "last-child": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.spacing.padding.inline.sm}",
+                  "verticalPadding": "{comp.button.container.spacing.padding.block.sm}",
+                  "borderWidth": "{comp.button.container.border.width.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child.sm}",
+                  "borderWidthLeft": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.spacing.padding.inline.md}",
+                  "verticalPadding": "{comp.button.container.spacing.padding.block.md}",
+                  "borderWidth": "{comp.button.container.border.width.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child.md}",
+                  "borderWidthLeft": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.spacing.padding.inline.lg}",
+                  "verticalPadding": "{comp.button.container.spacing.padding.block.lg}",
+                  "borderWidth": "{comp.button.container.border.width.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child.lg}",
+                  "borderWidthLeft": "0"
+                }
+              }
+            }
+          }
+        }
+      },
+      "field": {
+        "container": {
+          "composition": {
+            "first-child": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.sm}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.sm}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.sm}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child.sm}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.md}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.md}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.md}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child.md}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.lg}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.lg}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.lg}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child.lg}"
+                }
+              }
+            },
+            "not-first-child": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.sm}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.sm}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.sm}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.sm}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.md}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.md}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.md}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.md}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.lg}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.lg}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.lg}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.lg}"
+                }
+              }
+            },
+            "last-child": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.sm}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.sm}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.sm}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child.sm}"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.md}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.md}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.md}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child.md}"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.lg}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.lg}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.lg}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child.lg}"
+                }
+              }
+            }
+          }
+        }
+      },
+      "toggle-button": {
+        "container": {
+          "composition": {
+            "first-child-top": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.sm}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                  "borderWidth": "{comp.button.container.border.width.sm}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child-top.sm}",
+                  "borderWidthRight": "0",
+                  "borderWidthBottom": "1"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.md}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                  "borderWidth": "{comp.button.container.border.width.md}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child-top.md}",
+                  "borderWidthRight": "0",
+                  "borderWidthBottom": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.lg}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                  "borderWidth": "{comp.button.container.border.width.lg}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child-top.lg}",
+                  "borderWidthRight": "0",
+                  "borderWidthBottom": "0"
+                }
+              }
+            },
+            "not-first-child-top": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.sm}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                  "borderWidth": "{comp.button.container.border.width.sm}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child-top.sm}",
+                  "borderWidthRight": "0",
+                  "borderWidthBottom": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.md}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                  "borderWidth": "{comp.button.container.border.width.md}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child-top.md}",
+                  "borderWidthRight": "0",
+                  "borderWidthBottom": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.lg}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                  "borderWidth": "{comp.button.container.border.width.lg}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child-top.lg}",
+                  "borderWidthRight": "0",
+                  "borderWidthBottom": "0"
+                }
+              }
+            },
+            "not-last-child-top": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.sm}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                  "borderWidth": "{comp.button.container.border.width.sm}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-last-child-top.sm}",
+                  "borderWidthBottom": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.md}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                  "borderWidth": "{comp.button.container.border.width.md}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-last-child-top.md}",
+                  "borderWidthBottom": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.lg}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                  "borderWidth": "{comp.button.container.border.width.lg}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-last-child-top.lg}",
+                  "borderWidthBottom": "0"
+                }
+              }
+            },
+            "last-child-top": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.sm}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                  "borderWidth": "{comp.button.container.border.width.sm}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child-top.sm}",
+                  "borderWidthBottom": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.md}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                  "borderWidth": "{comp.button.container.border.width.md}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child-top.md}",
+                  "borderWidthBottom": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.lg}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                  "borderWidth": "{comp.button.container.border.width.lg}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child-top.lg}",
+                  "borderWidthBottom": "0"
+                }
+              }
+            },
+            "first-child-bottom": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.sm}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                  "borderWidth": "{comp.button.container.border.width.sm}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child-bottom.sm}",
+                  "borderWidthTop": "0",
+                  "borderWidthRight": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.md}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                  "borderWidth": "{comp.button.container.border.width.md}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child-bottom.md}",
+                  "borderWidthTop": "0",
+                  "borderWidthRight": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.lg}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                  "borderWidth": "{comp.button.container.border.width.lg}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child-bottom.lg}",
+                  "borderWidthTop": "0",
+                  "borderWidthRight": "0"
+                }
+              }
+            },
+            "not-first-child-bottom": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.sm}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                  "borderWidth": "{comp.button.container.border.width.sm}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child-bottom.sm}",
+                  "borderWidthTop": "0",
+                  "borderWidthRight": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.md}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                  "borderWidth": "{comp.button.container.border.width.md}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child-bottom.md}",
+                  "borderWidthTop": "0",
+                  "borderWidthRight": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.lg}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                  "borderWidth": "{comp.button.container.border.width.lg}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child-bottom.lg}",
+                  "borderWidthTop": "0",
+                  "borderWidthRight": "0"
+                }
+              }
+            },
+            "not-last-child-bottom": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.sm}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                  "borderWidth": "{comp.button.container.border.width.sm}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-last-child-bottom.sm}",
+                  "borderWidthTop": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.md}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                  "borderWidth": "{comp.button.container.border.width.md}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-last-child-bottom.md}",
+                  "borderWidthTop": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.lg}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                  "borderWidth": "{comp.button.container.border.width.lg}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-last-child-bottom.lg}",
+                  "borderWidthTop": "0"
+                }
+              }
+            },
+            "last-child-bottom": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.sm}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.sm}",
+                  "borderWidth": "{comp.button.container.border.width.sm}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child-bottom.sm}",
+                  "borderWidthTop": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.md}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.md}",
+                  "borderWidth": "{comp.button.container.border.width.md}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child-bottom.md}",
+                  "borderWidthTop": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "horizontalPadding": "{comp.button.container.icon-only.spacing.padding.inline.lg}",
+                  "verticalPadding": "{comp.button.container.icon-only.spacing.padding.block.lg}",
+                  "borderWidth": "{comp.button.container.border.width.lg}",
+                  "minWidth": "{comp.button.container.icon-only.sizing.min-width.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child-bottom.md}",
+                  "borderWidthTop": "0"
+                }
+              }
+            }
+          },
+          "color": {
+            "border": {
+              "secondary": {
+                "enabled": {
+                  "moderate": {
+                    "$type": "color",
+                    "$value": "{cont.color.field.moderate}"
+                  }
+                }
+              }
+            },
+            "label": {
+              "fg": {
+                "enabled": {
+                  "secondary": {
+                    "enabled": {
+                      "moderate": {
+                        "$type": "color",
+                        "$value": "{comp.field.text-placeholder.color.fg.enabled}"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "text": {
+          "typography": {
+            "sm": {
+              "$type": "typography",
+              "$value": "{comp.field.input.typography.sm}"
+            },
+            "md": {
+              "$type": "typography",
+              "$value": "{comp.field.input.typography.md}"
+            },
+            "lg": {
+              "$type": "typography",
+              "$value": "{comp.field.input.typography.lg}"
+            }
+          }
+        }
+      },
+      "dropdown": {
+        "container": {
+          "composition": {
+            "first-child": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.sm}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.sm}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.sm}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child.sm}",
+                  "borderWidthRight": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.md}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.md}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.md}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child.md}",
+                  "borderWidthRight": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.lg}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.lg}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.lg}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.first-child.lg}",
+                  "borderWidthRight": "0"
+                }
+              }
+            },
+            "not-first-child": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.sm}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.sm}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.sm}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.sm}",
+                  "borderWidthRight": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.md}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.md}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.md}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.md}",
+                  "borderWidthRight": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.lg}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.lg}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.lg}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.not-first-child.lg}",
+                  "borderWidthRight": "0"
+                }
+              }
+            },
+            "last-child": {
+              "sm": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.sm}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.sm}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.sm}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.sm}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child.sm}",
+                  "borderWidthLeft": "0"
+                }
+              },
+              "md": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.md}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.md}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.md}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.md}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child.md}",
+                  "borderWidthLeft": "0"
+                }
+              },
+              "lg": {
+                "$type": "composition",
+                "$value": {
+                  "minHeight": "{cont.sizing.field.lg}",
+                  "verticalPadding": "{cont.spacing.field.padding.block.sm}",
+                  "paddingLeft": "{comp.field.container.spacing.padding.inline-start.lg}",
+                  "paddingRight": "{comp.field.container.spacing.padding.inline-end.lg}",
+                  "itemSpacing": "{comp.field.container.spacing.gap.lg}",
+                  "borderRadius": "{comp.field-addon.container.border.radius.horizontal.last-child.lg}",
+                  "borderWidthLeft": "0"
+                }
+              }
+            }
+          }
+        }
+      },
+      "icon": {
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.read-only}"
+            }
+          }
+        }
+      },
+      "text": {
+        "color": {
+          "fg": {
+            "enabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.subtle}"
+            },
+            "disabled": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.disabled}"
+            },
+            "read-only": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.read-only}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

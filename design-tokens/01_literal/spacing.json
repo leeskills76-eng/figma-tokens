@@ -1,0 +1,102 @@
+{
+  "lit": {
+    "spacing": {
+      "core": {
+        "$type": "dimension",
+        "$value": "16"
+      },
+      "base": {
+        "$type": "dimension",
+        "$value": "{lit.spacing.core} * {lit.spacing.scale-ratio.100}"
+      },
+      "scale": {
+        "0": {
+          "$type": "dimension",
+          "$value": "0"
+        },
+        "5": {
+          "$type": "dimension",
+          "$value": "1"
+        },
+        "10": {
+          "$type": "dimension",
+          "$value": "2"
+        },
+        "25": {
+          "$type": "dimension",
+          "$value": "0.25 * {lit.spacing.base}"
+        },
+        "50": {
+          "$type": "dimension",
+          "$value": "0.50 * {lit.spacing.base}"
+        },
+        "75": {
+          "$type": "dimension",
+          "$value": "0.75 * {lit.spacing.base}"
+        },
+        "100": {
+          "$type": "dimension",
+          "$value": "{lit.spacing.base}"
+        },
+        "200": {
+          "$type": "dimension",
+          "$value": "1.5 * {lit.spacing.base}"
+        },
+        "300": {
+          "$type": "dimension",
+          "$value": "2 * {lit.spacing.base}"
+        },
+        "400": {
+          "$type": "dimension",
+          "$value": "2.5 * {lit.spacing.base}"
+        },
+        "500": {
+          "$type": "dimension",
+          "$value": "3 * {lit.spacing.base}"
+        },
+        "600": {
+          "$type": "dimension",
+          "$value": "3.5 * {lit.spacing.base}"
+        },
+        "700": {
+          "$type": "dimension",
+          "$value": "4 * {lit.spacing.base}"
+        },
+        "800": {
+          "$type": "dimension",
+          "$value": "4.5 * {lit.spacing.base}"
+        },
+        "900": {
+          "$type": "dimension",
+          "$value": "5 * {lit.spacing.base}"
+        },
+        "1000": {
+          "$type": "dimension",
+          "$value": "6 * {lit.spacing.base}"
+        },
+        "1100": {
+          "$type": "dimension",
+          "$value": "8 * {lit.spacing.base}"
+        },
+        "1200": {
+          "$type": "dimension",
+          "$value": "10 * {lit.spacing.base}"
+        }
+      },
+      "scale-ratio": {
+        "50": {
+          "$type": "number",
+          "$value": "0.75"
+        },
+        "100": {
+          "$type": "number",
+          "$value": "1"
+        },
+        "150": {
+          "$type": "number",
+          "$value": "1.25"
+        }
+      }
+    }
+  }
+}

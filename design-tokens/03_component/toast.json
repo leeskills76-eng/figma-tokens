@@ -1,0 +1,257 @@
+{
+  "comp": {
+    "toast": {
+      "container": {
+        "color": {
+          "bg": {
+            "info": {
+              "$type": "color",
+              "$value": "{cont.color.ui.status.info-bold}"
+            },
+            "positive": {
+              "$type": "color",
+              "$value": "{cont.color.ui.status.positive-bold}"
+            },
+            "warning": {
+              "$type": "color",
+              "$value": "{cont.color.ui.status.warning}"
+            },
+            "negative": {
+              "$type": "color",
+              "$value": "{cont.color.ui.status.negative-bold}"
+            },
+            "neutral": {
+              "$type": "color",
+              "$value": "{cont.color.ui.status.neutral-bold}"
+            },
+            "buy": {
+              "$type": "color",
+              "$value": "{cont.color.ui.status.buy-bold}"
+            },
+            "sell": {
+              "$type": "color",
+              "$value": "{cont.color.ui.status.sell-bold}"
+            }
+          },
+          "border": {
+            "info": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            },
+            "positive": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            },
+            "warning": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            },
+            "negative": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            },
+            "neutral": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            },
+            "buy": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            },
+            "sell": {
+              "$type": "color",
+              "$value": "{cont.color.common.transparent.base}"
+            }
+          }
+        },
+        "spacing": {
+          "padding": {
+            "block": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.status.padding.block.lg}"
+            },
+            "inline": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.status.padding.inline.lg}"
+            }
+          },
+          "gap": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.status.gap.lg}"
+          }
+        },
+        "border": {
+          "radius": {
+            "$type": "dimension",
+            "$value": "{cont.border.radius.status}"
+          },
+          "width": {
+            "$type": "dimension",
+            "$value": "{cont.border.width.status.base}"
+          }
+        },
+        "composition": {
+          "$type": "composition",
+          "$value": {
+            "verticalPadding": "{comp.toast.container.spacing.padding.block}",
+            "horizontalPadding": "{comp.toast.container.spacing.padding.inline}",
+            "itemSpacing": "{comp.toast.container.spacing.gap}",
+            "borderRadius": "{comp.toast.container.border.radius}",
+            "borderWidth": "{comp.toast.container.border.width}",
+            "minHeight": "{comp.toast.container.sizing.min-height}"
+          }
+        },
+        "sizing": {
+          "min-height": {
+            "$type": "dimension",
+            "$value": "{cont.sizing.status.md}"
+          }
+        },
+        "shadow": {
+          "$type": "boxShadow",
+          "$value": "{cont.shadow.status.base}"
+        }
+      },
+      "icon": {
+        "color": {
+          "fg": {
+            "info": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "positive": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "warning": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-light}"
+            },
+            "negative": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "neutral": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "buy": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "sell": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            }
+          }
+        },
+        "typography": {
+          "$type": "typography",
+          "$value": "{cont.typography.icon.sm}"
+        }
+      },
+      "message": {
+        "color": {
+          "fg": {
+            "info": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "positive": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "warning": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-light}"
+            },
+            "negative": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "neutral": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "buy": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "sell": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            }
+          }
+        },
+        "typography": {
+          "$type": "typography",
+          "$value": "{cont.typography.productive.body.sm}"
+        }
+      },
+      "title": {
+        "color": {
+          "fg": {
+            "info": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "positive": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "warning": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-light}"
+            },
+            "negative": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "neutral": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "buy": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            },
+            "sell": {
+              "$type": "color",
+              "$value": "{cont.color.text-icon.base.on-dark}"
+            }
+          }
+        },
+        "typography": {
+          "$type": "typography",
+          "$value": "{cont.typography.productive.title.xs}"
+        }
+      },
+      "container-outer": {
+        "spacing": {
+          "padding": {
+            "block-end": {
+              "$type": "dimension",
+              "$value": "{cont.spacing.common.padding.block.xl}"
+            }
+          }
+        }
+      },
+      "text-container": {
+        "spacing": {
+          "gap": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.status.gap.md}"
+          }
+        }
+      },
+      "container-inner": {
+        "spacing": {
+          "gap": {
+            "$type": "dimension",
+            "$value": "{cont.spacing.status.gap.md}"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "lit": {
+    "spacing": {
+      "base": {
+        "$type": "dimension",
+        "$value": "{lit.spacing.core} * {lit.spacing.scale-ratio.150}"
+      }
+    },
+    "sizing": {
+      "base": {
+        "$type": "dimension",
+        "$value": "{lit.sizing.core} * {lit.sizing.scale-ratio.150}"
+      }
+    }
+  }
+}

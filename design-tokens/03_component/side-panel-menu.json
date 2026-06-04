@@ -1,0 +1,508 @@
+{
+  "comp": {
+    "side-panel-menu": {
+      "collapsed": {
+        "item": {
+          "container": {
+            "color": {
+              "bg": {
+                "enabled": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "hover": {
+                  "$type": "color",
+                  "$value": "{cont.color.menu.subtle}"
+                },
+                "pressed": {
+                  "$type": "color",
+                  "$value": "{cont.color.menu.moderate}"
+                },
+                "selected-enabled": {
+                  "$type": "color",
+                  "$value": "{cont.color.menu.moderate}"
+                },
+                "selected-hover": {
+                  "$type": "color",
+                  "$value": "{cont.color.menu.subtle}"
+                },
+                "selected-pressed": {
+                  "$type": "color",
+                  "$value": "{cont.color.menu.subtle}"
+                }
+              },
+              "border": {
+                "enabled": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "hover": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "pressed": {
+                  "$type": "color",
+                  "$value": "{cont.color.common.transparent.base}"
+                },
+                "selected-enabled": {
+                  "$type": "color",
+                  "$value": "{cont.color.menu.accent}"
+                },
+                "selected-hover": {
+                  "$type": "color",
+                  "$value": "{cont.color.menu.accent}"
+                },
+                "selected-pressed": {
+                  "$type": "color",
+                  "$value": "{cont.color.menu.accent}"
+                }
+              }
+            }
+          },
+          "label": {
+            "color": {
+              "fg": {
+                "enabled": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.subtle}"
+                },
+                "hover": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.moderate}"
+                },
+                "pressed": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "selected-enabled": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "selected-hover": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "selected-pressed": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                }
+              }
+            }
+          },
+          "icon-start": {
+            "color": {
+              "fg": {
+                "enabled": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.subtle}"
+                },
+                "hover": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.moderate}"
+                },
+                "pressed": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "selected-enabled": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "selected-hover": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "selected-pressed": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                }
+              }
+            }
+          },
+          "icon-end": {
+            "color": {
+              "fg": {
+                "enabled": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.subtle}"
+                },
+                "hover": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.moderate}"
+                },
+                "pressed": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "selected-enabled": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "selected-hover": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                },
+                "selected-pressed": {
+                  "$type": "color",
+                  "$value": "{cont.color.text-icon.base.bold}"
+                }
+              }
+            }
+          }
+        },
+        "divider": {
+          "color": {
+            "bg": {
+              "bold": {
+                "$type": "color",
+                "$value": "{cont.color.ui.base.layer-05}"
+              },
+              "subtle": {
+                "$type": "color",
+                "$value": "{cont.color.ui.base.layer-04}"
+              }
+            }
+          }
+        },
+        "container": {
+          "color": {
+            "bg": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-01}"
+            },
+            "border": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-05}"
+            }
+          }
+        }
+      },
+      "expanded": {
+        "item": {
+          "parent": {
+            "container": {
+              "color": {
+                "bg": {
+                  "enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  },
+                  "hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.menu.subtle}"
+                  },
+                  "pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  },
+                  "selected-enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  },
+                  "selected-hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.menu.subtle}"
+                  },
+                  "selected-pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  }
+                },
+                "border": {
+                  "enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  },
+                  "hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  },
+                  "pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  },
+                  "selected-enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  },
+                  "selected-hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  },
+                  "selected-pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  }
+                }
+              }
+            },
+            "label": {
+              "color": {
+                "fg": {
+                  "enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.moderate}"
+                  },
+                  "hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.moderate}"
+                  },
+                  "pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  }
+                }
+              }
+            },
+            "icon-start": {
+              "color": {
+                "fg": {
+                  "enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.moderate}"
+                  },
+                  "hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.moderate}"
+                  },
+                  "pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  }
+                }
+              }
+            },
+            "icon-end": {
+              "color": {
+                "fg": {
+                  "enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.moderate}"
+                  },
+                  "hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.moderate}"
+                  },
+                  "pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  }
+                }
+              }
+            }
+          },
+          "child": {
+            "container": {
+              "color": {
+                "bg": {
+                  "enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  },
+                  "hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.menu.subtle}"
+                  },
+                  "pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.menu.moderate}"
+                  },
+                  "selected-enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.menu.moderate}"
+                  },
+                  "selected-hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.menu.subtle}"
+                  },
+                  "selected-pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.menu.subtle}"
+                  }
+                },
+                "border": {
+                  "enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  },
+                  "hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  },
+                  "pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.common.transparent.base}"
+                  },
+                  "selected-enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.menu.accent}"
+                  },
+                  "selected-hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.menu.accent}"
+                  },
+                  "selected-pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.menu.accent}"
+                  }
+                }
+              }
+            },
+            "label": {
+              "color": {
+                "fg": {
+                  "enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.moderate}"
+                  },
+                  "hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.moderate}"
+                  },
+                  "pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  }
+                }
+              }
+            },
+            "icon-start": {
+              "color": {
+                "fg": {
+                  "enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.moderate}"
+                  },
+                  "hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.moderate}"
+                  },
+                  "pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  }
+                }
+              }
+            },
+            "icon-end": {
+              "color": {
+                "fg": {
+                  "enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.moderate}"
+                  },
+                  "hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.moderate}"
+                  },
+                  "pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-enabled": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-hover": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  },
+                  "selected-pressed": {
+                    "$type": "color",
+                    "$value": "{cont.color.text-icon.base.bold}"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "divider": {
+          "color": {
+            "bg": {
+              "bold": {
+                "$type": "color",
+                "$value": "{cont.color.ui.base.layer-05}"
+              },
+              "subtle": {
+                "$type": "color",
+                "$value": "{cont.color.ui.base.layer-04}"
+              }
+            }
+          }
+        },
+        "container": {
+          "color": {
+            "bg": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-01}"
+            },
+            "border": {
+              "$type": "color",
+              "$value": "{cont.color.ui.base.layer-05}"
+            }
+          }
+        }
+      }
+    }
+  }
+}
